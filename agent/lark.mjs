@@ -1,8 +1,9 @@
 #!/usr/bin/env node
 // Lark channel. Receives messages through `lark-cli event consume` and replies as the bot. No public URL, no secrets here.
 //   Rehearse:  node agent/lark.mjs --stdin   < events.ndjson     (prints replies, sends nothing)
-//   Live:      VS_LARK_LIVE=1 VS_LARK_APP_ID=cli_xxx node agent/lark.mjs
-// Env: VS_LARK_APP_ID (must equal the app lark-cli is signed in to), VS_CHATS (optional allow-list of chat ids),
+//   Live:      VS_LARK_LIVE=1 VS_LARK_PROFILE=vs-bot VS_LARK_APP_ID=cli_xxx node agent/lark.mjs
+// Env: VS_LARK_PROFILE (a lark-cli profile for an app of its own; never the default app), VS_LARK_APP_ID (that app's id),
+//      VS_CHATS (optional allow-list of chat ids),
 //      VS_GROUPS=1 (also answer @mentions in groups), VS_PLEDGE_FILE (turns collection on), VS_STAFF_CHAT (notified of new pledges).
 import { execFile, spawn } from 'node:child_process';
 import { createInterface } from 'node:readline';
@@ -45,6 +46,17 @@ export function createWorker({ env = process.env, send, log = console.error, now
   };
 }
 
+/** Returns the flags every live call carries, or throws. The default profile's app belongs to other services, so it is refused. */
+export async function liveFlags(env, exec) {
+  const { VS_LARK_LIVE: live, VS_LARK_PROFILE: profile, VS_LARK_APP_ID: app } = env;
+  if (live !== '1' || !app || !/^[\w.-]+$/.test(profile || '') || profile.startsWith('-')) throw new Error('Refusing to go live: set VS_LARK_LIVE=1, VS_LARK_PROFILE and VS_LARK_APP_ID (see agent/README.md).');
+  const appOf = async (flags) => JSON.parse((await exec('lark-cli', [...flags, 'auth', 'status'], { timeout: 30000 })).stdout).appId;
+  const flags = ['--profile', profile];
+  if (await appOf(flags) !== app) throw new Error('Refusing to go live: that profile belongs to a different app than VS_LARK_APP_ID.');
+  if (await appOf([]) === app) throw new Error('Refusing to go live: that is the default lark-cli app, which other services use. Make a separate app.');
+  return flags;
+}
+
 async function main() {
   const rehearse = process.argv.includes('--stdin');
   if (rehearse) {
@@ -52,11 +64,9 @@ async function main() {
     for await (const line of createInterface({ input: process.stdin })) await handle(line);
     return;
   }
-  if (process.env.VS_LARK_LIVE !== '1' || !process.env.VS_LARK_APP_ID) throw new Error('Refusing to go live: set VS_LARK_LIVE=1 and VS_LARK_APP_ID (see agent/README.md).');
-  const { stdout } = await run('lark-cli', ['auth', 'status'], { timeout: 30000 });
-  if (JSON.parse(stdout).appId !== process.env.VS_LARK_APP_ID) throw new Error('lark-cli is signed in to a different app than VS_LARK_APP_ID.');
-  const handle = createWorker({ send: (args) => run('lark-cli', args, { timeout: 30000 }) });
-  const events = spawn('lark-cli', ['event', 'consume', 'im.message.receive_v1', '--as', 'bot'], { stdio: ['pipe', 'pipe', 'inherit'] });
+  const flags = await liveFlags(process.env, run);
+  const handle = createWorker({ send: (args) => run('lark-cli', [...flags, ...args], { timeout: 30000 }) });
+  const events = spawn('lark-cli', [...flags, 'event', 'consume', 'im.message.receive_v1', '--as', 'bot'], { stdio: ['pipe', 'pipe', 'inherit'] });
   for (const signal of ['SIGINT', 'SIGTERM']) process.on(signal, () => events.kill('SIGTERM'));
   let queue = Promise.resolve();
   createInterface({ input: events.stdout }).on('line', (line) => { queue = queue.then(() => handle(line)); });
