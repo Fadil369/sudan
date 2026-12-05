@@ -17,7 +17,7 @@ const catalogue = {
   popular: POPULAR,
   services: SERVICES.map((s) => ({ id: s.id, topic: s.topic, title: bi(s.ar, s.en), summary: bi(s.sumAr, s.sumEn), beforeYouStart: bi(s.needAr, s.needEn), minutes: s.minutes, page: url({ view: 'services', item: s.id }), start: s.to.act ? url({ view: 'services', item: s.id }) : target(s.to) })),
   journeys: JOURNEYS.map((j) => ({ id: j.id, title: bi(j.ar, j.en), note: bi(j.noteAr, j.noteEn), page: url({ view: 'journeys', item: j.id }), steps: j.steps.map(([ar, en, services, rule]) => ({ title: bi(ar, en), services, rule })) })),
-  plan: { regions: REGIONS, products: Object.fromEntries(Object.entries(CHAINS).map(([k, v]) => [k, bi(v.ar, v.en)])), roleLabels: Object.fromEntries(Object.entries(ROLES).map(([k, v]) => [k, bi(...v)])), roleNote: 'A role only labels a shared plan; the steps do not change.', link: BASE + '?view=studio&mod=mod6&region={region}&product={product}&lang={lang}' },
+  plan: { regions: REGIONS, products: Object.fromEntries(Object.entries(CHAINS).map(([k, v]) => [k, bi(v.ar, v.en)])), roleLabels: Object.fromEntries(Object.entries(ROLES).map(([k, v]) => [k, bi(...v)])), roleNote: 'A role only labels a shared plan; the steps do not change.', link: BASE + '?view=studio&mod=mod6&region={region}&product={product}&lang={lang}#planOut' },
   book: { search: { ar: BASE + 'assets/book/ar/search.json', en: BASE + 'assets/book/en/search.json' }, chapterPage: BASE + '?view=library&book={lang}&ch={unit}' },
 };
 

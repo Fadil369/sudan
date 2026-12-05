@@ -69,8 +69,8 @@ function renderLexRows() {
     <td data-label="${heads[1]}">${esc(pick(x, 'nilotic'))}</td><td data-label="${heads[2]}">${esc(pick(x, 'arab'))}</td><td data-label="${heads[3]}">${esc(pick(x, 'sudan'))}</td></tr>`).join('')
     : `<tr><td colspan="4">${t('لا نتائج. جرّب كلمة أخرى أو اختر «الكل».', 'No matches. Try another word or choose All.')}</td></tr>`;
   const item = LEXICON.find((x) => x.id === state.lex) || LEXICON[0];
-  $('#lexDualDrawer').innerHTML = `<div class="dual"><h4>${t('للقارئ العام: ', 'For the general reader: ')}<bdi>${esc(item.greek)}</bdi></h4><p>${esc(pick(item, 'gen'))}</p></div>
-    <div class="dual scholar"><h4>${t('للباحث والقانوني', 'For the scholar and jurist')}</h4><p>${esc(pick(item, 'sch'))}</p>${chips(LEX_ART[item.id], 'article')}</div>`;
+  $('#lexDualDrawer').innerHTML = `<div class="dual"><h4 aria-level="3">${t('للقارئ العام: ', 'For the general reader: ')}<bdi>${esc(item.greek)}</bdi></h4><p>${esc(pick(item, 'gen'))}</p></div>
+    <div class="dual scholar"><h4 aria-level="3">${t('للباحث والقانوني', 'For the scholar and jurist')}</h4><p>${esc(pick(item, 'sch'))}</p>${chips(LEX_ART[item.id], 'article')}</div>`;
 }
 
 /* Credential and USSD simulations */
@@ -118,7 +118,7 @@ function renderTimeline() {
   const active = TIMELINE.find((x) => x.id === state.era) || TIMELINE[0];
   $('#timelineBar').innerHTML = TIMELINE.map((x) => `<li><button type="button" class="era${x.id === active.id ? ' active' : ''}" data-era="${x.id}" aria-pressed="${x.id === active.id}"><span>${esc(x.era)}</span><b>${esc(pick(x, 'name'))}</b></button></li>`).join('');
   $('#timelineDetail').innerHTML = `<h3>${esc(pick(active, 'name'))} <small>${esc(active.era)}</small></h3><p>${esc(pick(active, 'text'))}</p>`;
-  $('#hubsGrid').innerHTML = HUBS.map((h) => `<div class="hub"><h4>${esc(pick(h, 'name'))}</h4><p>${esc(pick(h, 'focus'))}</p>
+  $('#hubsGrid').innerHTML = HUBS.map((h) => `<div class="hub"><h4 aria-level="3">${esc(pick(h, 'name'))}</h4><p>${esc(pick(h, 'focus'))}</p>
     <dl><div><dt>${t('حصة التمويل المقترحة', 'Proposed funding share')}</dt><dd>${esc(h.fund)}</dd></div><div><dt>${t('الزملاء', 'Fellows')}</dt><dd>${esc(h.fellows)}</dd></div></dl>
     <p class="hub-plan">${t('خطة نسخ ثلاثية: محلي، إقليمي، يونسكو', 'Planned three-copy backup: local, regional, UNESCO')}</p></div>`).join('');
 }
@@ -157,7 +157,7 @@ function applyPreset(name, button) {
 function plan() {
   const role = $('#planRole').selectedOptions[0].textContent;
   const { title, steps } = planFor($('#planRegion').value, $('#planProduct').value, lang);
-  $('#planOut').innerHTML = `<h4>${esc(title)}</h4><p class="plan-role">${t('الدور: ', 'Role: ')}${esc(role)}</p><ol>${steps.map((s) => `<li>${esc(s)}</li>`).join('')}</ol>
+  $('#planOut').innerHTML = `<h4 aria-level="3">${esc(title)}</h4><p class="plan-role">${t('الدور: ', 'Role: ')}${esc(role)}</p><ol>${steps.map((s) => `<li>${esc(s)}</li>`).join('')}</ol>
     <p class="fine">${t('الدور يظهر على نسختك فقط، والخطوات واحدة لكل الأدوار.', 'The role only labels your copy; the steps are the same for every role.')}</p>
     <div class="plan-foot"><button type="button" class="btn btn-gold small" data-plan="copy">${t('نسخ الخطة', 'Copy plan')}</button><button type="button" class="btn btn-outline small" data-plan="link">${t('انسخ رابط الخطة', 'Copy plan link')}</button><button type="button" class="btn btn-outline small" data-plan="export">${t('تصدير الخطة', 'Export plan')}</button></div>`;
 }
@@ -177,7 +177,7 @@ function choosePlan() {
 
 function planLink() {
   const { view, ...query } = sharedQuery();
-  return `${location.origin}${location.pathname}?${new URLSearchParams({ view, ...query, lang })}`;
+  return `${location.origin}${location.pathname}?${new URLSearchParams({ view, ...query, lang })}#planOut`;
 }
 
 const planText = () => $$('#planOut h4, #planOut .plan-role, #planOut li').map((x) => x.textContent).join('\n');
