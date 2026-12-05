@@ -1,0 +1,33 @@
+# The Virtuous State (الدولة الفاضلة)
+
+> An independent project, not a government website. Identity and USSD are simulations; the constitutional articles are the author’s proposals. Arabic and English. No accounts; nothing a visitor types on the website is sent to a server.
+
+Machine-readable catalogue: https://fadil369.github.io/sudan/agents/services.json
+Book text for search (JSON chunks: u = chapter id, h = heading, t = text): https://fadil369.github.io/sudan/assets/book/en/search.json and https://fadil369.github.io/sudan/assets/book/ar/search.json
+
+## Services
+- [Read the book in Arabic](https://fadil369.github.io/sudan/?view=services&item=read-ar): The complete Arabic edition, chapter by chapter, starting at the executive summary.
+- [Read the book in English](https://fadil369.github.io/sudan/?view=services&item=read-en): The complete English edition, with a print PDF.
+- [Watch the film](https://fadil369.github.io/sudan/?view=services&item=film): A documentary in English with machine-made Arabic subtitles.
+- [Listen to the conversations](https://fadil369.github.io/sudan/?view=services&item=audio): Two Arabic audio conversations that keep playing as you browse.
+- [Present the slides](https://fadil369.github.io/sudan/?view=services&item=slides): 21 slides to present or download.
+- [Look up the civic lexicon](https://fadil369.github.io/sudan/?view=services&item=lexicon): Greek, Nilotic and Arabic concepts with their institutional meaning.
+- [Estimate production impact](https://fadil369.github.io/sudan/?view=services&item=calculator): Change families and area to see illustrative estimates.
+- [Write a production pledge](https://fadil369.github.io/sudan/?view=services&item=pledge): Record what you or your circle will produce.
+- [Print the field worksheet](https://fadil369.github.io/sudan/?view=services&item=worksheet): A 90-day pledge sheet for circles and villages.
+- [Make a 90-day plan](https://fadil369.github.io/sudan/?view=services&item=planner): Choose a region, product and role to get a plan.
+- [Study the entrenched articles](https://fadil369.github.io/sudan/?view=services&item=articles): The proposed preamble and articles with their grounding.
+- [Try the identity and USSD simulator](https://fadil369.github.io/sudan/?view=services&item=identity): A simulation of selective disclosure. It issues no identity.
+- [Browse the atlas and archives](https://fadil369.github.io/sudan/?view=services&item=atlas): The timeline of civilisation and proposed archive hubs.
+- [Run the civic education check](https://fadil369.github.io/sudan/?view=services&item=paideia): Move the sliders to see the effect of each circle of education.
+- [Build a 500-day scenario](https://fadil369.github.io/sudan/?view=services&item=roadmap): Twelve tasks, each opening the next.
+- [Track corridors and initiatives](https://fadil369.github.io/sudan/?view=services&item=initiatives): Three corridors and five initiatives with their milestones.
+- [See your progress](https://fadil369.github.io/sudan/?view=services&item=workspace): Everything you have saved, in one place.
+- [Back up, move or delete your data](https://fadil369.github.io/sudan/?view=services&item=backup): Download a copy and restore it on another device.
+- [Publish a page to Google Sites](https://fadil369.github.io/sudan/?view=services&item=publish): Ready-made links to embed.
+
+## Step by step
+- [Get to know the project](https://fadil369.github.io/sudan/?view=journeys&item=newcomer): For a first-time visitor, in under an hour.
+- [Start a production circle](https://fadil369.github.io/sudan/?view=journeys&item=circle): For families, cooperatives and schools.
+- [Discuss the constitutional proposal](https://fadil369.github.io/sudan/?view=journeys&item=constitution): For students, researchers and discussion circles.
+- [Present the project to others](https://fadil369.github.io/sudan/?view=journeys&item=teach): For teachers and facilitators.
