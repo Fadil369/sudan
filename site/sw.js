@@ -1,12 +1,12 @@
 // Offline support: network first, falling back to what this device has already seen.
 // Film, audio and PDFs are never intercepted, so seeking (range requests) works as normal.
-const SHELL_CACHE = 'vs-shell-v1';
+const SHELL_CACHE = 'vs-shell-v2';
 const BOOK_CACHE = 'vs-offline-v1'; // filled by "Save for offline reading"
 const SHELL = [
   'index.html', 'manifest.webmanifest', 'assets/css/fonts.css', 'assets/css/app.css',
   'assets/js/app.js', 'assets/js/core.js', 'assets/js/router.js', 'assets/js/command.js', 'assets/js/production.js',
-  'assets/js/studio.js', 'assets/js/nus.js', 'assets/js/library.js', 'assets/js/media.js', 'assets/js/overview.js', 'assets/js/search.js',
-  'assets/data/platform.js', 'assets/data/media.js',
+  'assets/js/studio.js', 'assets/js/nus.js', 'assets/js/library.js', 'assets/js/media.js', 'assets/js/overview.js', 'assets/js/search.js', 'assets/js/platform.js',
+  'assets/data/platform.js', 'assets/data/media.js', 'assets/data/services.js',
   'assets/img/favicon.svg', 'assets/img/icon-192.png', 'assets/img/cover-ar.webp', 'assets/img/cover-en.webp', 'media/film-poster.webp',
 ];
 
