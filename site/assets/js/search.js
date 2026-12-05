@@ -21,7 +21,7 @@ function platformIndex() {
   for (const [view, ar, en] of [['os', 'خارطة الأيام الـ٥٠٠', '500-day roadmap'], ['home', 'سودان تُنتِج', 'Sudan Produces'], ['studio', 'مختبر الهوية والمواطنة', 'Identity studio'], ['nus', 'جمهورية النيل المتحدة', 'Nile United States'], ['library', 'المكتبة والكتاب', 'Library and book'], ['media', 'الفيلم والصوت والشرائح', 'Film, audio and slides']]) {
     add(t('صفحة', 'Page'), t(ar, en), `${ar} ${en}`, () => go(view));
   }
-  for (const x of serviceIndex()) add(t('خدمة', 'Service'), x.title, x.text, x.run);
+  for (const x of serviceIndex()) add(x.kind || t('خدمة', 'Service'), x.title, x.text, x.run);
   for (const x of OS_TASKS) add(t('مهمة', 'Task'), t(x.ar, x.en), `${x.ar} ${x.en}`, () => go('os', { anchor: 'osPhases' }));
   for (const a of ARTICLES) add(t('مادة دستورية', 'Article'), `${pick(a, 'num')}: ${pick(a, 'title')}`, `${a.titleAr} ${a.titleEn} ${a.bodyAr} ${a.bodyEn}`, () => { selectInStudio('article', a.id); go('studio', { mod: 'mod1' }); });
   for (const x of LEXICON) add(t('المعجم', 'Lexicon'), `${x.greek}: ${pick(x, 'sudan')}`, [x.greek, x.niloticAr, x.niloticEn, x.arabAr, x.arabEn, x.sudanAr, x.sudanEn, x.genAr, x.genEn].join(' '), () => { selectInStudio('lex', x.id); go('studio', { mod: 'mod2' }); });

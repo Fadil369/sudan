@@ -1,7 +1,7 @@
 // Query-string routing. Keeps the deep links printed in the books: ?view=…&mod=…&gs=1&lang=…&gform=… and #pledge.
 import { $, $$, lang, t } from './core.js';
 
-export const VIEWS = ['overview', 'os', 'home', 'studio', 'nus', 'library', 'media', 'services', 'journeys', 'account', 'about'];
+export const VIEWS = ['overview', 'os', 'home', 'studio', 'nus', 'library', 'media', 'services', 'journeys', 'ministries', 'account', 'about'];
 const KEEP = ['lang', 'gs', 'embed', 'gform'];
 const ROUTE_KEYS = ['mod', 'book', 'ch', 'h', 'item', 't', 'slide', 'region', 'product', 'role'];
 const TITLES = {
@@ -14,6 +14,7 @@ const TITLES = {
   media: ['الفيلم والصوت والعرض', 'Film, audio and slides'],
   services: ['الخدمات', 'Services'],
   journeys: ['خطوة بخطوة', 'Step by step'],
+  ministries: ['الوزارات المقترحة', 'Proposed ministries'],
   account: ['مساحتي', 'My workspace'],
   about: ['عن المنصة', 'About'],
 };

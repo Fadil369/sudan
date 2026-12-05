@@ -206,6 +206,7 @@ html[lang='en'] .ov-text h1 { font-size: clamp(2.7rem, 6.6vw, 4.7rem); }
 @media (max-width: 560px) { .book { grid-template-columns: minmax(0, 1fr); } .book-cover { width: 180px; } }
 .reader-bar { position: sticky; top: var(--top); z-index: 20; background: var(--sheet); border-bottom: 1px solid var(--line); }
 .reader-bar-inner { display: flex; gap: .35rem; align-items: center; padding-block: .4rem; overflow-x: auto; scrollbar-width: none; }
+#readerBody [id] { scroll-margin-top: calc(var(--top) + 66px); } /* clear the header and this toolbar */
 .tool-btn { flex: none; display: inline-flex; align-items: center; min-height: 36px; padding: .1rem .7rem; font-size: .86rem; font-weight: 500; background: transparent; border: 1px solid var(--line); border-radius: var(--r); text-decoration: none; color: var(--ink); white-space: nowrap; }
 .reader-meta { flex: 1; min-width: max-content; text-align: center; font-size: .82rem; color: var(--ink-2); }
 .toc-toggle { display: none; }
@@ -721,6 +722,8 @@ body.gs-bare .phase { display: none; }
 .hub-page ul.task-list { list-style: none; padding: 0; }
 .task-list li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .4rem 1rem; border-bottom: 1px solid var(--line); padding-block: .7rem; }
 .status { font-size: .85rem; color: var(--ink-2); }
+.sourced li { margin-bottom: .6rem; }
+.source { display: inline-block; font-size: .82rem; }
 .hub-page ol.steps { padding-inline-start: 1.6rem; }
 .steps > li { border-inline-start: 0; border-bottom: 1px solid var(--line); padding-bottom: 1rem; }
 .steps h2 { font-size: 1.15rem; }
