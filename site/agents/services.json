@@ -620,6 +620,619 @@
    ]
   }
  ],
+ "ministries": {
+  "note": "Bodies as the book proposes them; not the websites of any government body. No transactions.",
+  "cabinet": {
+   "text": {
+    "ar": "يتولى السلطة التنفيذية مجلس وزراء كفاءات وطنية برئاسة رئيس وزراء يختاره البرلمان القومي. يُشترط في أعضائه الكفاءة المهنية والنزاهة والحكمة العملية وفق معايير معلنة، وهو مسؤول تضامنيًا وفرديًا أمام المجلس الوطني.",
+    "en": "Executive power sits with a Cabinet of National Competence, led by a Prime Minister chosen by the National Parliament. Ministers must meet published standards of expertise, integrity and practical wisdom, and the Cabinet answers to the National Assembly both together and one by one."
+   },
+   "source": {
+    "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=appendix-c&h=%D8%A7%D9%84%D9%85%D8%A7%D8%AF%D8%A9-5-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D9%83%D9%81%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A1%D9%84%D8%A9-%D8%A7%D9%84%D8%A8%D8%B1%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9",
+    "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=appendix-c&h=article-5-the-executive-cabinet-of-competence-and-parliamentary-accountability"
+   }
+  },
+  "bodies": [
+   {
+    "id": "finance",
+    "kind": "ministry",
+    "title": {
+     "ar": "وزارة المالية والتخطيط الاقتصادي",
+     "en": "Ministry of Finance and Economic Planning"
+    },
+    "summary": {
+     "ar": "الإشراف المالي على الخزينة الرقمية الموحدة وعلى الأصول المنقولة من القطاع الأمني",
+     "en": "Runs the Single Treasury Account and receives the companies moved out of the security sector"
+    },
+    "page": "https://fadil369.github.io/sudan/?view=ministries&item=finance",
+    "says": [
+     {
+      "text": {
+       "ar": "الإشراف المالي على الخزينة الرقمية الموحدة التي تُدار تقنيًا في بنك السودان المركزي بمراقبة فورية من ديوان المراجعة القومي.",
+       "en": "Fiscal administration of the Single Treasury Account, operated at the Central Bank of Sudan and audited in real time by the National Audit Chamber."
+      },
+      "source": {
+       "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=appendix-c&h=%D8%A3.-%D8%A7%D9%84%D9%85%D9%8A%D8%AB%D8%A7%D9%82-%D8%A7%D9%84%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3%D9%8A-%D9%84%D9%84%D8%AE%D8%B2%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%88%D8%AD%D8%AF%D8%A9-single-treasury-account---sta",
+       "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=appendix-c&h=a.-founding-charter-of-the-single-treasury-account-sta"
+      }
+     },
+     {
+      "text": {
+       "ar": "تؤول إليها وإلى البنك المركزي ملكية وإدارة الشركات المدنية والتجارية وشركات الذهب والتصدير التابعة للقوات النظامية والمليشيات المنحلة.",
+       "en": "With the Central Bank, takes over ownership and management of the civilian, commercial, gold and export companies tied to the armed forces, security services and dissolved militia."
+      },
+      "source": {
+       "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=ch5&h=%D8%A7%D9%84%D8%B1%D9%83%D9%8A%D8%B2%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89-%D8%A7%D9%84%D8%AA%D8%AC%D8%B1%D9%8A%D8%AF-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A-%D9%88%D8%A7%D9%84%D8%AD%D8%B8%D8%B1-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B3%D9%8A-%D8%A7%D9%84%D8%B5%D8%A7%D8%B1%D9%85",
+       "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=ch5&h=pillar-one-economic-divestiture-and-strict-political-prohibition"
+      }
+     },
+     {
+      "text": {
+       "ar": "تشرف مع بنك السودان المركزي على بورصة وطنية منظمة للذهب.",
+       "en": "Supervises a regulated Sudanese Gold Exchange together with the Central Bank of Sudan."
+      },
+      "source": {
+       "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=ch7&h=%D8%A7%D9%84%D8%AB%D8%B1%D9%88%D8%A9-%D8%A7%D9%84%D9%85%D8%B9%D8%AF%D9%86%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%AA%D9%81%D9%83%D9%8A%D9%83-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D8%A7%D9%84%D8%B8%D9%84-%D9%88%D8%A7%D9%84%D8%AA%D9%87%D8%B1%D9%8A%D8%A8",
+       "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=ch7&h=mineral-wealth-and-gold-dismantling-the-shadow-economy-and-smuggling"
+      }
+     }
+    ],
+    "target": {
+     "text": {
+      "ar": "مع البنك المركزي وبورصة الذهب وهيئة الأراضي: مرور ١٠٠٪ من إيرادات الجمارك والموانئ والتعدين عبر الخزينة الموحدة (١٨ شهرًا)، ومرور ٨٠٪ على الأقل من صادرات الذهب عبر القنوات الرسمية (خلال ٥ سنوات).",
+      "en": "With the Central Bank, Gold Exchange and Land Commission: route 100% of customs, port and mining revenue through the Treasury Account (18 months), and bring at least 80% of gold exports into official channels (within 5 years)."
+     },
+     "source": {
+      "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=ch13&h=%D9%85%D8%B5%D9%81%D9%88%D9%81%D8%A9-%D9%85%D8%A4%D8%B4%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D9%83%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D9%82%D8%A7%D8%A8%D9%84%D8%A9-%D9%84%D9%84%D9%82%D9%8A%D8%A7%D8%B3-kpis-matrix",
+      "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=ch13&h=quantitative-key-performance-indicators-matrix-kpis-matrix"
+     }
+    }
+   },
+   {
+    "id": "defence",
+    "kind": "ministry",
+    "title": {
+     "ar": "وزارة الدفاع المدنية",
+     "en": "Civilian Ministry of Defense"
+    },
+    "summary": {
+     "ar": "إشراف مدني على الصناعات الدفاعية ودمج المقاتلين في جيش وطني واحد",
+     "en": "Civilian oversight of defence industry and of integration into one national army"
+    },
+    "page": "https://fadil369.github.io/sudan/?view=ministries&item=defence",
+    "says": [
+     {
+      "text": {
+       "ar": "تبقى المصانع الدفاعية البحتة (الذخيرة والصيانة والعتاد) وحدها تحت إشرافها، بميزانيات تخضع لرقابة البرلمان وديوان المراجعة القومي.",
+       "en": "Keeps oversight of pure defence plants only (ammunition, maintenance and defensive hardware), with budgets scrutinised by Parliament and the National Audit Chamber."
+      },
+      "source": {
+       "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=ch5&h=%D8%A7%D9%84%D8%B1%D9%83%D9%8A%D8%B2%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89-%D8%A7%D9%84%D8%AA%D8%AC%D8%B1%D9%8A%D8%AF-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A-%D9%88%D8%A7%D9%84%D8%AD%D8%B8%D8%B1-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B3%D9%8A-%D8%A7%D9%84%D8%B5%D8%A7%D8%B1%D9%85",
+       "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=ch5&h=pillar-one-economic-divestiture-and-strict-political-prohibition"
+      }
+     },
+     {
+      "text": {
+       "ar": "مع لجنة الفحص المشتركة: فحص سجل كل مقاتل على حدة، واستبعاد مرتكبي الانتهاكات، وتوزيع المقبولين أفرادًا على وحدات قومية مختلطة.",
+       "en": "With a joint vetting panel: screens individual records, excludes perpetrators and assigns qualified recruits to mixed national units."
+      },
+      "source": {
+       "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=ch5&h=%D9%85%D8%B9%D8%A7%D9%8A%D9%8A%D8%B1-%D8%A7%D9%84%D8%AA%D9%85%D8%AD%D9%8A%D8%B5-vetting-%D9%88%D9%85%D8%B3%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%AD%D9%88%D9%8A%D9%84-%D8%A5%D9%84%D9%89-%D9%81%D9%8A%D8%A7%D9%84%D9%82-%D9%85%D8%AF%D9%86%D9%8A%D8%A9-%D9%84%D9%84%D8%A5%D8%B9%D9%85%D8%A7%D8%B1",
+       "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=ch5&h=individual-vetting-standards-and-civilian-reconstruction-corps-transition-pathways"
+      }
+     },
+     {
+      "text": {
+       "ar": "مع وزارة الداخلية ولجنة الأمن البرلمانية: إعادة تأسيس العقيدة العسكرية على الدفاع عن الدستور والحدود لا الحكم، وإصلاح القبول بالكلية العسكرية على أساس الجدارة.",
+       "en": "With the Ministry of Interior and the Parliamentary Security Committee: re-anchors military doctrine on defending the constitution and borders, not ruling, and puts military academy admission on merit."
+      },
+      "source": {
+       "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=appendix-c&h=%D8%AB%D8%A7%D9%84%D8%AB%D8%A7-%D8%A7%D9%84%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%A7%D9%84%D8%AA%D8%B4%D8%BA%D9%8A%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D8%AC%D8%B9%D9%8A%D8%A9-%D9%84%D8%A5%D8%B5%D9%84%D8%A7%D8%AD-%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D8%A3%D9%85%D9%86%D9%8A-%D9%88%D8%A7%D9%84%D8%AA%D8%AC%D8%B1%D9%8A%D8%AF-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A-ssr-military-commercial-divestiture-operational-checklist",
+       "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=appendix-c&h=iii.-operational-checklist-for-security-sector-reform-and-military-commercial-divestiture-ssr-ddr"
+      }
+     }
+    ],
+    "target": {
+     "text": {
+      "ar": "مع وزارة المالية ولجنة التسريح وإعادة الدمج: نقل ١٠٠٪ من الأصول التجارية للقطاع الأمني إلى الخزينة العامة (١٨ شهرًا)، وتسريح ودمج ٨٥٪ على الأقل من مقاتلي المليشيات والمجموعات المسلحة (٤ سنوات).",
+      "en": "With Finance and the DDR Commission: move 100% of security-sector commercial assets to the public treasury (18 months), and demobilise and reintegrate at least 85% of militia and armed-group combatants (4 years)."
+     },
+     "source": {
+      "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=ch13&h=%D9%85%D8%B5%D9%81%D9%88%D9%81%D8%A9-%D9%85%D8%A4%D8%B4%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D9%83%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D9%82%D8%A7%D8%A8%D9%84%D8%A9-%D9%84%D9%84%D9%82%D9%8A%D8%A7%D8%B3-kpis-matrix",
+      "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=ch13&h=quantitative-key-performance-indicators-matrix-kpis-matrix"
+     }
+    }
+   },
+   {
+    "id": "interior",
+    "kind": "ministry",
+    "title": {
+     "ar": "وزارة الداخلية",
+     "en": "Ministry of Interior"
+    },
+    "summary": {
+     "ar": "شرطة مدنية موحدة تتولى الأمن الداخلي بدلًا من الجيش",
+     "en": "A single civilian police force takes over internal security from the army"
+    },
+    "page": "https://fadil369.github.io/sudan/?view=ministries&item=interior",
+    "says": [
+     {
+      "text": {
+       "ar": "تخضع لها، وللنيابة العامة والقضاء، شرطة مدنية موحدة ومحترفة تتولى وحدها الأمن الداخلي وحماية المدنيين وإنفاذ القانون.",
+       "en": "A unified professional civilian police force, accountable to the Ministry, the Public Prosecution and the judiciary, alone handles internal security, protection of civilians and law enforcement."
+      },
+      "source": {
+       "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=ch5&h=%D8%A7%D9%84%D8%B1%D9%83%D9%8A%D8%B2%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%D8%A9-%D8%A7%D9%84%D9%81%D8%B5%D9%84-%D8%A7%D9%84%D9%88%D8%B8%D9%8A%D9%81%D9%8A-%D9%88%D8%A7%D9%84%D8%B6%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D8%B9%D9%8A%D8%B4%D9%8A-%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85-%D9%84%D8%B7%D8%A8%D9%82%D8%A9-%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D8%B3",
+       "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=ch5&h=pillar-three-functional-separation-and-dignified-material-sufficiency-for-guardians"
+      }
+     },
+     {
+      "text": {
+       "ar": "يُسحب الجيش من المدن ومن ضبط النظام العام، ولا يُنشر داخليًا إلا في طوارئ قصوى معلنة بموافقة برلمانية مسببة ومؤقتة.",
+       "en": "The army is withdrawn from cities and public-order policing; it deploys at home only in a declared extreme emergency, with reasoned and time-limited approval from Parliament."
+      },
+      "source": {
+       "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=ch5&h=%D8%A7%D9%84%D8%B1%D9%83%D9%8A%D8%B2%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%D8%A9-%D8%A7%D9%84%D9%81%D8%B5%D9%84-%D8%A7%D9%84%D9%88%D8%B8%D9%8A%D9%81%D9%8A-%D9%88%D8%A7%D9%84%D8%B6%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D8%B9%D9%8A%D8%B4%D9%8A-%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85-%D9%84%D8%B7%D8%A8%D9%82%D8%A9-%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D8%B3",
+       "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=ch5&h=pillar-three-functional-separation-and-dignified-material-sufficiency-for-guardians"
+      }
+     },
+     {
+      "text": {
+       "ar": "مع وزارة الدفاع ولجنة الأمن البرلمانية: نقل كل أعمال الشرطة الداخلية إلى شرطة مدنية محترفة.",
+       "en": "With the Ministry of Defense and the Parliamentary Security Committee: transfers all internal policing to professional civil police."
+      },
+      "source": {
+       "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=appendix-c&h=%D8%AB%D8%A7%D9%84%D8%AB%D8%A7-%D8%A7%D9%84%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%A7%D9%84%D8%AA%D8%B4%D8%BA%D9%8A%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D8%AC%D8%B9%D9%8A%D8%A9-%D9%84%D8%A5%D8%B5%D9%84%D8%A7%D8%AD-%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D8%A3%D9%85%D9%86%D9%8A-%D9%88%D8%A7%D9%84%D8%AA%D8%AC%D8%B1%D9%8A%D8%AF-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A-ssr-military-commercial-divestiture-operational-checklist",
+       "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=appendix-c&h=iii.-operational-checklist-for-security-sector-reform-and-military-commercial-divestiture-ssr-ddr"
+      }
+     }
+    ],
+    "target": null
+   },
+   {
+    "id": "justice",
+    "kind": "ministry",
+    "title": {
+     "ar": "وزارة العدل",
+     "en": "Ministry of Justice"
+    },
+    "summary": {
+     "ar": "تشريع حظر النشاط التجاري والسياسي للقوات النظامية",
+     "en": "Legislates the ban on commercial and political activity by uniformed forces"
+    },
+    "page": "https://fadil369.github.io/sudan/?view=ministries&item=justice",
+    "says": [
+     {
+      "text": {
+       "ar": "مع البرلمان القومي: إصدار قانون حظر النشاط التجاري والسياسي للقوات النظامية، وإلغاء الإعفاءات الضريبية والجمركية الاستثنائية لشركاتها.",
+       "en": "With the National Parliament: enacts a law banning commercial and political activity by uniformed forces and revokes the special tax and customs exemptions of their companies."
+      },
+      "source": {
+       "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=appendix-c&h=%D8%AB%D8%A7%D9%84%D8%AB%D8%A7-%D8%A7%D9%84%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%A7%D9%84%D8%AA%D8%B4%D8%BA%D9%8A%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D8%AC%D8%B9%D9%8A%D8%A9-%D9%84%D8%A5%D8%B5%D9%84%D8%A7%D8%AD-%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D8%A3%D9%85%D9%86%D9%8A-%D9%88%D8%A7%D9%84%D8%AA%D8%AC%D8%B1%D9%8A%D8%AF-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A-ssr-military-commercial-divestiture-operational-checklist",
+       "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=appendix-c&h=iii.-operational-checklist-for-security-sector-reform-and-military-commercial-divestiture-ssr-ddr"
+      }
+     },
+     {
+      "text": {
+       "ar": "عضو في لجنة التدقيق الجنائي ونقل الأصول الأمنية، مع ديوان المراجعة القومي والبنك المركزي ومدققين دوليين مستقلين.",
+       "en": "Sits on the commission for forensic audit and transfer of security assets, with the National Audit Chamber, the Central Bank and independent international auditors."
+      },
+      "source": {
+       "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=ch5&h=%D8%A8%D8%B1%D9%88%D8%AA%D9%88%D9%83%D9%88%D9%84-%D8%A7%D9%84%D8%AA%D8%AF%D9%82%D9%8A%D9%82-%D8%A7%D9%84%D8%AC%D9%86%D8%A7%D8%A6%D9%8A-%D9%88%D9%86%D9%82%D9%84-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D9%84%D9%8A%D8%B4%D9%8A%D8%A7%D9%88%D9%8A%D8%A9-%D8%A5%D9%84%D9%89-%D8%B5%D9%86%D8%AF%D9%88%D9%82-%D8%A7%D9%84%D8%A7%D8%A6%D8%AA%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A",
+       "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=ch5&h=forensic-audit-protocol-and-transfer-of-militarymilitia-firms-to-the-civilian-sovereign-reconstruction-trust"
+      }
+     },
+     {
+      "text": {
+       "ar": "القضاء مستقل ماليًا وإداريًا عن السلطة التنفيذية، والمحكمة الدستورية العليا هي الحارس الأعلى للدستور.",
+       "en": "The courts stay financially and administratively independent of the executive, with a Supreme Constitutional Court as the highest guardian of the constitution."
+      },
+      "source": {
+       "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=appendix-c&h=%D8%A7%D9%84%D9%85%D8%A7%D8%AF%D8%A9-7-%D8%A7%D9%84%D9%85%D8%AD%D9%83%D9%85%D8%A9-%D8%A7%D9%84%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D9%84%D9%8A%D8%A7-%D9%88%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D9%82%D8%B6%D8%A7%D8%A1",
+       "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=appendix-c&h=article-7-the-supreme-constitutional-court-and-judicial-independence"
+      }
+     }
+    ],
+    "target": null
+   },
+   {
+    "id": "education",
+    "kind": "ministry",
+    "title": {
+     "ar": "وزارة التربية والتعليم العالي",
+     "en": "Ministries of Education and Higher Education"
+    },
+    "summary": {
+     "ar": "تعليم أساسي مجاني، وإعادة بناء المدارس، ومنهج للمواطنة",
+     "en": "Free basic education, rebuilt schools and a curriculum for citizenship"
+    },
+    "page": "https://fadil369.github.io/sudan/?view=ministries&item=education",
+    "says": [
+     {
+      "text": {
+       "ar": "التعليم الأساسي حق دستوري إلزامي ومجاني، بمناهج تنمّي التفكير الناقد والتعددية والمواطنة والتاريخ المشترك.",
+       "en": "Basic education is a compulsory, free constitutional right, with curricula that build critical thinking, pluralism, citizenship and a shared history."
+      },
+      "source": {
+       "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=appendix-c&h=%D8%A7%D9%84%D9%85%D8%A7%D8%AF%D8%A9-11-%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D8%A7%D9%85%D9%84%D8%A9-%D9%88%D8%A7%D9%84%D8%B9%D8%AF%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%AA%D8%B5%D8%A7%D9%84%D8%AD%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84%D9%8A%D8%A9",
+       "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=appendix-c&h=article-11-comprehensive-civic-education-paideia-and-restorative-transitional-justice"
+      }
+     },
+     {
+      "text": {
+       "ar": "برنامج إعادة الإعمار التعليمي: صندوق قومي لتأهيل المدارس والجامعات، ومراكز تعلم مجتمعية سريعة، ومنصات رقمية هجينة للنازحين واللاجئين.",
+       "en": "The education reconstruction programme: a national fund to rehabilitate schools and universities, rapid community learning centres, and hybrid digital platforms for displaced and refugee learners."
+      },
+      "source": {
+       "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=ch11&h=%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D9%82%D9%88%D9%85%D9%8A-%D9%84%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%A5%D8%B9%D9%85%D8%A7%D8%B1-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D8%B7%D8%A7%D8%B1%D8%A6-%D9%88%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AF%D8%A7%D9%85",
+       "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=ch11&h=the-national-program-for-emergency-and-sustainable-educational-reconstruction"
+      }
+     },
+     {
+      "text": {
+       "ar": "حد محمي لا يقل عن ٦٪ من الناتج المحلي للتعليم في المرحلة التأسيسية، ومنح للأقاليم المتأثرة بالحرب.",
+       "en": "A protected floor of at least 6% of GDP for education in the founding phase, with scholarships for war-affected regions."
+      },
+      "source": {
+       "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=ch11&h=%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D9%82%D9%88%D9%85%D9%8A-%D9%84%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%A5%D8%B9%D9%85%D8%A7%D8%B1-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D8%B7%D8%A7%D8%B1%D8%A6-%D9%88%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AF%D8%A7%D9%85",
+       "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=ch11&h=the-national-program-for-emergency-and-sustainable-educational-reconstruction"
+      }
+     },
+     {
+      "text": {
+       "ar": "مناهج للتاريخ الحضاري المشترك، والمنطق والتفكير الناقد والثقافة الإعلامية الرقمية، وإحياء العلوم والرياضة والفنون.",
+       "en": "Curricula in shared civilisational history; logic, critical reasoning and digital media literacy; and a revival of science, sport and the arts."
+      },
+      "source": {
+       "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=ch11&h=%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D8%A7%D9%84%D9%85%D9%86%D8%A7%D9%87%D8%AC-%D9%88%D8%A5%D8%B1%D8%B3%D8%A7%D8%A1-%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D9%8A%D8%A9",
+       "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=ch11&h=curriculum-overhaul-and-constitutional-civic-education"
+      }
+     }
+    ],
+    "target": {
+     "text": {
+      "ar": "مع مفوضية العدالة الانتقالية: عودة ٩٠٪ على الأقل من الأطفال النازحين إلى المدارس (٢٤ شهرًا)، وتخصيص ٦٪ على الأقل من الناتج المحلي للتعليم.",
+      "en": "With the transitional justice commission: return at least 90% of displaced children to school (24 months) and spend at least 6% of GDP on education."
+     },
+     "source": {
+      "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=ch13&h=%D9%85%D8%B5%D9%81%D9%88%D9%81%D8%A9-%D9%85%D8%A4%D8%B4%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D9%83%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D9%82%D8%A7%D8%A8%D9%84%D8%A9-%D9%84%D9%84%D9%82%D9%8A%D8%A7%D8%B3-kpis-matrix",
+      "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=ch13&h=quantitative-key-performance-indicators-matrix-kpis-matrix"
+     }
+    }
+   },
+   {
+    "id": "planning-council",
+    "kind": "body",
+    "title": {
+     "ar": "المجلس الأعلى للتخطيط الاستراتيجي",
+     "en": "Supreme Council for Strategic Planning"
+    },
+    "summary": {
+     "ar": "خبرة مستقلة تضع الخطة العشرية بلا أي سلطة تنفيذية أو قسرية",
+     "en": "Independent expertise that drafts the ten-year plan, with no executive or coercive power"
+    },
+    "page": "https://fadil369.github.io/sudan/?view=ministries&item=planning-council",
+    "says": [
+     {
+      "text": {
+       "ar": "يصوغ الخطط القومية العشرية ويدقق جدوى المشاريع الكبرى، وتُعرض كل خططه على البرلمان القومي ليقرها أو يعدلها أو يرفضها.",
+       "en": "Drafts ten-year national development plans and tests the feasibility of major projects; Parliament adopts, amends or rejects everything it proposes."
+      },
+      "source": {
+       "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=appendix-c&h=%D8%A7%D9%84%D9%85%D8%A7%D8%AF%D8%A9-6-%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89-%D9%84%D9%84%D8%AA%D8%AE%D8%B7%D9%8A%D8%B7-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A-%D8%A7%D9%84%D8%B9%D9%86%D8%B5%D8%B1-%D8%A7%D9%84%D9%85%D8%B9%D8%B1%D9%81%D9%8A-%D8%BA%D9%8A%D8%B1-%D8%A7%D9%84%D9%82%D9%87%D8%B1%D9%8A",
+       "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=appendix-c&h=article-6-the-supreme-council-for-strategic-planning-non-coercive-epistemic-pillar"
+      }
+     },
+     {
+      "text": {
+       "ar": "١٥ عضوًا متفرغًا، ترشحهم لجنة مهنية مستقلة ويصادق عليهم البرلمان بأغلبية الثلثين لولاية ست سنوات تُجدد مرة واحدة.",
+       "en": "Fifteen full-time members, shortlisted by an independent professional committee and confirmed by a two-thirds vote of Parliament for six-year terms, renewable once."
+      },
+      "source": {
+       "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=appendix-c&h=%D8%A8.-%D8%A7%D9%84%D9%85%D9%8A%D8%AB%D8%A7%D9%82-%D8%A7%D9%84%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3%D9%8A-%D9%84%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89-%D9%84%D9%84%D8%AA%D8%AE%D8%B7%D9%8A%D8%B7-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A",
+       "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=appendix-c&h=b.-founding-charter-of-the-supreme-council-for-strategic-planning"
+      }
+     },
+     {
+      "text": {
+       "ar": "يصدر تقييم الأثر قبل إجازة المشاريع الكبرى، ويدير المرصد القومي للبيانات، ويرفع تقارير علنية نصف سنوية.",
+       "en": "Issues impact assessments before major projects are approved, runs a national data observatory and publishes progress-gap reports twice a year."
+      },
+      "source": {
+       "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=appendix-c&h=%D8%A8.-%D8%A7%D9%84%D9%85%D9%8A%D8%AB%D8%A7%D9%82-%D8%A7%D9%84%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3%D9%8A-%D9%84%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89-%D9%84%D9%84%D8%AA%D8%AE%D8%B7%D9%8A%D8%B7-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A",
+       "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=appendix-c&h=b.-founding-charter-of-the-supreme-council-for-strategic-planning"
+      }
+     },
+     {
+      "text": {
+       "ar": "لا يملك إصدار أوامر ملزمة للوزارات، ولا إدارة أموال المشاريع، ولا فرض ضرائب أو قيود أمنية.",
+       "en": "It cannot give binding orders to ministries, administer project money, or levy taxes or security restrictions."
+      },
+      "source": {
+       "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=appendix-c&h=%D8%A8.-%D8%A7%D9%84%D9%85%D9%8A%D8%AB%D8%A7%D9%82-%D8%A7%D9%84%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3%D9%8A-%D9%84%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89-%D9%84%D9%84%D8%AA%D8%AE%D8%B7%D9%8A%D8%B7-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A",
+       "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=appendix-c&h=b.-founding-charter-of-the-supreme-council-for-strategic-planning"
+      }
+     }
+    ],
+    "target": {
+     "text": {
+      "ar": "مع الصندوق القومي للتمويل الإنتاجي: خفض الفقر المدقع بنسبة ٣٠٪، وتمويل ٢٥٠ ألف منشأة صغيرة ومتوسطة على الأقل، ومضاعفة إنتاجية مشروع الجزيرة (من السنة الثانية إلى السابعة).",
+      "en": "With the National Productive Finance Fund: cut extreme poverty by 30%, finance at least 250,000 small and medium firms, and double yields across the Gezira Scheme (years 2 to 7)."
+     },
+     "source": {
+      "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=ch13&h=%D9%85%D8%B5%D9%81%D9%88%D9%81%D8%A9-%D9%85%D8%A4%D8%B4%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D9%83%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D9%82%D8%A7%D8%A8%D9%84%D8%A9-%D9%84%D9%84%D9%82%D9%8A%D8%A7%D8%B3-kpis-matrix",
+      "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=ch13&h=quantitative-key-performance-indicators-matrix-kpis-matrix"
+     }
+    }
+   },
+   {
+    "id": "civil-service",
+    "kind": "body",
+    "title": {
+     "ar": "مفوضية الجدارة وإصلاح الخدمة المدنية",
+     "en": "Merit Commission for civil service renewal"
+    },
+    "summary": {
+     "ar": "التعيين والترقية بالمنافسة لا بالمحاصصة",
+     "en": "Appointment and promotion by open competition, not quotas"
+    },
+    "page": "https://fadil369.github.io/sudan/?view=ministries&item=civil-service",
+    "says": [
+     {
+      "text": {
+       "ar": "إعادة بناء الخدمة المدنية بتعيين وترقية إلكترونيين وتنافسيين لا يعرف فيهما المقيّم صاحب الملف، يقيسان الكفاءة التخصصية والأخلاقية.",
+       "en": "Rebuilds the civil service through blind competitive electronic examinations that assess specialist and ethical competence."
+      },
+      "source": {
+       "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=ch9&h=%D8%AD%D9%88%D9%83%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89-%D9%84%D9%84%D8%AA%D8%AE%D8%B7%D9%8A%D8%B7-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A-%D9%88%D8%A5%D8%B5%D9%84%D8%A7%D8%AD-%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A%D8%A9",
+       "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=ch9&h=governance-of-the-supreme-council-for-strategic-planning-and-civil-service-reform"
+      }
+     },
+     {
+      "text": {
+       "ar": "حظر الفصل أو التعيين لأسباب سياسية أو جهوية، وربط الأجور بمؤشرات أداء واضحة.",
+       "en": "Bans political or regional dismissal and appointment, and ties pay to transparent performance indicators."
+      },
+      "source": {
+       "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=ch9&h=%D8%AD%D9%88%D9%83%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89-%D9%84%D9%84%D8%AA%D8%AE%D8%B7%D9%8A%D8%B7-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A-%D9%88%D8%A5%D8%B5%D9%84%D8%A7%D8%AD-%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A%D8%A9",
+       "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=ch9&h=governance-of-the-supreme-council-for-strategic-planning-and-civil-service-reform"
+      }
+     }
+    ],
+    "target": {
+     "text": {
+      "ar": "ضمن مؤشرات الدستور والحكم الرشيد (مسؤوليتها على البرلمان القومي والمحكمة الدستورية): شغل ١٠٠٪ من وظائف الخدمة المدنية العليا عبر منافسات رقمية مفتوحة (من السنة الثانية إلى الرابعة).",
+      "en": "In the book’s table this target belongs to Parliament and the Constitutional Court: fill 100% of senior civil service posts through open digital merit competitions (years 2 to 4)."
+     },
+     "source": {
+      "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=ch13&h=%D9%85%D8%B5%D9%81%D9%88%D9%81%D8%A9-%D9%85%D8%A4%D8%B4%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D9%83%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D9%82%D8%A7%D8%A8%D9%84%D8%A9-%D9%84%D9%84%D9%82%D9%8A%D8%A7%D8%B3-kpis-matrix",
+      "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=ch13&h=quantitative-key-performance-indicators-matrix-kpis-matrix"
+     }
+    }
+   },
+   {
+    "id": "audit",
+    "kind": "body",
+    "title": {
+     "ar": "ديوان المراجعة القومي",
+     "en": "National Audit Chamber"
+    },
+    "summary": {
+     "ar": "رقابة فورية على المال العام والأصول المنقولة",
+     "en": "Real-time audit of public money and of the transferred assets"
+    },
+    "page": "https://fadil369.github.io/sudan/?view=ministries&item=audit",
+    "says": [
+     {
+      "text": {
+       "ar": "يراقب الخزينة الرقمية الموحدة فوريًا.",
+       "en": "Audits the Single Treasury Account in real time."
+      },
+      "source": {
+       "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=appendix-c&h=%D8%A3.-%D8%A7%D9%84%D9%85%D9%8A%D8%AB%D8%A7%D9%82-%D8%A7%D9%84%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3%D9%8A-%D9%84%D9%84%D8%AE%D8%B2%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%88%D8%AD%D8%AF%D8%A9-single-treasury-account---sta",
+       "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=appendix-c&h=a.-founding-charter-of-the-single-treasury-account-sta"
+      }
+     },
+     {
+      "text": {
+       "ar": "تُورَّد كل الإيرادات العامة إلى الخزينة الموحدة، وتُدار الموارد السيادية تحت رقابة البرلمان والمراجع العام.",
+       "en": "All public revenue goes into the Treasury Account, and sovereign resources are managed under the scrutiny of Parliament and the Auditor General."
+      },
+      "source": {
+       "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=appendix-c&h=%D8%A7%D9%84%D9%85%D8%A7%D8%AF%D8%A9-9-%D8%B3%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B1%D8%AF-%D8%A7%D9%84%D8%AE%D8%B2%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%88%D8%AD%D8%AF%D8%A9-%D9%88%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B7%D8%A8%D9%82%D8%A9-%D8%A7%D9%84%D9%88%D8%B3%D8%B7%D9%89",
+       "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=appendix-c&h=article-9-sovereign-resource-governance-single-treasury-account-sta-and-middle-class-protection"
+      }
+     },
+     {
+      "text": {
+       "ar": "مع لجنة تصفية مستقلة: حصر كل الشركات والمزارع والمناجم والعقارات المسجلة للقوات النظامية والدعم السريع وواجهاتها، في سجل علني (الأشهر ١–٦).",
+       "en": "With an independent divestiture commission: inventories every company, farm, mine and property registered to the forces, the RSF or their fronts, in a public register (months 1 to 6)."
+      },
+      "source": {
+       "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=appendix-c&h=%D8%AB%D8%A7%D9%84%D8%AB%D8%A7-%D8%A7%D9%84%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%A7%D9%84%D8%AA%D8%B4%D8%BA%D9%8A%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D8%AC%D8%B9%D9%8A%D8%A9-%D9%84%D8%A5%D8%B5%D9%84%D8%A7%D8%AD-%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D8%A3%D9%85%D9%86%D9%8A-%D9%88%D8%A7%D9%84%D8%AA%D8%AC%D8%B1%D9%8A%D8%AF-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A-ssr-military-commercial-divestiture-operational-checklist",
+       "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=appendix-c&h=iii.-operational-checklist-for-security-sector-reform-and-military-commercial-divestiture-ssr-ddr"
+      }
+     }
+    ],
+    "target": null
+   },
+   {
+    "id": "land",
+    "kind": "body",
+    "title": {
+     "ar": "الهيئة القومية المستقلة للأراضي",
+     "en": "Independent National Land Commission"
+    },
+    "summary": {
+     "ar": "مسح رقمي للأراضي وتسوية قانونية لنظام الحواكير",
+     "en": "A digital land survey and a legal settlement of the Hawakeer system"
+    },
+    "page": "https://fadil369.github.io/sudan/?view=ministries&item=land",
+    "says": [
+     {
+      "text": {
+       "ar": "هيئة متخصصة خارج المحاصصة تجري مسحًا جيوديسيًا ورقميًا للأراضي الزراعية والرعوية والسكنية وتنشئ سجلًا عقاريًا قوميًا موحدًا.",
+       "en": "A specialist body outside party quotas that surveys farm, grazing and residential land and builds one national land registry."
+      },
+      "source": {
+       "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=ch7&h=%D8%A7%D9%84%D8%A3%D8%B1%D8%A7%D8%B6%D9%8A-%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D9%8A%D8%A9-%D9%88%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%AD%D9%88%D8%A7%D9%83%D9%8A%D8%B1-%D9%88%D8%AA%D8%AD%D8%AF%D9%8A%D8%AB-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D8%A7%D9%84%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9",
+       "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=ch7&h=agricultural-land-the-hawakeer-system-and-modernizing-the-gezira-scheme"
+      }
+     },
+     {
+      "text": {
+       "ar": "تعمل على تسوية قانونية للحواكير بالتنسيق مع القضاء والإدارات المحلية.",
+       "en": "Works through a legal settlement of Hawakeer land with the judiciary and local administrations."
+      },
+      "source": {
+       "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=ch7&h=%D8%A3.-%D8%A2%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D8%AC%D9%84-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A-%D9%88%D8%AA%D8%B3%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D8%AD%D9%88%D8%A7%D9%83%D9%8A%D8%B1-%D8%A5%D9%84%D9%89-%D8%AD%D9%8A%D8%A7%D8%B2%D8%A7%D8%AA-%D9%85%D8%B3%D8%AC%D9%84%D8%A9-hawakeer-to-title",
+       "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=ch7&h=a.-digital-cadastral-registry-and-the-hawakeer-to-title-settlement-protocol"
+      }
+     }
+    ],
+    "target": {
+     "text": {
+      "ar": "مع وزارة المالية والبنك المركزي وبورصة الذهب: التسجيل الرقمي لما لا يقل عن ٦٠٪ من الأراضي الزراعية (خلال ٥ سنوات).",
+      "en": "With Finance, the Central Bank and the Gold Exchange: digitally register at least 60% of agricultural land (within 5 years)."
+     },
+     "source": {
+      "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=ch13&h=%D9%85%D8%B5%D9%81%D9%88%D9%81%D8%A9-%D9%85%D8%A4%D8%B4%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D9%83%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D9%82%D8%A7%D8%A8%D9%84%D8%A9-%D9%84%D9%84%D9%82%D9%8A%D8%A7%D8%B3-kpis-matrix",
+      "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=ch13&h=quantitative-key-performance-indicators-matrix-kpis-matrix"
+     }
+    }
+   },
+   {
+    "id": "revenue",
+    "kind": "body",
+    "title": {
+     "ar": "المفوضية القومية المستقلة لقسمة الإيرادات وتخصيص الموارد",
+     "en": "Independent National Revenue Allocation Commission"
+    },
+    "summary": {
+     "ar": "تحويل حصص الأقاليم آليًا وفق معادلة معلنة",
+     "en": "Sends each region its share automatically by a published formula"
+    },
+    "page": "https://fadil369.github.io/sudan/?view=ministries&item=revenue",
+    "says": [
+     {
+      "text": {
+       "ar": "تُربط بالخزينة الرقمية الموحدة لتنفيذ تحويلات شهرية تلقائية للأقاليم وفق معادلة رياضية معلنة.",
+       "en": "Connected to the Single Treasury Account to make automatic monthly transfers to the regions by a public formula."
+      },
+      "source": {
+       "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=ch12&h=%D8%B5%D9%8A%D8%BA%D8%A9-%D8%B9%D8%A7%D8%AF%D9%84%D8%A9-%D9%88%D8%B4%D9%81%D8%A7%D9%81%D8%A9-%D9%84%D9%82%D8%B3%D9%85%D8%A9-%D8%A7%D9%84%D8%AB%D8%B1%D9%88%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B1%D8%AF-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AF%D9%8A%D8%A9",
+       "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=ch12&h=a-transparent-equitable-formula-for-sovereign-wealth-and-revenue-sharing"
+      }
+     },
+     {
+      "text": {
+       "ar": "معايير المعادلة: السكان ٣٥٪، والفجوة التنموية ٣٠٪، والإنتاج والموارد المحلية ٢٠٪، والجهد الإيرادي والحوكمة ١٥٪.",
+       "en": "The formula weighs population 35%, development gap 30%, local production and resources 20%, and revenue effort and good governance 15%."
+      },
+      "source": {
+       "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=ch12&h=%D8%B5%D9%8A%D8%BA%D8%A9-%D8%B9%D8%A7%D8%AF%D9%84%D8%A9-%D9%88%D8%B4%D9%81%D8%A7%D9%81%D8%A9-%D9%84%D9%82%D8%B3%D9%85%D8%A9-%D8%A7%D9%84%D8%AB%D8%B1%D9%88%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B1%D8%AF-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AF%D9%8A%D8%A9",
+       "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=ch12&h=a-transparent-equitable-formula-for-sovereign-wealth-and-revenue-sharing"
+      }
+     },
+     {
+      "text": {
+       "ar": "القسمة الرأسية: ٤٥٪ للحكومة الاتحادية، و٥٠٪ لوعاء الأقاليم، و٥٪ لصندوق الأجيال والتنمية المتوازنة.",
+       "en": "The national pool is split 45% to the federal government, 50% to the regions and 5% to a future generations and balanced development fund."
+      },
+      "source": {
+       "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=appendix-c&h=%D8%B1%D8%A7%D8%A8%D8%B9%D8%A7-%D9%85%D8%B9%D8%A7%D8%AF%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D9%88%D8%A7%D8%A9-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D8%B1%D8%A7%D9%84%D9%8A%D8%A9-federal-fiscal-equalization-formula",
+       "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=appendix-c&h=iv.-federal-fiscal-equalization-formula"
+      }
+     }
+    ],
+    "target": {
+     "text": {
+      "ar": "مع حكومات الأقاليم: تحويل ١٠٠٪ من حصص الأقاليم شهريًا وآليًا، وتضييق فجوة التنمية البشرية بين المركز والأقاليم بنسبة ٣٥٪ (من السنة الثانية إلى الخامسة).",
+      "en": "With regional governments: transfer 100% of regional shares monthly and automatically, and narrow the human development gap between centre and regions by 35% (years 2 to 5)."
+     },
+     "source": {
+      "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=ch13&h=%D9%85%D8%B5%D9%81%D9%88%D9%81%D8%A9-%D9%85%D8%A4%D8%B4%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D9%83%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D9%82%D8%A7%D8%A8%D9%84%D8%A9-%D9%84%D9%84%D9%82%D9%8A%D8%A7%D8%B3-kpis-matrix",
+      "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=ch13&h=quantitative-key-performance-indicators-matrix-kpis-matrix"
+     }
+    }
+   },
+   {
+    "id": "transitional-justice",
+    "kind": "body",
+    "title": {
+     "ar": "المفوضية المستقلة للعدالة الانتقالية والمصالحة الوطنية",
+     "en": "Independent Commission for Transitional Justice and National Reconciliation"
+    },
+    "summary": {
+     "ar": "محاسبة وكشف للحقيقة وجبر للضرر ومصالحة مجتمعية",
+     "en": "Accountability, truth-telling, reparations and community reconciliation"
+    },
+    "page": "https://fadil369.github.io/sudan/?view=ministries&item=transitional-justice",
+    "says": [
+     {
+      "text": {
+       "ar": "مؤسسة دستورية لا تخضع للتدخل التنفيذي، تعمل في أربعة مسارات متوازية.",
+       "en": "A constitutional body immune to executive interference, working on four tracks at once."
+      },
+      "source": {
+       "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=ch11&h=%D9%87%D9%86%D8%AF%D8%B3%D8%A9-%D9%85%D9%81%D9%88%D8%B6%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%AF%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D9%84%D8%AD%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9",
+       "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=ch11&h=architecture-of-the-independent-commission-for-transitional-justice-and-national-reconciliation"
+      }
+     },
+     {
+      "text": {
+       "ar": "المساءلة: محاكم وطنية مختصة ومستقلة لجرائم الحرب والجرائم ضد الإنسانية والانتهاكات الجسيمة.",
+       "en": "Accountability: specialised, independent national courts try war crimes, crimes against humanity and grave violations."
+      },
+      "source": {
+       "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=ch11&h=%D9%87%D9%86%D8%AF%D8%B3%D8%A9-%D9%85%D9%81%D9%88%D8%B6%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%AF%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D9%84%D8%AD%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9",
+       "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=ch11&h=architecture-of-the-independent-commission-for-transitional-justice-and-national-reconciliation"
+      }
+     },
+     {
+      "text": {
+       "ar": "الحقيقة: أرشيف قومي محايد يوثق الانتهاكات والخسائر منذ ٢٠٢٣ والنزاعات الإقليمية السابقة.",
+       "en": "Truth: an impartial national archive of violations and losses since 2023 and of earlier regional conflicts."
+      },
+      "source": {
+       "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=ch11&h=%D9%87%D9%86%D8%AF%D8%B3%D8%A9-%D9%85%D9%81%D9%88%D8%B6%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%AF%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D9%84%D8%AD%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9",
+       "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=ch11&h=architecture-of-the-independent-commission-for-transitional-justice-and-national-reconciliation"
+      }
+     },
+     {
+      "text": {
+       "ar": "جبر الضرر: صندوق للتعويض الفردي والجماعي ورد المنازل والأراضي، ومشاريع للمجتمعات الأشد تضررًا.",
+       "en": "Reparations: a fund for individual and community compensation, the return of homes and land, and projects for the hardest-hit places."
+      },
+      "source": {
+       "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=ch11&h=%D9%87%D9%86%D8%AF%D8%B3%D8%A9-%D9%85%D9%81%D9%88%D8%B6%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%AF%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D9%84%D8%AD%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9",
+       "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=ch11&h=architecture-of-the-independent-commission-for-transitional-justice-and-national-reconciliation"
+      }
+     },
+     {
+      "text": {
+       "ar": "المصالحة: آليات الوساطة الأهلية للمخالفات الأقل جسامة، منضبطة بالدستور وحقوق الإنسان.",
+       "en": "Reconciliation: community mediation, including Ajawid and peace conferences, for lesser offences, bound by the constitution and human rights."
+      },
+      "source": {
+       "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=ch11&h=%D9%87%D9%86%D8%AF%D8%B3%D8%A9-%D9%85%D9%81%D9%88%D8%B6%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%AF%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D9%84%D8%AD%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9",
+       "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=ch11&h=architecture-of-the-independent-commission-for-transitional-justice-and-national-reconciliation"
+      }
+     }
+    ],
+    "target": {
+     "text": {
+      "ar": "مع وزارة التربية والتعليم العالي: البت في ٨٠٪ على الأقل من ملفات استرداد الممتلكات وجبر الضرر الأولي (٤ سنوات).",
+      "en": "With the education ministries: resolve at least 80% of property restitution and initial reparation files (4 years)."
+     },
+     "source": {
+      "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=ch13&h=%D9%85%D8%B5%D9%81%D9%88%D9%81%D8%A9-%D9%85%D8%A4%D8%B4%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D9%83%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D9%82%D8%A7%D8%A8%D9%84%D8%A9-%D9%84%D9%84%D9%82%D9%8A%D8%A7%D8%B3-kpis-matrix",
+      "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=ch13&h=quantitative-key-performance-indicators-matrix-kpis-matrix"
+     }
+    }
+   }
+  ]
+ },
  "plan": {
   "regions": [
    "Gezira / الجزيرة",
