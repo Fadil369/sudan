@@ -134,12 +134,27 @@ const SOURCES = [
   ['https://www.govt.nz/', 'Govt.nz', 'بطاقات مواضيع ومواقف حياتية بسطر يوضح محتواها.', 'Topic and life-event tiles, each with a line saying what is inside.'],
   ['https://digital.gov.au/sites/default/files/documents/2024-10/Digital%20Service%20Standard.pdf', 'Australia: Digital Service Standard', 'لا تترك أحدًا خلفك؛ اربط الخدمات؛ ابنِ الثقة؛ لا تُلحق ضررًا (من عناوين المعايير).', 'Leave no one behind; connect services; build trust; do no harm (from the criteria headings).'],
 ];
+const README = 'https://github.com/Fadil369/sudan/blob/main/agent/README.md';
+const file = (path, label) => `<a href="${path}" dir="ltr">${label}</a>`;
+const notes = () => `<a href="${README}" target="_blank" rel="noopener">${t('تعليمات التشغيل (GitHub)', 'How to run it (GitHub)')}</a>`;
+const surface = (kind, title, text, state, label, extra) => `<div class="svc-card"><span class="svc-kind">${kind}</span><h4>${title}</h4><p>${text}</p><div class="svc-meta"><span class="kind-chip status-${state}">${label}</span>${extra}</div></div>`;
+const surfaces = (title, chip, chipLabel, cards) => `<div class="kind-group"><div class="kind-group-head"><h3>${title}</h3><span class="kind-chip ${chip}">${chipLabel}</span></div><div class="gov-grid">${cards.join('')}</div></div>`;
+const agents = () => `<h2 id="agents" class="gov-head">${t('للوكلاء الأذكياء', 'For AI agents')}</h2>
+  <p class="gov-lead">${t('ما يستطيع البرنامج استخدامه من هذه المنصة، وحالة كل منه الآن.', 'What software can use from this platform, and the state of each one now.')}</p>
+  ${surfaces(t('منشور مع الموقع', 'Published with the site'), 'agent', t('للقراءة', 'To read'), [
+    surface(t('ملف بيانات', 'Data file'), t('فهرس الخدمات', 'Service catalogue'), t(`${SERVICES.length} خدمة و${JOURNEYS.length} مسارات خطوة بخطوة، بالعربية والإنجليزية.`, `${SERVICES.length} services and ${JOURNEYS.length} step-by-step journeys, in Arabic and English.`), 'ok', t('منشور', 'Published'), file('agents/services.json', 'services.json')),
+    surface(t('ملف نصي', 'Text file'), t('دليل للنماذج اللغوية', 'Guide for language models'), t('ملخص المنصة وروابط خدماتها، ومعه خريطة للصفحات.', 'A summary of the platform with links to its services, alongside a map of its pages.'), 'ok', t('منشور', 'Published'), `${file('llms.txt', 'llms.txt')} ${file('sitemap.xml', 'sitemap.xml')}`),
+  ])}
+  ${surfaces(t('شيفرة تشغّلها بنفسك', 'Code you run yourself'), 'worker', t('غير مستضافة', 'Not hosted'), [
+    surface(t('خادم MCP', 'MCP server'), t('أدوات للوكلاء', 'Tools for agents'), t('يعرض الخدمات والمسارات، ويبحث في الكتاب، ويعدّ خطة تسعين يومًا. لا يحفظ ولا يرسل.', 'Lists services and journeys, searches the book and builds a 90-day plan. It saves and sends nothing.'), 'warn', t('للقراءة فقط', 'Read only'), `<code dir="ltr">node agent/mcp.mjs</code> ${notes()}`),
+    surface(t('بوت Lark', 'Lark bot'), t('مساعد في المحادثة', 'Chat assistant'), t('يجيب أعضاء المؤسسة المالكة للتطبيق. جمع العهود مغلق ما لم يفعّله المشغّل، ولا يُحفظ شيء قبل «نعم».', 'Answers members of the organisation that owns the app. Pledge collection is off unless the operator turns it on, and nothing is saved before “yes”.'), 'off', t('لا يعمل الآن', 'Not running'), notes()),
+  ])}`;
 const about = () => `${crumbs([null, t('عن المنصة', 'About')])}
   <article class="start"><h1>${t('عن المنصة', 'About this platform')}</h1>
   <p class="lead">${t('منصة مستقلة. ليست موقعًا حكوميًا، ولا تتبع أيًّا من الحكومات المذكورة أدناه ولا تحظى بتأييدها.', 'An independent platform. It is not a government website, and none of the governments below is connected with it or endorses it.')}</p>
   <h2>${t('ما تعلمناه من مواقع حكومية', 'What we learned from government websites')}</h2><ul class="tiles">${SOURCES.map(([url, who, ar, en]) => `<li><a class="tile-link" href="${url}" target="_blank" rel="noopener" dir="auto">${who}</a><p>${t(ar, en)}</p></li>`).join('')}</ul>
   <h2>${t('ما الذي يعمل فعلاً', 'What really works')}</h2><ul><li>${t('القراءة والمشاهدة والبحث والحفظ والطباعة والنسخ الاحتياطي تعمل.', 'Reading, watching, searching, saving, printing and backups work.')}</li><li>${t('الهوية و USSD محاكاة. المؤشرات وبعض أرقام التقدم أمثلة.', 'Identity and USSD are simulations. Indicators and some progress figures are examples.')}</li><li>${t('لا توجد حسابات ولا إرسال إلى خادم، فلا تصل عهودك إلى أحد.', 'There are no accounts and nothing is submitted to a server, so nobody receives your pledges.')}</li></ul>
-  <h2 id="agents">${t('للوكلاء الأذكياء', 'For AI agents')}</h2><p>${t('ننشر فهرسًا مقروءًا آليًا للخدمات والمسارات.', 'We publish a machine-readable catalogue of services and journeys.')} <a href="agents/services.json" dir="ltr">services.json</a> · <a href="llms.txt" dir="ltr">llms.txt</a></p>
+  ${agents()}
   <h2 id="accessibility">${t('إمكانية الوصول', 'Accessibility')}</h2><p>${t('نستهدف الاستخدام بلوحة المفاتيح، والعربية والإنجليزية، والشاشات الصغيرة، وتقليل الحركة. لم تخضع المنصة لتدقيق WCAG، وترجمات الفيلم آلية.', 'We aim to support keyboard use, Arabic and English, small screens and reduced motion. The platform has not had a WCAG audit, and the film captions are machine made.')}</p>
   <h2 id="privacy">${t('الخصوصية', 'Privacy')}</h2><p>${t('لا تحليلات ولا حسابات. ما تحفظه يبقى في متصفحك. تستضيف GitHub الملفات وقد تسجّل الطلبات. روابط GitHub ونماذج Google خارج المنصة.', 'No analytics and no accounts. What you save stays in your browser. GitHub hosts the files and may log requests. GitHub links and Google Forms are outside this platform.')}</p></article>${pageFoot('about')}`;
 
