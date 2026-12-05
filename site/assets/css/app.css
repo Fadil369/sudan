@@ -11,7 +11,7 @@
   /* Agent surface cards on the About page */
   --svc-bg: #f7f5ef; --svc-line: rgb(16 36 63 / 0.12); --svc-head: #10243f;
   --agent-chip: #eef1e8; --worker-chip: #eef4fb; --status-ok-bg: #eef6f0; --status-warn-bg: #fbf3e4; --status-off-bg: #f4ecec;
-  --display: 'Reem Kufi', 'IBM Plex Sans Arabic', system-ui, sans-serif;
+  --display: 'Cormorant Garamond', 'Amiri', 'IBM Plex Sans Arabic', serif;
   --ui: 'IBM Plex Sans Arabic', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --read-ar: 'Noto Naskh Arabic', 'IBM Plex Sans Arabic', serif;
   --read-en: 'IBM Plex Serif', Georgia, serif;
@@ -28,7 +28,7 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; }
+html { -webkit-text-size-adjust: 100%; font-variant-numeric: lining-nums; }
 @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
 body {
   margin: 0; color: var(--ink); font: 400 1rem/1.7 var(--ui); background-color: var(--paper);
@@ -335,7 +335,7 @@ body.has-player { padding-bottom: 132px; }
 .os-gauges, .nus-gauges { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1px; background: var(--plan-line); border: 1px solid var(--plan-line); margin-top: 1.5rem; }
 .os-gauge, .nus-gauge { background: var(--plan); padding: 1rem 1.1rem; }
 .g-l { font-size: .85rem; color: var(--plan-ink-2); }
-.g-v { font-family: var(--display); font-size: 2.1rem; line-height: 1.35; font-variant-numeric: tabular-nums; direction: ltr; text-align: left; }
+.g-v { font-family: var(--display); font-size: 2.1rem; line-height: 1.35; font-variant-numeric: lining-nums; direction: ltr; text-align: left; }
 [dir='rtl'] .g-v { text-align: right; }
 .os-section, .nus-section { padding-block: 2.4rem 3rem; }
 .os-sub { color: var(--ink-2); max-width: 72ch; }
@@ -444,7 +444,7 @@ html[dir='rtl'] .stat .n { text-align: right; }
 .calc-out { background: var(--plan); color: var(--plan-ink); padding: 1.4rem; }
 .out-row { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; border-bottom: 1px solid var(--plan-line); padding-block: .6rem; }
 .out-row .lbl { font-size: .88rem; color: var(--plan-ink-2); }
-.out-row .big { font-family: var(--display); font-size: 1.7rem; font-variant-numeric: tabular-nums; text-align: end; white-space: nowrap; }
+.out-row .big { font-family: var(--display); font-size: 1.7rem; font-variant-numeric: lining-nums tabular-nums; text-align: end; white-space: nowrap; }
 .out-row small { font-family: var(--ui); font-size: .75rem; color: var(--plan-ink-2); }
 .impact-note { margin-top: 1rem; font-size: .93rem; color: var(--plan-gold); }
 .calc-out .fine { color: var(--plan-ink-2); margin: .8rem 0 0; }

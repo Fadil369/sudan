@@ -3,7 +3,8 @@
 import re, pathlib, urllib.request
 ROOT = pathlib.Path(__file__).resolve().parent.parent / "site" / "assets"
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36"
-CSS = ("https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@400..700"
+CSS = ("https://fonts.googleapis.com/css2?family=Amiri:wght@400;700"
+       "&family=Cormorant+Garamond:ital,wght@0,500..700;1,500"
        "&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700"
        "&family=Noto+Naskh+Arabic:wght@400..700"
        "&family=IBM+Plex+Serif:ital,wght@0,400;0,600;1,400&display=swap")
@@ -21,7 +22,11 @@ for subset, block in re.findall(r"/\*\s*([\w-]+)\s*\*/\s*(@font-face\s*\{[^}]*\}
         name = f"{fam}-{subset}-{len(seen):02d}.woff2"
         (ROOT / "fonts" / name).write_bytes(get(url))
         seen[url] = name
+    # The heading faces run small: scale them so sizes match the text faces.
+    for face, scale in (("'Cormorant Garamond'", 114), ("'Amiri'", 108)):
+        if face in block:
+            block = block.replace("font-display: swap;", f"font-display: swap;\n  size-adjust: {scale}%;")
     out.append(block.replace(url, "../fonts/" + seen[url]))
-(ROOT / "css" / "fonts.css").write_text("/* Reem Kufi, IBM Plex, Noto Naskh Arabic. SIL Open Font License 1.1. */\n" + "\n".join(out) + "\n", encoding="utf-8")
+(ROOT / "css" / "fonts.css").write_text("/* Amiri, Cormorant Garamond, IBM Plex, Noto Naskh Arabic. SIL Open Font License 1.1. */\n" + "\n".join(out) + "\n", encoding="utf-8")
 total = sum((ROOT / "fonts" / n).stat().st_size for n in seen.values())
 print(len(seen), "files", total // 1024, "KB")
