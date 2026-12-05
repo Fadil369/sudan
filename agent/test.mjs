@@ -7,6 +7,8 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createWorker, liveFlags } from './lark.mjs';
 import { handle as mcp } from './mcp.mjs';
+import { catalogue, makePlan } from './core.mjs';
+import { fromQuery } from '../site/assets/data/plan.js';
 
 const file = join(mkdtempSync(join(tmpdir(), 'vs-')), 'pledges.json');
 const sent = [];
@@ -31,7 +33,12 @@ assert.match(await say(off, 'search justice'), /From the book/);
 assert.match(await say(off, 'ابحث العدالة'), /من الكتاب/);
 assert.match(await say(off, 'plan'), /region number/);
 assert.match(await say(off, '1'), /production chain/);
-assert.match(await say(off, '2'), /Your 90-day plan: Wheat, Gezira/);
+const planned = await say(off, '2');
+assert.match(planned, /Your 90-day plan: Wheat, Gezira/);
+const shared = new URL(planned.match(/https:\S+/)[0]);
+assert.deepEqual(fromQuery(Object.fromEntries(shared.searchParams)), { region: 'Gezira / الجزيرة', product: 'wheat', role: undefined });
+assert.deepEqual(fromQuery({ region: '<x>', product: '__proto__', role: 'constructor' }), { region: undefined, product: undefined, role: undefined });
+for (const region of catalogue.plan.regions) assert.equal(fromQuery(Object.fromEntries(new URL(makePlan(region, 'oils', 'ar').url).searchParams)).region, region);
 assert.equal(await say(off, 'help', { sender_type: 'bot' }), null);
 assert.equal(await say(off, 'help', { chat_type: 'group' }), null);
 assert.equal(await say(off, 'help', { message_id: '--file=x' }), null);
@@ -75,5 +82,5 @@ await assert.rejects(liveFlags({ ...live, VS_LARK_PROFILE: undefined }, fakeExec
 const full = { type: 'im.message.receive_v1', event_id: 'e1', timestamp: '1', id: 'om_full', message_id: 'om_full', chat_id: 'oc_1', chat_type: 'p2p', message_type: 'text', sender_id: 'ou_9', sender_type: 'user', content: 'services', create_time: '1', update_time: '1', root_id: '', thread_id: '', reply_to: '', mentions: [] };
 const was = sent.length; await off(JSON.stringify(full)); assert.equal(sent.length, was + 1); assert.equal(sent.at(-1)[1], '+messages-reply');
 
-const fresh = execFileSync('git', ['status', '--porcelain', 'site/agents', 'site/llms.txt'], { cwd: fileURLToPath(new URL('..', import.meta.url)) }).toString();
+const fresh = execFileSync('git', ['status', '--porcelain', 'site/agents', 'site/llms.txt', 'site/sitemap.xml'], { cwd: fileURLToPath(new URL('..', import.meta.url)) }).toString();
 console.log('all agent checks passed', fresh ? '(catalogue files differ from the last commit)' : '');

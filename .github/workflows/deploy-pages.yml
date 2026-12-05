@@ -2,6 +2,7 @@ name: Deploy to GitHub Pages
 
 on:
   push:
+    paths-ignore: ['site/**', 'agent/**', 'tools/**']
     branches: [main]
   workflow_dispatch:
 

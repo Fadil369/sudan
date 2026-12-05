@@ -9,6 +9,15 @@ export const CHAINS = {
   oils: { ar: 'الزيوت', en: 'Oils', a: ['اختر السمسم أو الفول أو عباد الشمس وسجّل الأرض.', 'اشتروا المعصرة والعبوات جماعياً.', 'عبّئوا بعلامة منطقتكم واستفيدوا من الكُسب أعلافاً.'], e: ['Choose sesame, groundnut, or sunflower and register land.', 'Co-purchase press and packaging collectively.', 'Bottle under your regional brand and sell oil-cake as feed.'] },
 };
 
+// A plan can be shared as a link. Regions travel by their English name; anything unknown is ignored.
+const regionName = (value) => value.split(' / ')[0];
+export const planQuery = (regionValue, product, role) => ({ view: 'studio', mod: 'mod6', region: regionName(regionValue), product, ...(role ? { role } : {}) });
+export const fromQuery = (q) => ({
+  region: REGIONS.find((r) => regionName(r) === q.region),
+  product: Object.hasOwn(CHAINS, q.product ?? '') ? q.product : undefined,
+  role: Object.hasOwn(ROLES, q.role ?? '') ? q.role : undefined,
+});
+
 export function planFor(regionValue, product, lang) {
   const ar = lang === 'ar';
   const [regionEn, regionAr] = regionValue.split(' / ');

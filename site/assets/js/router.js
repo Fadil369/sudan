@@ -3,7 +3,7 @@ import { $, $$, lang, t } from './core.js';
 
 export const VIEWS = ['overview', 'os', 'home', 'studio', 'nus', 'library', 'media', 'services', 'journeys', 'account', 'about'];
 const KEEP = ['lang', 'gs', 'embed', 'gform'];
-const ROUTE_KEYS = ['mod', 'book', 'ch', 'h', 'item', 't', 'slide'];
+const ROUTE_KEYS = ['mod', 'book', 'ch', 'h', 'item', 't', 'slide', 'region', 'product', 'role'];
 const TITLES = {
   overview: ['الدولة الفاضلة', 'The Virtuous State'],
   os: ['خارطة الأيام الـ٥٠٠', '500-day roadmap'],

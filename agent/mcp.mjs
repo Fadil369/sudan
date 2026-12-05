@@ -10,7 +10,7 @@ const TOOLS = [
   tool('list_services', 'List or search the services of The Virtuous State platform (an independent project, not a government).', { query: str('Optional search words') }, [], ({ query }) => ({ notice: catalogue.notice.en, services: query ? findServices(query, 8) : catalogue.services })),
   tool('get_journey', 'Step-by-step journeys. Without an id, lists them all.', { id: str('Journey id') }, [], ({ id }) => (id ? catalogue.journeys.find((j) => j.id === id) || { error: 'unknown journey' } : catalogue.journeys)),
   tool('search_book', 'Search the complete book and return excerpts with chapter links.', { query: str('Search words'), lang }, ['query'], ({ query, lang: l }) => searchBook(query, l, 5)),
-  tool('make_plan', 'Build the illustrative 90-day production plan.', { region: str('Region', { enum: catalogue.plan.regions }), product: str('Production chain', { enum: Object.keys(catalogue.plan.products) }), lang }, ['region', 'product'], (a) => makePlan(a.region, a.product, a.lang)),
+  tool('make_plan', 'Build the illustrative 90-day production plan, with a link that opens it on the site.', { region: str('Region', { enum: catalogue.plan.regions }), product: str('Production chain', { enum: Object.keys(catalogue.plan.products) }), lang }, ['region', 'product'], (a) => makePlan(a.region, a.product, a.lang)),
 ];
 
 export function handle({ id, method, params }) {
