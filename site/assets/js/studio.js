@@ -2,6 +2,7 @@
 import { ARTICLES, ART_LEX, HUBS, LEXICON, LEX_ART, PREAMBLE, SCENARIOS, TIMELINE } from '../data/platform.js';
 import { $, $$, copyText, esc, lang, openExport, pick, store, t } from './core.js';
 import { route, setUrl, href } from './router.js';
+import { planFor } from '../data/plan.js';
 
 export const MODULES = ['mod1', 'mod2', 'mod3', 'mod4', 'mod5', 'mod6'];
 const state = { mod: 'mod1', article: 'art1', lex: 'nomos', cat: 'all', scenario: 'vote', ussd: 'home', era: 'kerma' };
@@ -153,21 +154,9 @@ function applyPreset(name, button) {
 }
 
 /* 90-day planner */
-const CHAINS = {
-  sugar: { ar: 'السكر', en: 'Sugar', a: ['وثّق فدان قصب تحت OID 61026.2.', 'نسّق الري والشتلات وحوّل المخلفات لأعلاف.', 'ورّد المحصول مباشرة لنقطة التجميع ضمن حلقة ٧ جيران.'], e: ['Register 1 feddan of cane under OID 61026.2.', 'Coordinate seedlings & irrigation; convert residue to feed.', 'Deliver directly to the collection point in a 7-neighbour circle.'] },
-  wheat: { ar: 'القمح', en: 'Wheat', a: ['سجّل مبكراً في موسم القمح الشتوي للبذرة المحسّنة.', 'وثّق الإحداثيات (GIS) في السجل العقاري الرقمي.', 'خطط للتجفيف والتخزين والطحن المحلي.'], e: ['Pre-register in Winter Wheat Season for improved seed.', 'Log GIS plot coordinates in the digital cadastre.', 'Plan drying, storage, and local milling.'] },
-  oils: { ar: 'الزيوت', en: 'Oils', a: ['اختر السمسم أو الفول أو عباد الشمس وسجّل الأرض.', 'اشتروا المعصرة والعبوات جماعياً.', 'عبّئوا بعلامة منطقتكم واستفيدوا من الكُسب أعلافاً.'], e: ['Choose sesame, groundnut, or sunflower and register land.', 'Co-purchase press and packaging collectively.', 'Bottle under your regional brand and sell oil-cake as feed.'] },
-};
-
 function plan() {
-  const [regionEn, regionAr] = $('#planRegion').value.split(' / ');
-  const chain = CHAINS[$('#planProduct').value] || CHAINS.wheat;
   const role = $('#planRole').selectedOptions[0].textContent;
-  const region = t(regionAr || regionEn, regionEn);
-  const steps = lang === 'ar'
-    ? [`الأيام ١–١٠ (فكّر): تسجيل الهوية وإثبات الأهلية عبر ZKP في ${region}.`, 'الأيام ١١–٣٠ (خطّط): تكوين حلقة الإنتاج وحساب التكلفة الجماعية.', 'الأيام ٣١–٦٠ (نفّذ): ' + chain.a[0], 'الأيام ٦١–٨٠ (نفّذ): ' + chain.a[1], 'الأيام ٨١–٩٠ (قِس وكرّر): ' + chain.a[2]]
-    : [`Days 1–10 (Think): Register OID 61026 & ZKP proof in ${region}.`, 'Days 11–30 (Plan): Form production circle and co-purchase inputs.', 'Days 31–60 (Execute): ' + chain.e[0], 'Days 61–80 (Execute): ' + chain.e[1], 'Days 81–90 (Measure & repeat): ' + chain.e[2]];
-  const title = `${t('خطة الـ٩٠ يومًا', 'Your 90-day plan')}: ${t(chain.ar, chain.en)}${t('، ', ', ')}${region}`;
+  const { title, steps } = planFor($('#planRegion').value, $('#planProduct').value, lang);
   $('#planOut').innerHTML = `<h4>${esc(title)}</h4><p class="plan-role">${t('الدور: ', 'Role: ')}${esc(role)}</p><ol>${steps.map((s) => `<li>${esc(s)}</li>`).join('')}</ol>
     <div class="plan-foot"><button type="button" class="btn btn-gold small" data-plan="copy">${t('نسخ الخطة', 'Copy plan')}</button><button type="button" class="btn btn-outline small" data-plan="export">${t('تصدير الخطة', 'Export plan')}</button></div>`;
   store.set('vs-plan', { region: $('#planRegion').value, product: $('#planProduct').value, role: $('#planRole').value });
