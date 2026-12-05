@@ -54,3 +54,6 @@ temp/
 # PDF ignore (keep source)
 *.pdf
 !Sudan-Dev-Plan.pdf
+# The published site ships the books and slides
+!site/media/*.pdf
+!site/media/books/*.pdf
