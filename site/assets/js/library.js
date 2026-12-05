@@ -113,6 +113,18 @@ function highlight(term) {
   }
 }
 
+/** The book loaded but has no such chapter: say so and offer the contents, not a retry. */
+function notFound(toc, book) {
+  $('#readerBody').innerHTML = `<div class="load-error"><p dir="auto"><b ${bi('لا يوجد في الكتاب فصل بهذا الرابط. اختر من المحتويات.', 'This book has no chapter at that link. Choose one from the contents.')}</b></p><ol>${tocList(toc, book)}</ol></div>`;
+  $('#readerNav').innerHTML = '';
+  $('#readerMeta').innerHTML = '';
+  $('#readerProgress').style.transform = 'scaleX(0)';
+  setTitle(t('الفصل غير موجود', 'Chapter not found'));
+  current.missing = true;
+  pendingFind = '';
+  scrollTo(0, 0);
+}
+
 async function openUnit(book, id, heading) {
   const body = $('#readerBody');
   const same = current && current.book === book && current.id === id;
@@ -126,23 +138,27 @@ async function openUnit(book, id, heading) {
   body.lang = book;
   body.innerHTML = `<p class="loading">${t('جارٍ تحميل الفصل…', 'Loading the chapter…')}</p>`;
   try {
-    const [toc, html] = await Promise.all([loadToc(book), loadUnit(book, id)]);
-    if (current.book !== book || current.id !== id) return;
+    const loading = loadUnit(book, id);
+    loading.catch(() => {}); // reported below, once the contents show whether this chapter exists at all
+    const toc = await loadToc(book);
     const index = toc.units.findIndex((u) => u.id === id);
     const unit = toc.units[index];
-    body.innerHTML = html;
+    const html = unit ? await loading : '';
+    if (current?.book !== book || current.id !== id) return;
     $('#tocList').innerHTML = tocList(toc, book, id);
     $('#tocList').dir = body.dir;
+    $('#bookSwitch').dataset.read = book === 'ar' ? 'en' : 'ar';
+    $('#bookSwitch').dataset.ch = unit ? id : 'front';
+    $('#bookSwitch').textContent = book === 'ar' ? 'Read in English' : 'اقرأ بالعربية';
+    $('#readerPdf').href = BOOKS[book].pdf;
+    if (!unit) return notFound(toc, book);
+    body.innerHTML = html;
     const prev = toc.units[index - 1];
     const next = toc.units[index + 1];
     const step = (u, ar, en) => (u ? `<button type="button" class="step" data-read="${book}" data-ch="${u.id}"><span ${bi(ar, en)}</span><b dir="${body.dir}">${esc(u.title)}</b></button>` : '<span></span>');
     $('#readerNav').innerHTML = step(prev, 'السابق', 'Previous') + step(next, 'التالي', 'Next');
     const minutes = Math.max(1, Math.round(unit.words / (book === 'ar' ? 180 : 220)));
     $('#readerMeta').innerHTML = `<span ${bi(`${index + 1} من ${toc.units.length}، نحو ${minutes} دقيقة قراءة`, `${index + 1} of ${toc.units.length}, about ${minutes} min read`)}</span>`;
-    $('#bookSwitch').dataset.read = book === 'ar' ? 'en' : 'ar';
-    $('#bookSwitch').dataset.ch = id;
-    $('#bookSwitch').textContent = book === 'ar' ? 'Read in English' : 'اقرأ بالعربية';
-    $('#readerPdf').href = BOOKS[book].pdf;
     store.set('vs-read-' + book, { ch: id, title: unit.title });
     setTitle(unit.title);
     requestAnimationFrame(() => {
@@ -151,13 +167,14 @@ async function openUnit(book, id, heading) {
       progress();
     });
   } catch {
+    if (current?.book !== book || current.id !== id) return; // the reader has already moved on
     body.innerHTML = `<div class="load-error"><p>${t('لم يُحمَّل هذا الفصل. تحقق من الاتصال ثم أعد المحاولة، أو افتح نسخة PDF.', 'This chapter did not load. Check your connection and retry, or open the PDF.')}</p><button type="button" class="btn btn-primary" data-read="${book}" data-ch="${id}">${t('أعد المحاولة', 'Retry')}</button></div>`;
     current = null;
   }
 }
 
 function progress() {
-  if (route.view !== 'library' || $('#reader').hidden) return;
+  if (route.view !== 'library' || $('#reader').hidden || !current || current.missing) return;
   const box = $('#readerBody').getBoundingClientRect();
   const ratio = Math.min(1, Math.max(0, -box.top / Math.max(1, box.height - innerHeight)));
   $('#readerProgress').style.transform = `scaleX(${ratio})`;
@@ -203,7 +220,7 @@ export function initLibrary() {
     else if (el.id === 'sizeDown') setSize(-0.1);
     else if (el.id === 'sizeUp') setSize(0.1);
     else if (el.id === 'readerShelf') { setUrl(href('library')); Object.assign(route, { view: 'library', book: undefined, ch: undefined, h: undefined }); renderLibrary(route); setTitle(); scrollTo(0, 0); }
-    else if (el.id === 'readerLink') copyText(new URL(unitHref(current.book, current.id, route.h), location.href).href);
+    else if (el.id === 'readerLink') copyText(new URL(unitHref(current?.book ?? route.book, current?.id ?? route.ch, route.h), location.href).href);
     else if (el.id === 'readerPrint') print();
   });
   addEventListener('scroll', progress, { passive: true });
