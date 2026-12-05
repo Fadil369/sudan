@@ -50,8 +50,8 @@ const ROWS = [
   { id: 'defence', group: 'ministry', ar: 'وزارة الدفاع المدنية', en: 'Civilian Ministry of Defense',
     sum: ['إشراف مدني على الصناعات الدفاعية ودمج المقاتلين في جيش وطني واحد', 'Civilian oversight of defence industry and of integration into one national army'],
     points: [
-      ['تبقى المصانع الدفاعية البحتة (الذخيرة والصيانة والعتاد) وحدها تحت إشرافها، بميزانيات تخضع لرقابة البرلمان وديوان المراجعة القومي.', 'Keeps oversight of pure defence plants only (ammunition, maintenance and defensive hardware), with budgets scrutinised by Parliament and the National Audit Chamber.', S.divest],
-      ['مع لجنة الفحص المشتركة: فحص سجل كل مقاتل على حدة، واستبعاد مرتكبي الانتهاكات، وتوزيع المقبولين أفرادًا على وحدات قومية مختلطة.', 'With a joint vetting panel: screens individual records, excludes perpetrators and assigns qualified recruits to mixed national units.', S.vetting],
+      ['تبقى المصانع الدفاعية البحتة (الذخيرة والصيانة والعتاد) وحدها تحت إشرافها، بميزانيات تخضع لرقابة البرلمان وديوان المراجعة القومي.', 'Keeps oversight of pure defence plants only (ammunition, maintenance and defensive hardware), with budgets scrutinised by Parliament and the National Audit Chamber.', S.audit],
+      ['مع لجنة التمحيص المشتركة: فحص سجل كل مقاتل على حدة، واستبعاد مرتكبي الانتهاكات، وتوزيع المقبولين أفرادًا على وحدات قومية مختلطة.', 'With a joint vetting panel: screens individual records, excludes perpetrators and assigns qualified recruits to mixed national units.', S.vetting],
       ['مع وزارة الداخلية ولجنة الأمن البرلمانية: إعادة تأسيس العقيدة العسكرية على الدفاع عن الدستور والحدود لا الحكم، وإصلاح القبول بالكلية العسكرية على أساس الجدارة.', 'With the Ministry of Interior and the Parliamentary Security Committee: re-anchors military doctrine on defending the constitution and borders, not ruling, and puts military academy admission on merit.', S.checklist],
     ],
     target: ['مع وزارة المالية ولجنة التسريح وإعادة الدمج: نقل ١٠٠٪ من الأصول التجارية للقطاع الأمني إلى الخزينة العامة (١٨ شهرًا)، وتسريح ودمج ٨٥٪ على الأقل من مقاتلي المليشيات والمجموعات المسلحة (٤ سنوات).', 'With Finance and the DDR Commission: move 100% of security-sector commercial assets to the public treasury (18 months), and demobilise and reintegrate at least 85% of militia and armed-group combatants (4 years).'],
@@ -69,7 +69,6 @@ const ROWS = [
     points: [
       ['مع البرلمان القومي: إصدار قانون حظر النشاط التجاري والسياسي للقوات النظامية، وإلغاء الإعفاءات الضريبية والجمركية الاستثنائية لشركاتها.', 'With the National Parliament: enacts a law banning commercial and political activity by uniformed forces and revokes the special tax and customs exemptions of their companies.', S.checklist],
       ['عضو في لجنة التدقيق الجنائي ونقل الأصول الأمنية، مع ديوان المراجعة القومي والبنك المركزي ومدققين دوليين مستقلين.', 'Sits on the commission for forensic audit and transfer of security assets, with the National Audit Chamber, the Central Bank and independent international auditors.', S.audit],
-      ['القضاء مستقل ماليًا وإداريًا عن السلطة التنفيذية، والمحكمة الدستورية العليا هي الحارس الأعلى للدستور.', 'The courts stay financially and administratively independent of the executive, with a Supreme Constitutional Court as the highest guardian of the constitution.', ['appendix-c', 'article-7-the-supreme-constitutional-court-and-judicial-independence', 'المادة-7-المحكمة-الدستورية-العليا-واستقلال-القضاء']],
     ],
     services: ['articles'], tasks: ['t1-2'] },
   { id: 'education', group: 'ministry', ar: 'وزارة التربية والتعليم العالي', en: 'Ministries of Education and Higher Education',
