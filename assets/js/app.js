@@ -9,6 +9,7 @@ import { initLibrary, renderLibrary } from './library.js';
 import { initMedia } from './media.js';
 import { initOverview, renderOverview } from './overview.js';
 import { initSearch, openSearch } from './search.js';
+import { initPlatform } from './platform.js';
 
 /* Theme */
 const root = document.documentElement;
@@ -80,6 +81,7 @@ function onClick(event) {
     const extra = {};
     if (d.modGo) extra.mod = d.modGo;
     if (d.item) extra.item = d.item;
+    if (d.anchor) extra.anchor = d.anchor;
     return go(d.nav || d.go, extra);
   }
   const anchor = event.target.closest('a[href^="#"]');
@@ -111,6 +113,7 @@ function init() {
   initLibrary();
   initMedia();
   initSearch();
+  initPlatform((fn) => onView('overview', (r) => { renderOverview(r); fn(); }));
   onView('os', renderCommand);
   onView('home', renderProduction);
   onView('studio', renderStudio);

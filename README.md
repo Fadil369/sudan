@@ -35,3 +35,7 @@ After changing files listed in `sw.js`, bump `SHELL_CACHE` there.
 
 Insert → Embed → By URL → `https://fadil369.github.io/sudan/?gs=1`, keeping the page
 slug `full-page-embed` (the printed books and QR codes point to it).
+
+## Platform layer and agents
+
+Services, journeys, workspace and about pages live in `assets/js/platform.js`; the catalogue is `assets/data/services.js`. After editing it run `node tools/build-agent-index.mjs` from the repository root. Agents (Lark bot, MCP server) are in `../agent/`.

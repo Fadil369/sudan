@@ -1,0 +1,673 @@
+{
+ "name": {
+  "ar": "الدولة الفاضلة",
+  "en": "The Virtuous State"
+ },
+ "notice": {
+  "ar": "مشروع مستقل وليس موقعًا حكوميًا. الهوية و USSD محاكاة، والمواد الدستورية مقترحات المؤلف.",
+  "en": "An independent project, not a government website. Identity and USSD are simulations; the constitutional articles are the author’s proposals."
+ },
+ "site": "https://fadil369.github.io/sudan/",
+ "topics": [
+  {
+   "id": "learn",
+   "title": {
+    "ar": "اقرأ وافهم",
+    "en": "Read and understand"
+   },
+   "note": {
+    "ar": "الكتاب، الفيلم، الحواران الصوتيان، الشرائح والمعجم",
+    "en": "The book, film, audio conversations, slides and lexicon"
+   }
+  },
+  {
+   "id": "produce",
+   "title": {
+    "ar": "أنتِج ونظّم",
+    "en": "Produce and organise"
+   },
+   "note": {
+    "ar": "حاسبة الأثر، عهد الإنتاج، ورقة العمل وخطة الـ٩٠ يومًا",
+    "en": "Impact calculator, production pledge, worksheet and 90-day plan"
+   }
+  },
+  {
+   "id": "citizen",
+   "title": {
+    "ar": "الدستور والمواطنة",
+    "en": "Constitution and citizenship"
+   },
+   "note": {
+    "ar": "المواد المحصّنة، محاكاة الهوية، الأرشيف والتربية",
+    "en": "Entrenched articles, identity simulator, archives and civic education"
+   }
+  },
+  {
+   "id": "plan",
+   "title": {
+    "ar": "خطّط وتابع",
+    "en": "Plan and track"
+   },
+   "note": {
+    "ar": "خارطة الأيام الـ٥٠٠ ومبادرات النيل المتحدة",
+    "en": "The 500-day roadmap and Nile United States initiatives"
+   }
+  },
+  {
+   "id": "manage",
+   "title": {
+    "ar": "شارك وأدِر",
+    "en": "Share and manage"
+   },
+   "note": {
+    "ar": "مساحتك، النسخ الاحتياطي، القراءة دون اتصال والنشر",
+    "en": "Your workspace, backups, offline reading and publishing"
+   }
+  }
+ ],
+ "popular": [
+  "read-ar",
+  "film",
+  "pledge",
+  "calculator",
+  "roadmap",
+  "workspace"
+ ],
+ "services": [
+  {
+   "id": "read-ar",
+   "topic": "learn",
+   "title": {
+    "ar": "اقرأ الكتاب بالعربية",
+    "en": "Read the book in Arabic"
+   },
+   "summary": {
+    "ar": "النسخة العربية كاملة، فصلاً فصلاً، مع الملخص التنفيذي.",
+    "en": "The complete Arabic edition, chapter by chapter, starting at the executive summary."
+   },
+   "beforeYouStart": {
+    "ar": "لا شيء. يمكنك حفظ الكتاب للقراءة دون اتصال.",
+    "en": "Nothing. You can save the book to read offline."
+   },
+   "minutes": 20,
+   "page": "https://fadil369.github.io/sudan/?view=services&item=read-ar",
+   "start": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=summary"
+  },
+  {
+   "id": "read-en",
+   "topic": "learn",
+   "title": {
+    "ar": "اقرأ الكتاب بالإنجليزية",
+    "en": "Read the book in English"
+   },
+   "summary": {
+    "ar": "النسخة الإنجليزية كاملة مع ملف الطباعة.",
+    "en": "The complete English edition, with a print PDF."
+   },
+   "beforeYouStart": {
+    "ar": "لا شيء.",
+    "en": "Nothing."
+   },
+   "minutes": 20,
+   "page": "https://fadil369.github.io/sudan/?view=services&item=read-en",
+   "start": "https://fadil369.github.io/sudan/?view=library&book=en&ch=summary"
+  },
+  {
+   "id": "film",
+   "topic": "learn",
+   "title": {
+    "ar": "شاهد الفيلم",
+    "en": "Watch the film"
+   },
+   "summary": {
+    "ar": "فيلم وثائقي بإنجليزية مع ترجمة عربية آلية.",
+    "en": "A documentary in English with machine-made Arabic subtitles."
+   },
+   "beforeYouStart": {
+    "ar": "نحو ٣٤ م.ب، أو ١٢ م.ب في وضع توفير البيانات.",
+    "en": "About 34 MB, or 12 MB with data saver."
+   },
+   "minutes": 7,
+   "page": "https://fadil369.github.io/sudan/?view=services&item=film",
+   "start": "https://fadil369.github.io/sudan/?view=media&item=film"
+  },
+  {
+   "id": "audio",
+   "topic": "learn",
+   "title": {
+    "ar": "استمع إلى الحوارين",
+    "en": "Listen to the conversations"
+   },
+   "summary": {
+    "ar": "حواران صوتيان بالعربية يتابعانك أثناء التصفح.",
+    "en": "Two Arabic audio conversations that keep playing as you browse."
+   },
+   "beforeYouStart": {
+    "ar": "نحو ٩ م.ب لكل حوار.",
+    "en": "About 9 MB for each."
+   },
+   "minutes": 25,
+   "page": "https://fadil369.github.io/sudan/?view=services&item=audio",
+   "start": "https://fadil369.github.io/sudan/?view=media&item=audio"
+  },
+  {
+   "id": "slides",
+   "topic": "learn",
+   "title": {
+    "ar": "اعرض الشرائح",
+    "en": "Present the slides"
+   },
+   "summary": {
+    "ar": "٢١ شريحة للعرض أو التنزيل.",
+    "en": "21 slides to present or download."
+   },
+   "beforeYouStart": {
+    "ar": "شاشة للعرض.",
+    "en": "A screen to present on."
+   },
+   "minutes": 10,
+   "page": "https://fadil369.github.io/sudan/?view=services&item=slides",
+   "start": "https://fadil369.github.io/sudan/?view=media&item=slides"
+  },
+  {
+   "id": "lexicon",
+   "topic": "learn",
+   "title": {
+    "ar": "ابحث في المعجم المدني",
+    "en": "Look up the civic lexicon"
+   },
+   "summary": {
+    "ar": "مفاهيم يونانية ونيلية وعربية مع ما يقابلها مؤسسيًا.",
+    "en": "Greek, Nilotic and Arabic concepts with their institutional meaning."
+   },
+   "beforeYouStart": {
+    "ar": "لا شيء.",
+    "en": "Nothing."
+   },
+   "minutes": 5,
+   "page": "https://fadil369.github.io/sudan/?view=services&item=lexicon",
+   "start": "https://fadil369.github.io/sudan/?view=studio&mod=mod2"
+  },
+  {
+   "id": "calculator",
+   "topic": "produce",
+   "title": {
+    "ar": "قدّر أثر الإنتاج",
+    "en": "Estimate production impact"
+   },
+   "summary": {
+    "ar": "غيّر عدد الأسر والمساحة وشاهد تقديرات توضيحية.",
+    "en": "Change families and area to see illustrative estimates."
+   },
+   "beforeYouStart": {
+    "ar": "تقدير لعدد الأسر والمساحة. الأرقام ليست توقعات رسمية.",
+    "en": "A guess at families and area. The figures are not official forecasts."
+   },
+   "minutes": 3,
+   "page": "https://fadil369.github.io/sudan/?view=services&item=calculator",
+   "start": "https://fadil369.github.io/sudan/?view=home#calc"
+  },
+  {
+   "id": "pledge",
+   "topic": "produce",
+   "title": {
+    "ar": "اكتب عهد إنتاج",
+    "en": "Write a production pledge"
+   },
+   "summary": {
+    "ar": "سجّل ما ستنتجه أنت أو حلقتك.",
+    "en": "Record what you or your circle will produce."
+   },
+   "beforeYouStart": {
+    "ar": "اسم وجملة عهد. يُحفظ على جهازك فقط.",
+    "en": "A name and one sentence. It is saved on your device only."
+   },
+   "minutes": 3,
+   "page": "https://fadil369.github.io/sudan/?view=services&item=pledge",
+   "start": "https://fadil369.github.io/sudan/?view=home#pledge"
+  },
+  {
+   "id": "worksheet",
+   "topic": "produce",
+   "title": {
+    "ar": "اطبع ورقة العمل الميدانية",
+    "en": "Print the field worksheet"
+   },
+   "summary": {
+    "ar": "ورقة عهد لتسعين يومًا للحلقات والقرى.",
+    "en": "A 90-day pledge sheet for circles and villages."
+   },
+   "beforeYouStart": {
+    "ar": "طابعة، أو احفظها PDF.",
+    "en": "A printer, or save it as PDF."
+   },
+   "minutes": 2,
+   "page": "https://fadil369.github.io/sudan/?view=services&item=worksheet",
+   "start": "https://fadil369.github.io/sudan/?view=home#toolkit"
+  },
+  {
+   "id": "planner",
+   "topic": "produce",
+   "title": {
+    "ar": "ضع خطة ٩٠ يومًا",
+    "en": "Make a 90-day plan"
+   },
+   "summary": {
+    "ar": "اختر الإقليم والمنتج ودورك لتحصل على خطة.",
+    "en": "Choose a region, product and role to get a plan."
+   },
+   "beforeYouStart": {
+    "ar": "إقليمك ومنتجك.",
+    "en": "Your region and product."
+   },
+   "minutes": 5,
+   "page": "https://fadil369.github.io/sudan/?view=services&item=planner",
+   "start": "https://fadil369.github.io/sudan/?view=studio&mod=mod6"
+  },
+  {
+   "id": "articles",
+   "topic": "citizen",
+   "title": {
+    "ar": "ادرس المواد المحصّنة",
+    "en": "Study the entrenched articles"
+   },
+   "summary": {
+    "ar": "الديباجة والمواد المقترحة وأسانيدها.",
+    "en": "The proposed preamble and articles with their grounding."
+   },
+   "beforeYouStart": {
+    "ar": "لا شيء. هذه مقترحات المؤلف وليست قانونًا نافذًا.",
+    "en": "Nothing. These are the author’s proposals, not law."
+   },
+   "minutes": 15,
+   "page": "https://fadil369.github.io/sudan/?view=services&item=articles",
+   "start": "https://fadil369.github.io/sudan/?view=studio&mod=mod1"
+  },
+  {
+   "id": "identity",
+   "topic": "citizen",
+   "title": {
+    "ar": "جرّب محاكاة الهوية و USSD",
+    "en": "Try the identity and USSD simulator"
+   },
+   "summary": {
+    "ar": "محاكاة للإفصاح الانتقائي. لا تصدر هوية.",
+    "en": "A simulation of selective disclosure. It issues no identity."
+   },
+   "beforeYouStart": {
+    "ar": "لا تُدخل بيانات حقيقية.",
+    "en": "Do not enter real personal data."
+   },
+   "minutes": 5,
+   "page": "https://fadil369.github.io/sudan/?view=services&item=identity",
+   "start": "https://fadil369.github.io/sudan/?view=studio&mod=mod3"
+  },
+  {
+   "id": "atlas",
+   "topic": "citizen",
+   "title": {
+    "ar": "تصفّح الأطلس والأرشيف",
+    "en": "Browse the atlas and archives"
+   },
+   "summary": {
+    "ar": "الخط الزمني للحضارة ومراكز الأرشفة المقترحة.",
+    "en": "The timeline of civilisation and proposed archive hubs."
+   },
+   "beforeYouStart": {
+    "ar": "لا شيء.",
+    "en": "Nothing."
+   },
+   "minutes": 10,
+   "page": "https://fadil369.github.io/sudan/?view=services&item=atlas",
+   "start": "https://fadil369.github.io/sudan/?view=studio&mod=mod4"
+  },
+  {
+   "id": "paideia",
+   "topic": "citizen",
+   "title": {
+    "ar": "شخّص التربية المدنية",
+    "en": "Run the civic education check"
+   },
+   "summary": {
+    "ar": "حرّك المؤشرات لترى أثر كل دائرة تربوية.",
+    "en": "Move the sliders to see the effect of each circle of education."
+   },
+   "beforeYouStart": {
+    "ar": "لا شيء.",
+    "en": "Nothing."
+   },
+   "minutes": 5,
+   "page": "https://fadil369.github.io/sudan/?view=services&item=paideia",
+   "start": "https://fadil369.github.io/sudan/?view=studio&mod=mod5"
+  },
+  {
+   "id": "roadmap",
+   "topic": "plan",
+   "title": {
+    "ar": "ابنِ سيناريو الأيام الـ٥٠٠",
+    "en": "Build a 500-day scenario"
+   },
+   "summary": {
+    "ar": "اثنتا عشرة مهمة تفتح كل منها ما بعدها.",
+    "en": "Twelve tasks, each opening the next."
+   },
+   "beforeYouStart": {
+    "ar": "أداة تخطيط، وليست تقريرًا عن إنجاز حقيقي.",
+    "en": "A planning tool, not a report of real progress."
+   },
+   "minutes": 10,
+   "page": "https://fadil369.github.io/sudan/?view=services&item=roadmap",
+   "start": "https://fadil369.github.io/sudan/?view=os"
+  },
+  {
+   "id": "initiatives",
+   "topic": "plan",
+   "title": {
+    "ar": "تابع ممرات ومبادرات النيل المتحدة",
+    "en": "Track corridors and initiatives"
+   },
+   "summary": {
+    "ar": "ثلاثة ممرات وخمس مبادرات بمعالمها.",
+    "en": "Three corridors and five initiatives with their milestones."
+   },
+   "beforeYouStart": {
+    "ar": "لا شيء.",
+    "en": "Nothing."
+   },
+   "minutes": 8,
+   "page": "https://fadil369.github.io/sudan/?view=services&item=initiatives",
+   "start": "https://fadil369.github.io/sudan/?view=nus#nusCorridorGrid"
+  },
+  {
+   "id": "workspace",
+   "topic": "manage",
+   "title": {
+    "ar": "تابع تقدمك",
+    "en": "See your progress"
+   },
+   "summary": {
+    "ar": "كل ما حفظته في مكان واحد.",
+    "en": "Everything you have saved, in one place."
+   },
+   "beforeYouStart": {
+    "ar": "هذا المتصفح. لا يوجد تسجيل دخول.",
+    "en": "This browser. There is no sign-in."
+   },
+   "minutes": 2,
+   "page": "https://fadil369.github.io/sudan/?view=services&item=workspace",
+   "start": "https://fadil369.github.io/sudan/?view=account"
+  },
+  {
+   "id": "backup",
+   "topic": "manage",
+   "title": {
+    "ar": "انسخ بياناتك أو انقلها أو احذفها",
+    "en": "Back up, move or delete your data"
+   },
+   "summary": {
+    "ar": "نزّل نسخة واستعدها على جهاز آخر.",
+    "en": "Download a copy and restore it on another device."
+   },
+   "beforeYouStart": {
+    "ar": "ملف النسخة عند الاستعادة.",
+    "en": "Your backup file, when restoring."
+   },
+   "minutes": 3,
+   "page": "https://fadil369.github.io/sudan/?view=services&item=backup",
+   "start": "https://fadil369.github.io/sudan/?view=account#backup"
+  },
+  {
+   "id": "publish",
+   "topic": "manage",
+   "title": {
+    "ar": "انشر صفحة في Google Sites",
+    "en": "Publish a page to Google Sites"
+   },
+   "summary": {
+    "ar": "روابط جاهزة للتضمين.",
+    "en": "Ready-made links to embed."
+   },
+   "beforeYouStart": {
+    "ar": "صلاحية تحرير موقعك.",
+    "en": "Permission to edit your site."
+   },
+   "minutes": 3,
+   "page": "https://fadil369.github.io/sudan/?view=services&item=publish",
+   "start": "https://fadil369.github.io/sudan/?view=services&item=publish"
+  }
+ ],
+ "journeys": [
+  {
+   "id": "newcomer",
+   "title": {
+    "ar": "تعرّف على المشروع",
+    "en": "Get to know the project"
+   },
+   "note": {
+    "ar": "للقارئ الجديد، في أقل من ساعة.",
+    "en": "For a first-time visitor, in under an hour."
+   },
+   "page": "https://fadil369.github.io/sudan/?view=journeys&item=newcomer",
+   "steps": [
+    {
+     "title": {
+      "ar": "شاهد الفكرة",
+      "en": "See the idea"
+     },
+     "services": [
+      "film"
+     ],
+     "rule": "and"
+    },
+    {
+     "title": {
+      "ar": "اسمع النقاش أو اعرض الشرائح",
+      "en": "Hear the argument or see the slides"
+     },
+     "services": [
+      "audio",
+      "slides"
+     ],
+     "rule": "or"
+    },
+    {
+     "title": {
+      "ar": "اقرأ الملخص",
+      "en": "Read the summary"
+     },
+     "services": [
+      "read-ar",
+      "read-en"
+     ],
+     "rule": "or"
+    }
+   ]
+  },
+  {
+   "id": "circle",
+   "title": {
+    "ar": "ابدأ حلقة إنتاج",
+    "en": "Start a production circle"
+   },
+   "note": {
+    "ar": "للأسر والتعاونيات والمدارس.",
+    "en": "For families, cooperatives and schools."
+   },
+   "page": "https://fadil369.github.io/sudan/?view=journeys&item=circle",
+   "steps": [
+    {
+     "title": {
+      "ar": "قدّر ما يمكنكم إنتاجه",
+      "en": "Estimate what you could produce"
+     },
+     "services": [
+      "calculator"
+     ],
+     "rule": "and"
+    },
+    {
+     "title": {
+      "ar": "ضعوا خطة",
+      "en": "Make a plan"
+     },
+     "services": [
+      "planner"
+     ],
+     "rule": "and"
+    },
+    {
+     "title": {
+      "ar": "التزموا واطبعوا الورقة",
+      "en": "Commit and print the sheet"
+     },
+     "services": [
+      "pledge",
+      "worksheet"
+     ],
+     "rule": "and"
+    }
+   ]
+  },
+  {
+   "id": "constitution",
+   "title": {
+    "ar": "ناقش المقترح الدستوري",
+    "en": "Discuss the constitutional proposal"
+   },
+   "note": {
+    "ar": "للطلاب والباحثين وحلقات الحوار.",
+    "en": "For students, researchers and discussion circles."
+   },
+   "page": "https://fadil369.github.io/sudan/?view=journeys&item=constitution",
+   "steps": [
+    {
+     "title": {
+      "ar": "اقرأ المواد",
+      "en": "Read the articles"
+     },
+     "services": [
+      "articles"
+     ],
+     "rule": "and"
+    },
+    {
+     "title": {
+      "ar": "افهم المصطلحات",
+      "en": "Understand the terms"
+     },
+     "services": [
+      "lexicon",
+      "atlas"
+     ],
+     "rule": "and"
+    },
+    {
+     "title": {
+      "ar": "اختبر الأفكار",
+      "en": "Test the ideas"
+     },
+     "services": [
+      "identity",
+      "paideia"
+     ],
+     "rule": "or"
+    }
+   ]
+  },
+  {
+   "id": "teach",
+   "title": {
+    "ar": "قدّم المشروع لغيرك",
+    "en": "Present the project to others"
+   },
+   "note": {
+    "ar": "للمعلمين والميسّرين.",
+    "en": "For teachers and facilitators."
+   },
+   "page": "https://fadil369.github.io/sudan/?view=journeys&item=teach",
+   "steps": [
+    {
+     "title": {
+      "ar": "حضّر العرض",
+      "en": "Prepare"
+     },
+     "services": [
+      "slides",
+      "film"
+     ],
+     "rule": "and"
+    },
+    {
+     "title": {
+      "ar": "وزّع أداة العمل",
+      "en": "Hand out an activity"
+     },
+     "services": [
+      "worksheet"
+     ],
+     "rule": "and"
+    },
+    {
+     "title": {
+      "ar": "شارك الرابط",
+      "en": "Share it"
+     },
+     "services": [
+      "publish"
+     ],
+     "rule": "and"
+    }
+   ]
+  }
+ ],
+ "plan": {
+  "regions": [
+   "Gezira / الجزيرة",
+   "Darfur / دارفور",
+   "Kordofan / كردفان",
+   "Khartoum / الخرطوم",
+   "Red Sea / البحر الأحمر",
+   "Northern / الشمالية",
+   "Blue Nile / النيل الأزرق"
+  ],
+  "products": {
+   "sugar": {
+    "ar": "السكر",
+    "en": "Sugar"
+   },
+   "wheat": {
+    "ar": "القمح",
+    "en": "Wheat"
+   },
+   "oils": {
+    "ar": "الزيوت",
+    "en": "Oils"
+   }
+  },
+  "roles": {
+   "producer": {
+    "ar": "منتج / فلاح",
+    "en": "Producer / Farmer"
+   },
+   "youth": {
+    "ar": "شاب / خريج",
+    "en": "Youth / Graduate"
+   },
+   "diaspora": {
+    "ar": "مغترب / مستثمر",
+    "en": "Diaspora / Investor"
+   },
+   "teacher": {
+    "ar": "معلم / قيادة مجتمع",
+    "en": "Teacher / Community Lead"
+   }
+  }
+ },
+ "book": {
+  "search": {
+   "ar": "https://fadil369.github.io/sudan/assets/book/ar/search.json",
+   "en": "https://fadil369.github.io/sudan/assets/book/en/search.json"
+  },
+  "chapterPage": "https://fadil369.github.io/sudan/?view=library&book={lang}&ch={unit}"
+ }
+}
