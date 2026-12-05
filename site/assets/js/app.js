@@ -22,7 +22,7 @@ function toggleTheme() {
 function paintTheme() {
   const dark = root.dataset.theme === 'dark';
   for (const b of $$('[data-act="toggleTheme"]')) b.setAttribute('aria-pressed', dark);
-  $('meta[name="theme-color"]').content = dark ? '#0b2142' : '#f1f2ee';
+  $('meta[name="theme-color"]').content = dark ? '#0b1f38' : '#f3f1ea';
 }
 
 /* Google Sites publisher */

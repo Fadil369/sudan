@@ -3,11 +3,14 @@
 
 :root {
   color-scheme: light;
-  --paper: #f1f2ee; --sheet: #fbfbf7; --ink: #10243f; --ink-2: #435470; --line: rgb(16 36 63 / 0.17);
+  --paper: #f3f1ea; --sheet: #fbfbf7; --ink: #10243f; --ink-2: #435470; --line: rgb(16 36 63 / 0.17);
   --grid: rgb(30 78 140 / 0.065); --blue: #1e4e8c; --red: #a93226; --gold: #8a6710; --water: #1f6c88; --ok: #2c6a45;
   --on-ink: #f6f7f2; --plan: #10243f; --plan-ink: #e7f0ff; --plan-ink-2: #b4c6e4; --plan-line: rgb(231 240 255 / 0.2);
   --plan-gold: #e6c566; --plan-red: #ff9b86; --plan-ok: #9fdcb4; --plan-water: #7fd8ec;
   --sugar: #1f6c88; --wheat: #8a6710; --oils: #54721f;
+  /* Agent surface cards on the About page */
+  --svc-bg: #f7f5ef; --svc-line: rgb(16 36 63 / 0.12); --svc-head: #10243f;
+  --agent-chip: #eef1e8; --worker-chip: #eef4fb; --status-ok-bg: #eef6f0; --status-warn-bg: #fbf3e4; --status-off-bg: #f4ecec;
   --display: 'Reem Kufi', 'IBM Plex Sans Arabic', system-ui, sans-serif;
   --ui: 'IBM Plex Sans Arabic', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --read-ar: 'Noto Naskh Arabic', 'IBM Plex Sans Arabic', serif;
@@ -16,10 +19,12 @@
 }
 :root[data-theme='dark'] {
   color-scheme: dark;
-  --paper: #0c2445; --sheet: #112e57; --ink: #e7f0ff; --ink-2: #b4c6e4; --line: rgb(231 240 255 / 0.19);
+  --paper: #0b1f38; --sheet: #112e57; --ink: #e7f0ff; --ink-2: #b4c6e4; --line: rgb(231 240 255 / 0.19);
   --grid: rgb(156 194 255 / 0.075); --blue: #9cc2ff; --red: #ff9b86; --gold: #e6c566; --water: #6fd3e8; --ok: #9fdcb4;
-  --on-ink: #0c2445; --plan: #081a34;
+  --on-ink: #0b1f38; --plan: #081a34;
   --sugar: #6fd3e8; --wheat: #e6c566; --oils: #b9d97e;
+  --svc-bg: #122a4d; --svc-line: rgb(231 240 255 / 0.12); --svc-head: #e7f0ff;
+  --agent-chip: #14304d; --worker-chip: #132b47; --status-ok-bg: #143426; --status-warn-bg: #3d2e11; --status-off-bg: #3c2222;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -726,4 +731,25 @@ body.gs-bare .phase { display: none; }
 .useful { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; }
 .chip-btn { font: inherit; background: var(--sheet); color: var(--ink); border: 1.5px solid var(--ink); border-radius: var(--r); padding: .25rem 1rem; cursor: pointer; }
 .chip-btn[aria-pressed="true"] { background: var(--ink); color: var(--on-ink); }
+
+/* Agent surfaces (About page) */
+.gov-head { color: var(--svc-head); border-bottom: 3px double var(--ink); padding-bottom: .4rem; }
+.gov-lead { color: var(--ink-2); margin-bottom: 1.4rem; }
+.gov-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr)); gap: 1.1rem 1.4rem; }
+.svc-card { display: flex; flex-direction: column; align-items: flex-start; background: var(--svc-bg); border: 1.5px solid var(--svc-line); border-radius: var(--r); padding: 1rem 1.1rem; }
+.svc-card .svc-kind { font-size: .82rem; font-weight: 600; color: var(--gold); }
+.svc-card h4 { margin: 0 0 .4rem; font-size: 1.06rem; color: var(--svc-head); font-family: var(--display); }
+.svc-card p { margin: 0 0 .7rem; font-size: .9rem; color: var(--ink-2); line-height: 1.65; }
+.svc-meta { display: flex; flex-wrap: wrap; gap: .4rem .7rem; align-items: center; margin-top: auto; font-size: .82rem; color: var(--ink-2); }
+.svc-meta code { overflow-wrap: anywhere; }
+
+.kind-chip { display: inline-flex; align-items: center; gap: .35rem; padding: .25rem .7rem; border-radius: 999px; font-size: .8rem; font-weight: 600; border: 1px solid currentColor; }
+.kind-chip.agent { background: var(--agent-chip); color: var(--ok); }
+.kind-chip.worker { background: var(--worker-chip); color: var(--blue); }
+.kind-chip.status-ok { background: var(--status-ok-bg); color: var(--ok); border-color: var(--ok); }
+.kind-chip.status-warn { background: var(--status-warn-bg); color: var(--gold); border-color: var(--gold); }
+.kind-chip.status-off { background: var(--status-off-bg); color: var(--red); border-color: var(--red); }
+.kind-group { margin-bottom: 2.2rem; }
+.kind-group-head { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin: 0 0 .7rem; font-family: var(--display); font-size: 1.05rem; color: var(--svc-head); }
+
 @media print { .phase, .page-foot, .crumbs { display: none; } }
