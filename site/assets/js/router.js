@@ -52,6 +52,16 @@ export function setUrl(url, replace) {
 export function go(view, extra = {}, { replace = false } = {}) {
   setUrl(href(view, extra), replace);
   render({ view, ...extra });
+  keepFocus();
+}
+
+/** When following a link hides or removes the focused element, move focus to the new page's heading. */
+function keepFocus() {
+  const active = document.activeElement;
+  if (active && active !== document.body && active.getClientRects().length) return;
+  const target = $$('.page.view-active h1').find((h) => h.getClientRects().length) || $('#main');
+  target.setAttribute('tabindex', '-1');
+  target.focus({ preventScroll: true });
 }
 
 export function setTitle(part) {

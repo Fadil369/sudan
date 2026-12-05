@@ -48,7 +48,7 @@ export function searchBook(query, lang = 'en', limit = 3) {
 export const makePlan = (region, product, lang = 'en') => {
   if (!catalogue.plan.regions.includes(region) || !Object.hasOwn(catalogue.plan.products, product)) throw new Error('unknown region or product');
   const l = lang === 'ar' ? 'ar' : 'en';
-  return { ...planFor(region, product, l), url: `${catalogue.site}?${new URLSearchParams({ ...planQuery(region, product), lang: l })}` };
+  return { ...planFor(region, product, l), url: `${catalogue.site}?${new URLSearchParams({ ...planQuery(region, product), lang: l })}#planOut` };
 };
 
 /** Pledges collected by an agent. Kept in one local file that the operator names; never inside this public repository. */
