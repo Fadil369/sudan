@@ -2,7 +2,7 @@
 import { ARTICLES, ART_LEX, HUBS, LEXICON, LEX_ART, PREAMBLE, SCENARIOS, TIMELINE } from '../data/platform.js';
 import { $, $$, copyText, esc, lang, openExport, pick, store, t } from './core.js';
 import { route, setUrl, href } from './router.js';
-import { planFor } from '../data/plan.js';
+import { fromQuery, planFor, planQuery } from '../data/plan.js';
 
 export const MODULES = ['mod1', 'mod2', 'mod3', 'mod4', 'mod5', 'mod6'];
 const state = { mod: 'mod1', article: 'art1', lex: 'nomos', cat: 'all', scenario: 'vote', ussd: 'home', era: 'kerma' };
@@ -69,8 +69,8 @@ function renderLexRows() {
     <td data-label="${heads[1]}">${esc(pick(x, 'nilotic'))}</td><td data-label="${heads[2]}">${esc(pick(x, 'arab'))}</td><td data-label="${heads[3]}">${esc(pick(x, 'sudan'))}</td></tr>`).join('')
     : `<tr><td colspan="4">${t('لا نتائج. جرّب كلمة أخرى أو اختر «الكل».', 'No matches. Try another word or choose All.')}</td></tr>`;
   const item = LEXICON.find((x) => x.id === state.lex) || LEXICON[0];
-  $('#lexDualDrawer').innerHTML = `<div class="dual"><h4>${t('للقارئ العام: ', 'For the general reader: ')}<bdi>${esc(item.greek)}</bdi></h4><p>${esc(pick(item, 'gen'))}</p></div>
-    <div class="dual scholar"><h4>${t('للباحث والقانوني', 'For the scholar and jurist')}</h4><p>${esc(pick(item, 'sch'))}</p>${chips(LEX_ART[item.id], 'article')}</div>`;
+  $('#lexDualDrawer').innerHTML = `<div class="dual"><h4 aria-level="3">${t('للقارئ العام: ', 'For the general reader: ')}<bdi>${esc(item.greek)}</bdi></h4><p>${esc(pick(item, 'gen'))}</p></div>
+    <div class="dual scholar"><h4 aria-level="3">${t('للباحث والقانوني', 'For the scholar and jurist')}</h4><p>${esc(pick(item, 'sch'))}</p>${chips(LEX_ART[item.id], 'article')}</div>`;
 }
 
 /* Credential and USSD simulations */
@@ -118,7 +118,7 @@ function renderTimeline() {
   const active = TIMELINE.find((x) => x.id === state.era) || TIMELINE[0];
   $('#timelineBar').innerHTML = TIMELINE.map((x) => `<li><button type="button" class="era${x.id === active.id ? ' active' : ''}" data-era="${x.id}" aria-pressed="${x.id === active.id}"><span>${esc(x.era)}</span><b>${esc(pick(x, 'name'))}</b></button></li>`).join('');
   $('#timelineDetail').innerHTML = `<h3>${esc(pick(active, 'name'))} <small>${esc(active.era)}</small></h3><p>${esc(pick(active, 'text'))}</p>`;
-  $('#hubsGrid').innerHTML = HUBS.map((h) => `<div class="hub"><h4>${esc(pick(h, 'name'))}</h4><p>${esc(pick(h, 'focus'))}</p>
+  $('#hubsGrid').innerHTML = HUBS.map((h) => `<div class="hub"><h4 aria-level="3">${esc(pick(h, 'name'))}</h4><p>${esc(pick(h, 'focus'))}</p>
     <dl><div><dt>${t('حصة التمويل المقترحة', 'Proposed funding share')}</dt><dd>${esc(h.fund)}</dd></div><div><dt>${t('الزملاء', 'Fellows')}</dt><dd>${esc(h.fellows)}</dd></div></dl>
     <p class="hub-plan">${t('خطة نسخ ثلاثية: محلي، إقليمي، يونسكو', 'Planned three-copy backup: local, regional, UNESCO')}</p></div>`).join('');
 }
@@ -157,9 +157,27 @@ function applyPreset(name, button) {
 function plan() {
   const role = $('#planRole').selectedOptions[0].textContent;
   const { title, steps } = planFor($('#planRegion').value, $('#planProduct').value, lang);
-  $('#planOut').innerHTML = `<h4>${esc(title)}</h4><p class="plan-role">${t('الدور: ', 'Role: ')}${esc(role)}</p><ol>${steps.map((s) => `<li>${esc(s)}</li>`).join('')}</ol>
-    <div class="plan-foot"><button type="button" class="btn btn-gold small" data-plan="copy">${t('نسخ الخطة', 'Copy plan')}</button><button type="button" class="btn btn-outline small" data-plan="export">${t('تصدير الخطة', 'Export plan')}</button></div>`;
-  store.set('vs-plan', { region: $('#planRegion').value, product: $('#planProduct').value, role: $('#planRole').value });
+  $('#planOut').innerHTML = `<h4 aria-level="3">${esc(title)}</h4><p class="plan-role">${t('الدور: ', 'Role: ')}${esc(role)}</p><ol>${steps.map((s) => `<li>${esc(s)}</li>`).join('')}</ol>
+    <p class="fine">${t('الدور يظهر على نسختك فقط، والخطوات واحدة لكل الأدوار.', 'The role only labels your copy; the steps are the same for every role.')}</p>
+    <div class="plan-foot"><button type="button" class="btn btn-gold small" data-plan="copy">${t('نسخ الخطة', 'Copy plan')}</button><button type="button" class="btn btn-outline small" data-plan="link">${t('انسخ رابط الخطة', 'Copy plan link')}</button><button type="button" class="btn btn-outline small" data-plan="export">${t('تصدير الخطة', 'Export plan')}</button></div>`;
+}
+
+const chosen = () => ({ region: $('#planRegion').value, product: $('#planProduct').value, role: $('#planRole').value });
+const sharedQuery = () => { const c = chosen(); return planQuery(c.region, c.product, c.role); };
+
+/** The reader changed the planner: remember it and keep the address bar shareable. */
+function choosePlan() {
+  plan();
+  store.set('vs-plan', chosen());
+  if (route.view !== 'studio') return;
+  const { view, ...query } = sharedQuery();
+  Object.assign(route, query);
+  setUrl(href(view, query), true);
+}
+
+function planLink() {
+  const { view, ...query } = sharedQuery();
+  return `${location.origin}${location.pathname}?${new URLSearchParams({ view, ...query, lang })}#planOut`;
 }
 
 const planText = () => $$('#planOut h4, #planOut .plan-role, #planOut li').map((x) => x.textContent).join('\n');
@@ -178,7 +196,7 @@ export const studioActions = {
     lines.push('', planText());
     openExport(t('تصدير المختبر', 'Studio export'), lines.join('\n'), 'virtuous-state-studio.txt');
   },
-  renderPlan: plan,
+  renderPlan: choosePlan,
   renderZkp: renderCredential,
   renderLexicon: renderLexRows,
   updatePaideia: paideia,
@@ -191,6 +209,8 @@ export function renderStudio(next) {
   setUssd(state.ussd);
   renderTimeline();
   paideia();
+  const shared = fromQuery(next || {});
+  for (const [key, id] of [['region', '#planRegion'], ['product', '#planProduct'], ['role', '#planRole']]) if (shared[key]) $(id).value = shared[key];
   plan();
   switchModule(next?.mod || state.mod);
 }
@@ -215,8 +235,9 @@ export function initStudio() {
     else if (d.ussd) setUssd(d.ussd);
     else if (d.era) { state.era = d.era; renderTimeline(); }
     else if (d.preset) applyPreset(d.preset, el);
-    else if (d.bridge) { $('#planProduct').value = d.bridge; plan(); switchModule('mod6', { updateUrl: true }); $('#planOut').scrollIntoView({ block: 'center' }); }
+    else if (d.bridge) { $('#planProduct').value = d.bridge; switchModule('mod6', { updateUrl: true }); choosePlan(); $('#planOut').scrollIntoView({ block: 'center' }); }
     else if (d.plan === 'copy') copyText(planText());
+    else if (d.plan === 'link') copyText(planLink());
     else if (d.plan === 'export') openExport(t('خطة الـ٩٠ يومًا', '90-day plan'), planText(), '90-day-plan.txt');
   });
 }

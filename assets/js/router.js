@@ -3,7 +3,7 @@ import { $, $$, lang, t } from './core.js';
 
 export const VIEWS = ['overview', 'os', 'home', 'studio', 'nus', 'library', 'media', 'services', 'journeys', 'account', 'about'];
 const KEEP = ['lang', 'gs', 'embed', 'gform'];
-const ROUTE_KEYS = ['mod', 'book', 'ch', 'h', 'item', 't', 'slide'];
+const ROUTE_KEYS = ['mod', 'book', 'ch', 'h', 'item', 't', 'slide', 'region', 'product', 'role'];
 const TITLES = {
   overview: ['الدولة الفاضلة', 'The Virtuous State'],
   os: ['خارطة الأيام الـ٥٠٠', '500-day roadmap'],
@@ -52,6 +52,16 @@ export function setUrl(url, replace) {
 export function go(view, extra = {}, { replace = false } = {}) {
   setUrl(href(view, extra), replace);
   render({ view, ...extra });
+  keepFocus();
+}
+
+/** When following a link hides or removes the focused element, move focus to the new page's heading. */
+function keepFocus() {
+  const active = document.activeElement;
+  if (active && active !== document.body && active.getClientRects().length) return;
+  const target = $$('.page.view-active h1').find((h) => h.getClientRects().length) || $('#main');
+  target.setAttribute('tabindex', '-1');
+  target.focus({ preventScroll: true });
 }
 
 export function setTitle(part) {

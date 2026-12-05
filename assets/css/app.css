@@ -466,7 +466,7 @@ html[dir='rtl'] .stat .n { text-align: right; }
 .copy-btn { flex: none; background: transparent; border: 1px solid var(--line); border-radius: var(--r); padding: .15rem .6rem; min-height: 32px; font-size: .8rem; }
 .tl { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.4rem; }
 .tl-item { border-top: 2px solid var(--ink); padding-top: .9rem; position: relative; }
-.tl-dot { position: absolute; top: -7px; inset-inline-start: 0; width: 12px; height: 12px; border-radius: 50%; background: var(--red); }
+.tl-dot { position: absolute; top: -13px; inset-inline-start: 0; display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: var(--red); color: var(--on-ink); font-size: .8rem; font-weight: 700; line-height: 1; }
 .tl .when { font-size: .84rem; color: var(--red); font-weight: 600; }
 .tl p { font-size: .9rem; color: var(--ink-2); }
 #pg-home .final { padding-block: 3rem; text-align: center; }
