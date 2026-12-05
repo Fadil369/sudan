@@ -24,9 +24,12 @@ Only people in the Lark organisation that owns the app can reach it. It is not a
 
 **Use a Lark app that nothing else uses.** An app delivers its events either to a webhook or to this long-lived connection. If another service already receives the app's webhook, switching can cut it off, and two consumers can both answer.
 
-1. In the Lark developer console, create an app with a bot, add the `im.message.receive_v1` event with long-connection delivery, grant receiving and sending messages, and publish it.
-2. Sign `lark-cli` in to that app yourself, so no secret passes through this repository.
-3. Run `VS_LARK_LIVE=1 VS_LARK_APP_ID=cli_xxx node agent/lark.mjs`. It refuses to start if `lark-cli` is signed in to any other app.
+1. In the Lark developer console, create a new app with a bot, add the `im.message.receive_v1` event with long-connection delivery, grant receiving and sending messages, and publish it.
+2. Add it to `lark-cli` as a second profile, without switching to it. Run this yourself; the secret is read from standard input:
+   `lark-cli profile add --name vs-bot --app-id cli_xxx --brand lark --app-secret-stdin`
+3. Run `VS_LARK_LIVE=1 VS_LARK_PROFILE=vs-bot VS_LARK_APP_ID=cli_xxx node agent/lark.mjs`.
+
+Every call the bot makes names that profile. It refuses to start if the profile belongs to a different app, or if the app is the default `lark-cli` app.
 
 Options: `VS_CHATS` (only answer these chat ids), `VS_GROUPS=1` (also answer mentions in groups; personal actions stay in direct messages), `VS_PLEDGE_FILE` (turn collection on; a path outside this repository), `VS_STAFF_CHAT` (tell this chat that a pledge arrived, without name or text).
 
