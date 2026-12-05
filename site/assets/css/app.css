@@ -268,6 +268,7 @@ html[lang='en'] .ov-text h1 { font-size: clamp(2.7rem, 6.6vw, 4.7rem); }
 .prose code { direction: ltr; overflow-wrap: anywhere; }
 .prose a { overflow-wrap: anywhere; }
 .loading, .load-error { text-align: center; padding-block: 3rem; }
+.load-error ol { list-style: none; padding: 0; text-align: start; }
 .reader-nav { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 1.2rem; }
 .reader-nav .step { text-align: start; background: var(--sheet); border: 1.5px solid var(--ink); border-radius: var(--r); padding: .8rem 1rem; }
 .reader-nav .step:last-child { text-align: end; }
