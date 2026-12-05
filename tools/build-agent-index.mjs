@@ -1,6 +1,6 @@
-// Writes the machine-readable catalogue (site/agents/services.json and site/llms.txt) from the same data the site uses.
+// Writes the machine-readable catalogue (site/agents/services.json, site/llms.txt and site/sitemap.xml) from the same data the site uses.
 // Run after changing site/assets/data/services.js or plan.js:  node tools/build-agent-index.mjs
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { CHAINS, REGIONS, ROLES } from '../site/assets/data/plan.js';
 import { JOURNEYS, POPULAR, SERVICES, TOPICS } from '../site/assets/data/services.js';
 
@@ -17,7 +17,7 @@ const catalogue = {
   popular: POPULAR,
   services: SERVICES.map((s) => ({ id: s.id, topic: s.topic, title: bi(s.ar, s.en), summary: bi(s.sumAr, s.sumEn), beforeYouStart: bi(s.needAr, s.needEn), minutes: s.minutes, page: url({ view: 'services', item: s.id }), start: s.to.act ? url({ view: 'services', item: s.id }) : target(s.to) })),
   journeys: JOURNEYS.map((j) => ({ id: j.id, title: bi(j.ar, j.en), note: bi(j.noteAr, j.noteEn), page: url({ view: 'journeys', item: j.id }), steps: j.steps.map(([ar, en, services, rule]) => ({ title: bi(ar, en), services, rule })) })),
-  plan: { regions: REGIONS, products: Object.fromEntries(Object.entries(CHAINS).map(([k, v]) => [k, bi(v.ar, v.en)])), roles: Object.fromEntries(Object.entries(ROLES).map(([k, v]) => [k, bi(...v)])) },
+  plan: { regions: REGIONS, products: Object.fromEntries(Object.entries(CHAINS).map(([k, v]) => [k, bi(v.ar, v.en)])), roleLabels: Object.fromEntries(Object.entries(ROLES).map(([k, v]) => [k, bi(...v)])), roleNote: 'A role only labels a shared plan; the steps do not change.', link: BASE + '?view=studio&mod=mod6&region={region}&product={product}&lang={lang}' },
   book: { search: { ar: BASE + 'assets/book/ar/search.json', en: BASE + 'assets/book/en/search.json' }, chapterPage: BASE + '?view=library&book={lang}&ch={unit}' },
 };
 
@@ -37,3 +37,8 @@ ${catalogue.services.map((s) => `- [${s.title.en}](${s.page}): ${s.summary.en}`)
 ## Step by step
 ${catalogue.journeys.map((j) => `- [${j.title.en}](${j.page}): ${j.note.en}`).join('\n')}
 `);
+
+// A sitemap of the pages worth finding. (A robots.txt under /sudan/ would be ignored by crawlers, so none is written.)
+const chapters = ['ar', 'en'].flatMap((lang) => [...new Set(JSON.parse(readFileSync(new URL(`assets/book/${lang}/search.json`, site), 'utf8')).map((c) => c.u))].filter((u) => !['contents', 'figures', 'index', 'back'].includes(u)).map((ch) => url({ view: 'library', book: lang, ch })));
+const pages = [BASE, ...['services', 'journeys', 'library', 'media', 'os', 'home', 'studio', 'nus', 'about'].map((view) => url({ view })), ...catalogue.services.map((s) => s.page), ...catalogue.journeys.map((j) => j.page), ...chapters];
+writeFileSync(new URL('sitemap.xml', site), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pages.map((u) => `<url><loc>${u.replaceAll('&', '&amp;')}</loc></url>`).join('\n')}\n</urlset>\n`);

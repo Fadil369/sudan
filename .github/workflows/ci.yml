@@ -2,8 +2,10 @@ name: Sudan Digital Identity CI/CD Pipeline
 
 on:
   push:
+    paths-ignore: ['site/**', 'agent/**', 'tools/**']
     branches: [main, develop, staging]
   pull_request:
+    paths-ignore: ['site/**', 'agent/**', 'tools/**']
     branches: [main, develop]
   release:
     types: [published]

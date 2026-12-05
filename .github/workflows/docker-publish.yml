@@ -9,10 +9,12 @@ on:
   schedule:
     - cron: '34 1 * * *'
   push:
+    paths-ignore: ['site/**', 'agent/**', 'tools/**']
     branches: [ "main" ]
     # Publish semver tags as releases.
     tags: [ 'v*.*.*' ]
   pull_request:
+    paths-ignore: ['site/**', 'agent/**', 'tools/**']
     branches: [ "main" ]
 
 env:

@@ -2,8 +2,10 @@ name: Deploy to Cloudflare
 
 on:
   push:
+    paths-ignore: ['site/**', 'agent/**', 'tools/**']
     branches: [main]
   pull_request:
+    paths-ignore: ['site/**', 'agent/**', 'tools/**']
     branches: [main]
   workflow_dispatch:
 

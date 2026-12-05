@@ -2,7 +2,7 @@
 import { readFileSync, renameSync, writeFileSync, existsSync, realpathSync } from 'node:fs';
 import { dirname, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { planFor } from '../site/assets/data/plan.js';
+import { planFor, planQuery } from '../site/assets/data/plan.js';
 
 const SITE = new URL('../site/', import.meta.url);
 const REPO = fileURLToPath(new URL('../', import.meta.url));
@@ -47,7 +47,8 @@ export function searchBook(query, lang = 'en', limit = 3) {
 
 export const makePlan = (region, product, lang = 'en') => {
   if (!catalogue.plan.regions.includes(region) || !Object.hasOwn(catalogue.plan.products, product)) throw new Error('unknown region or product');
-  return planFor(region, product, lang);
+  const l = lang === 'ar' ? 'ar' : 'en';
+  return { ...planFor(region, product, l), url: `${catalogue.site}?${new URLSearchParams({ ...planQuery(region, product), lang: l })}` };
 };
 
 /** Pledges collected by an agent. Kept in one local file that the operator names; never inside this public repository. */

@@ -2,7 +2,7 @@
 import { ARTICLES, ART_LEX, HUBS, LEXICON, LEX_ART, PREAMBLE, SCENARIOS, TIMELINE } from '../data/platform.js';
 import { $, $$, copyText, esc, lang, openExport, pick, store, t } from './core.js';
 import { route, setUrl, href } from './router.js';
-import { planFor } from '../data/plan.js';
+import { fromQuery, planFor, planQuery } from '../data/plan.js';
 
 export const MODULES = ['mod1', 'mod2', 'mod3', 'mod4', 'mod5', 'mod6'];
 const state = { mod: 'mod1', article: 'art1', lex: 'nomos', cat: 'all', scenario: 'vote', ussd: 'home', era: 'kerma' };
@@ -158,8 +158,26 @@ function plan() {
   const role = $('#planRole').selectedOptions[0].textContent;
   const { title, steps } = planFor($('#planRegion').value, $('#planProduct').value, lang);
   $('#planOut').innerHTML = `<h4>${esc(title)}</h4><p class="plan-role">${t('الدور: ', 'Role: ')}${esc(role)}</p><ol>${steps.map((s) => `<li>${esc(s)}</li>`).join('')}</ol>
-    <div class="plan-foot"><button type="button" class="btn btn-gold small" data-plan="copy">${t('نسخ الخطة', 'Copy plan')}</button><button type="button" class="btn btn-outline small" data-plan="export">${t('تصدير الخطة', 'Export plan')}</button></div>`;
-  store.set('vs-plan', { region: $('#planRegion').value, product: $('#planProduct').value, role: $('#planRole').value });
+    <p class="fine">${t('الدور يظهر على نسختك فقط، والخطوات واحدة لكل الأدوار.', 'The role only labels your copy; the steps are the same for every role.')}</p>
+    <div class="plan-foot"><button type="button" class="btn btn-gold small" data-plan="copy">${t('نسخ الخطة', 'Copy plan')}</button><button type="button" class="btn btn-outline small" data-plan="link">${t('انسخ رابط الخطة', 'Copy plan link')}</button><button type="button" class="btn btn-outline small" data-plan="export">${t('تصدير الخطة', 'Export plan')}</button></div>`;
+}
+
+const chosen = () => ({ region: $('#planRegion').value, product: $('#planProduct').value, role: $('#planRole').value });
+const sharedQuery = () => { const c = chosen(); return planQuery(c.region, c.product, c.role); };
+
+/** The reader changed the planner: remember it and keep the address bar shareable. */
+function choosePlan() {
+  plan();
+  store.set('vs-plan', chosen());
+  if (route.view !== 'studio') return;
+  const { view, ...query } = sharedQuery();
+  Object.assign(route, query);
+  setUrl(href(view, query), true);
+}
+
+function planLink() {
+  const { view, ...query } = sharedQuery();
+  return `${location.origin}${location.pathname}?${new URLSearchParams({ view, ...query, lang })}`;
 }
 
 const planText = () => $$('#planOut h4, #planOut .plan-role, #planOut li').map((x) => x.textContent).join('\n');
@@ -178,7 +196,7 @@ export const studioActions = {
     lines.push('', planText());
     openExport(t('تصدير المختبر', 'Studio export'), lines.join('\n'), 'virtuous-state-studio.txt');
   },
-  renderPlan: plan,
+  renderPlan: choosePlan,
   renderZkp: renderCredential,
   renderLexicon: renderLexRows,
   updatePaideia: paideia,
@@ -191,6 +209,8 @@ export function renderStudio(next) {
   setUssd(state.ussd);
   renderTimeline();
   paideia();
+  const shared = fromQuery(next || {});
+  for (const [key, id] of [['region', '#planRegion'], ['product', '#planProduct'], ['role', '#planRole']]) if (shared[key]) $(id).value = shared[key];
   plan();
   switchModule(next?.mod || state.mod);
 }
@@ -215,8 +235,9 @@ export function initStudio() {
     else if (d.ussd) setUssd(d.ussd);
     else if (d.era) { state.era = d.era; renderTimeline(); }
     else if (d.preset) applyPreset(d.preset, el);
-    else if (d.bridge) { $('#planProduct').value = d.bridge; plan(); switchModule('mod6', { updateUrl: true }); $('#planOut').scrollIntoView({ block: 'center' }); }
+    else if (d.bridge) { $('#planProduct').value = d.bridge; switchModule('mod6', { updateUrl: true }); choosePlan(); $('#planOut').scrollIntoView({ block: 'center' }); }
     else if (d.plan === 'copy') copyText(planText());
+    else if (d.plan === 'link') copyText(planLink());
     else if (d.plan === 'export') openExport(t('خطة الـ٩٠ يومًا', '90-day plan'), planText(), '90-day-plan.txt');
   });
 }

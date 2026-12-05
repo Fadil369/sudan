@@ -48,7 +48,7 @@ export function createChat({ store = null, onPledge = () => {}, now = () => Date
         if (flow === 'plan-product') {
           end();
           const plan = makePlan(data.region, product, lang);
-          return `${plan.title}\n${numbered(plan.steps)}\n\n${t('خطة توضيحية. عدّلها على الموقع: ', 'An illustrative plan. Adjust it on the site: ')}${withLang(catalogue.services.find((x) => x.id === 'planner').start)}`;
+          return `${plan.title}\n${numbered(plan.steps)}\n\n${t('خطة توضيحية. افتحها أو شاركها: ', 'An illustrative plan. Open or share it: ')}${plan.url}`;
         }
         keep('pledge-line', { ...data, product });
         return t('اكتب عهدك في جملة واحدة.', 'Write your pledge in one sentence.');
