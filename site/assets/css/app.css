@@ -110,6 +110,9 @@ header.top { position: sticky; top: 0; z-index: 30; background: color-mix(in srg
 .top-tools { display: flex; gap: .35rem; }
 .icon-btn { display: inline-grid; place-items: center; width: 40px; height: 40px; background: transparent; border: 1px solid var(--line); border-radius: var(--r); }
 .icon-btn svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.icon-btn[aria-current] { color: var(--red); border-color: var(--red); }
+a.icon-btn { color: var(--ink); text-decoration: none; }
+a.icon-btn[aria-current] { color: var(--red); }
 .icon-btn svg .fill { fill: currentColor; stroke: none; }
 .lang-btn { width: auto; padding: 0 .7rem; font-size: .86rem; font-weight: 600; }
 @media (max-width: 1080px) {
