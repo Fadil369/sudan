@@ -722,6 +722,7 @@ body.gs-bare .phase { display: none; }
 .hub-page ul.task-list { list-style: none; padding: 0; }
 .task-list li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .4rem 1rem; border-bottom: 1px solid var(--line); padding-block: .7rem; }
 .status { font-size: .85rem; color: var(--ink-2); }
+.qualifier { display: block; font-family: var(--ui); font-size: 1rem; font-weight: 500; line-height: 1.6; color: var(--ink-2); }
 .sourced li { margin-bottom: .6rem; }
 .source { display: inline-block; font-size: .82rem; }
 .hub-page ol.steps { padding-inline-start: 1.6rem; }

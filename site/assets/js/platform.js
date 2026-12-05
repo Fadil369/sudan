@@ -87,7 +87,7 @@ function ministry(m) {
   if (!m) return ministryList();
   const tasks = m.tasks.map((id) => byId(OS_TASKS, id));
   return `${crumbs([{ view: 'services' }, t('الخدمات', 'Services')], [{ view: 'ministries' }, t('الوزارات المقترحة', 'Proposed ministries')], [null, name(m)])}
-  <article class="start"><h1>${esc(name(m))}</h1><p class="lead">${esc(pick(m, 'sum'))}</p><p class="fine">${notReal()}</p>
+  <article class="start"><h1>${esc(name(m))} <span class="qualifier">${t('(في تصور الكتاب)', '(as the book proposes it)')}</span></h1><p class="lead">${esc(pick(m, 'sum'))}</p><p class="fine">${notReal()}</p>
   <h2>${t('ما يقوله الكتاب', 'What the book says')}</h2><ul class="sourced">${m.points.map(([ar, en, source]) => `<li>${esc(t(ar, en))} ${bookLink(source)}</li>`).join('')}</ul>
   ${m.target ? `<h2>${t('المستهدف الكمي', 'Measurable target')}</h2><p>${esc(t(m.target.ar, m.target.en))} ${bookLink(m.target.source)}</p>` : ''}
   ${tasks.length ? `<h2>${t('مهام ذات صلة في خارطة الأيام الـ٥٠٠', 'Related tasks in the 500-day roadmap')}</h2><ul>${tasks.map((task) => `<li>${esc(t(task.ar, task.en))}</li>`).join('')}</ul>` : ''}
