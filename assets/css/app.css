@@ -783,3 +783,119 @@ main h1[tabindex="-1"]:focus { outline: none; } /* focus is moved here after nav
 .calc .linklike { background: none; border: 0; padding: 0; font: inherit; text-decoration: underline; cursor: pointer; color: inherit; }
 .calc .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
 @media (max-width: 640px) { .calc-out { display: block; overflow-x: auto; } }
+
+/* Modern web platform enhancements: top-layer dialogs, View Transitions, scroll-driven UI, content-visibility */
+.prose p, .ov-intro { text-wrap: pretty; }
+
+dialog:modal { overscroll-behavior: contain; }
+dialog::backdrop { overflow: hidden; overscroll-behavior: contain; }
+
+.sheet-dialog {
+  opacity: 0;
+  transition-property: opacity, transform, display, overlay;
+  transition-duration: .24s;
+  transition-timing-function: cubic-bezier(.22, 1, .36, 1);
+  transition-behavior: allow-discrete;
+}
+.sheet-dialog[open] { opacity: 1; }
+@starting-style { .sheet-dialog[open] { opacity: 0; } }
+
+.sheet-dialog::backdrop {
+  background-color: rgb(6 18 36 / 0);
+  backdrop-filter: blur(0px);
+  transition-property: background-color, backdrop-filter, display, overlay;
+  transition-duration: .24s;
+  transition-timing-function: ease-out;
+  transition-behavior: allow-discrete;
+}
+.sheet-dialog[open]::backdrop {
+  background-color: rgb(6 18 36 / .58);
+  backdrop-filter: blur(3px);
+}
+@starting-style {
+  .sheet-dialog[open]::backdrop {
+    background-color: rgb(6 18 36 / 0);
+    backdrop-filter: blur(0px);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .sheet-dialog { transform: translateY(10px) scale(.97); }
+  .sheet-dialog[open] { transform: none; }
+  @starting-style { .sheet-dialog[open] { transform: translateY(10px) scale(.97); } }
+
+  /* Same-document View Transitions for view navigation */
+  header.top { view-transition-name: site-header; }
+  main { view-transition-name: page-content; }
+  :root[data-theme-transition] header.top,
+  :root[data-theme-transition] main { view-transition-name: none; }
+
+  @keyframes vs-sheet-out { to { opacity: 0; transform: translateY(-6px); } }
+  @keyframes vs-sheet-in { from { opacity: 0; transform: translateY(8px); } }
+  ::view-transition-old(page-content) { animation: vs-sheet-out .18s ease-out both; }
+  ::view-transition-new(page-content) { animation: vs-sheet-in .24s cubic-bezier(.22, 1, .36, 1) both; }
+
+  /* Cyanotype / drafting-vellum circular iris reveal on theme toggle */
+  @keyframes vs-theme-iris {
+    from { clip-path: circle(0px at var(--vt-x, 50%) var(--vt-y, 50%)); }
+    to { clip-path: circle(var(--vt-r, 150vmax) at var(--vt-x, 50%) var(--vt-y, 50%)); }
+  }
+  :root[data-theme-transition]::view-transition-old(root) { animation: none; z-index: 1; }
+  :root[data-theme-transition]::view-transition-new(root) {
+    animation: vs-theme-iris .48s cubic-bezier(.22, 1, .36, 1) both;
+    z-index: 2;
+    mix-blend-mode: normal;
+  }
+
+  /* Tactile architectural micro-interactions */
+  .btn, .btn-primary, .btn-ghost, .nus-btn, .icon-btn, .os-bridge-card, .index a {
+    transition: transform .16s ease, background-color .16s ease, border-color .16s ease, color .16s ease, box-shadow .16s ease;
+  }
+  .btn:active, .btn-primary:active, .btn-ghost:active, .nus-btn:active, .icon-btn:active { transform: translateY(1px); }
+  .os-bridge-card:hover { transform: translateY(-2px); box-shadow: 0 6px 18px color-mix(in srgb, var(--ink) 12%, transparent); }
+  .ov-covers img { transition: transform .22s cubic-bezier(.22, 1, .36, 1), box-shadow .22s ease; }
+  .ov-covers a:hover img { transform: translate(-2px, -3px); box-shadow: 11px 13px 0 color-mix(in srgb, var(--ink) 19%, transparent); }
+  .film-card .play { transition: transform .2s cubic-bezier(.22, 1, .36, 1), background-color .2s ease; }
+  .film-card:hover .play { transform: scale(1.08); background: var(--red); }
+
+  /* Scroll-driven reading progress bar and header elevation */
+  @supports (animation-timeline: scroll()) {
+    @keyframes vs-read-progress {
+      from { transform: scaleX(0); }
+      to { transform: scaleX(1); }
+    }
+    #readerProgress {
+      animation: vs-read-progress auto linear;
+      animation-timeline: scroll(root block);
+    }
+
+    @keyframes vs-header-elevate {
+      from { box-shadow: 0 0 0 transparent; }
+      to { box-shadow: 0 6px 20px color-mix(in srgb, var(--ink) 11%, transparent); }
+    }
+    header.top {
+      animation: vs-header-elevate auto linear both;
+      animation-timeline: scroll(root block);
+      animation-range: 0 48px;
+    }
+  }
+}
+
+/* Defer rendering of strictly below-the-fold heavy sections */
+.ov-index, .ov-works, .titleblock, #pg-home .section, .media-block, .nus-ri-grid {
+  content-visibility: auto;
+  contain-intrinsic-size: auto none auto 360px;
+}
+.prose figure, .prose .table-scroll {
+  content-visibility: auto;
+  contain-intrinsic-size: auto none auto 240px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+}
+

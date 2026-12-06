@@ -71,7 +71,7 @@ async function printWorksheet() {
     holder.innerHTML = await loadUnit(lang, 'appendix-d');
     const heading = $$('h2', holder).find((h) => /worksheet/i.test(h.id));
     const sheet = $('#printSheet');
-    sheet.innerHTML = '';
+    sheet.replaceChildren();
     sheet.dir = lang === 'ar' ? 'rtl' : 'ltr';
     for (let node = heading; node && !(node !== heading && node.tagName === 'H2'); node = node.nextElementSibling) sheet.appendChild(node.cloneNode(true));
     document.body.classList.add('printing-sheet');

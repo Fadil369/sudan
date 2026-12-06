@@ -1,5 +1,5 @@
 // Query-string routing. Keeps the deep links printed in the books: ?view=…&mod=…&gs=1&lang=…&gform=… and #pledge.
-import { $, $$, lang, t } from './core.js';
+import { $, $$, lang, reducedMotion, t } from './core.js';
 
 export const VIEWS = ['overview', 'os', 'home', 'studio', 'nus', 'library', 'media', 'services', 'journeys', 'ministries', 'ideas', 'account', 'about'];
 const KEEP = ['lang', 'gs', 'embed', 'gform'];
@@ -52,10 +52,20 @@ export function setUrl(url, replace) {
   try { history[replace ? 'replaceState' : 'pushState'](null, '', url); } catch { /* sandboxed frame without history access */ }
 }
 
+function transitionTo(next, { focus = false } = {}) {
+  const changingView = navigations > 0 && route.view !== next.view;
+  if (!changingView || !document.startViewTransition || reducedMotion()) {
+    render(next);
+    if (focus) keepFocus();
+    return;
+  }
+  const transition = document.startViewTransition(() => render(next));
+  if (focus) transition.finished.finally(keepFocus);
+}
+
 export function go(view, extra = {}, { replace = false } = {}) {
   setUrl(href(view, extra), replace);
-  render({ view, ...extra });
-  keepFocus();
+  transitionTo({ view, ...extra }, { focus: true });
 }
 
 /** When following a link hides or removes the focused element, move focus to the new page's heading. */
@@ -100,4 +110,4 @@ export function render(next) {
   });
 }
 
-addEventListener('popstate', () => render(parse()));
+addEventListener('popstate', () => transitionTo(parse(), { focus: true }));
