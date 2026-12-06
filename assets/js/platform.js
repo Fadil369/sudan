@@ -1,4 +1,6 @@
 // The unified platform layer: service catalogue, start pages, step-by-step journeys, personal workspace and about pages.
+import { CABINET, GROUPS, MINISTRIES } from '../data/ministries.js';
+import { OS_TASKS } from '../data/platform.js';
 import { JOURNEYS, POPULAR, SERVICES, TOPICS, UPDATED } from '../data/services.js';
 import { $, $$, clock, esc, lang, onLang, openExport, pick, store, t, toast } from './core.js';
 import { taskProgress } from './command.js';
@@ -41,6 +43,7 @@ function catalogue() {
   <button type="button" class="search-box" data-act="openSearch">${t('ابحث في الخدمات والكتابين والوسائط', 'Search services, both books and the media')}</button></header>
   <section><h2>${t('الأكثر طلبًا', 'Most requested')}</h2><ul class="quick">${POPULAR.map((id) => `<li>${link(startPage(byId(SERVICES, id)), name(byId(SERVICES, id)))}</li>`).join('')}</ul></section>
   ${TOPICS.map((tp) => `<section id="topic-${tp.id}"><h2>${esc(name(tp))}</h2><p class="fine">${esc(pick(tp, 'note'))}</p><ul class="tiles">${SERVICES.filter((s) => s.topic === tp.id).map((s) => tile(startPage(s), name(s), pick(s, 'sum'))).join('')}</ul></section>`).join('')}
+  <section id="ministries"><h2>${t('الوزارات المقترحة', 'Proposed ministries')}</h2><p class="fine">${notReal()}</p>${bodyTiles(MINISTRIES.filter((m) => m.group === 'ministry'))}<p>${link({ view: 'ministries' }, t('كل الوزارات والمفوضيات', 'All ministries and commissions'))}</p></section>
   <section><h2>${t('خطوة بخطوة', 'Step by step')}</h2><ul class="tiles">${JOURNEYS.map((j) => tile({ view: 'journeys', item: j.id }, name(j), pick(j, 'note'))).join('')}</ul></section>
   <details class="az"><summary>${t('كل الخدمات أبجديًا', 'All services, A to Z')}</summary><ul>${az.map((s) => `<li>${link(startPage(s), name(s))}</li>`).join('')}</ul></details>
   ${pageFoot('services')}`;
@@ -56,6 +59,41 @@ function service(s) {
   ${inJourneys.length ? `<h2>${t('جزء من', 'Part of')}</h2><ul>${inJourneys.map((j) => `<li>${link({ view: 'journeys', item: j.id }, name(j))}</li>`).join('')}</ul>` : ''}
   <h2>${t('خدمات ذات صلة', 'Related services')}</h2><ul>${SERVICES.filter((x) => x.topic === s.topic && x.id !== s.id).slice(0, 4).map((x) => `<li>${link(startPage(x), name(x))}</li>`).join('')}</ul></article>
   ${pageFoot(s.id)}`;
+}
+
+/* Ministries and public bodies, as the book proposes them */
+const num = (n) => Number(n).toLocaleString(lang === 'ar' ? 'ar-EG' : 'en-GB');
+function bookLink([ch, en, ar]) {
+  const h = lang === 'ar' ? ar : en;
+  const chapter = ch.match(/^ch(\d+)$/);
+  const article = en.match(/^article-(\d+)-/);
+  const place = chapter ? t(`الفصل ${num(chapter[1])}`, `Chapter ${chapter[1]}`) : t('الملحق ج', 'Appendix C') + (article ? t(`، المادة ${num(article[1])}`, `, Article ${article[1]}`) : '');
+  return `<a class="source" href="${href('library', { book: lang, ch, h })}" data-go="library" data-book="${lang}" data-ch="${ch}" data-h="${h}">${t('في الكتاب: ', 'In the book: ')}${place}</a>`;
+}
+const bodyPage = (m) => ({ view: 'ministries', item: m.id });
+const bodyTiles = (list) => `<ul class="tiles">${list.map((m) => tile(bodyPage(m), name(m), pick(m, 'sum'))).join('')}</ul>`;
+const notReal = () => t('تعرض هذه الصفحات ما يقترحه الكتاب. ليست مواقع جهات حكومية ولا تقدم معاملات.', 'These pages show what the book proposes. They are not the websites of any government body and offer no transactions.');
+
+function ministryList() {
+  return `${crumbs([{ view: 'services' }, t('الخدمات', 'Services')], [null, t('الوزارات المقترحة', 'Proposed ministries')])}
+  <header class="page-head"><h1>${t('الوزارات المقترحة', 'Proposed ministries')}</h1><p>${t('من يفعل ماذا في الدولة التي يقترحها الكتاب.', 'Who does what in the state the book proposes.')}</p><p class="fine">${notReal()}</p></header>
+  <section><h2>${t('مجلس وزراء الكفاءات', 'The Cabinet of Competence')}</h2><p>${esc(t(CABINET.ar, CABINET.en))}</p><p>${bookLink(CABINET.source)}</p></section>
+  ${GROUPS.map((g) => `<section><h2>${esc(name(g))}</h2><p class="fine">${esc(pick(g, 'note'))}</p>${bodyTiles(MINISTRIES.filter((m) => m.group === g.id))}</section>`).join('')}
+  <p class="fine">${t('لا يسمّي الكتاب وزارة للصحة أو الزراعة أو الخارجية، لذلك لا تظهر هنا.', 'The book names no ministry of health, agriculture or foreign affairs, so none appears here.')}</p>
+  ${pageFoot('ministries')}`;
+}
+
+function ministry(m) {
+  if (!m) return ministryList();
+  const tasks = m.tasks.map((id) => byId(OS_TASKS, id));
+  return `${crumbs([{ view: 'services' }, t('الخدمات', 'Services')], [{ view: 'ministries' }, t('الوزارات المقترحة', 'Proposed ministries')], [null, name(m)])}
+  <article class="start"><h1>${esc(name(m))} <span class="qualifier">${t('(في تصور الكتاب)', '(as the book proposes it)')}</span></h1><p class="lead">${esc(pick(m, 'sum'))}</p><p class="fine">${notReal()}</p>
+  <h2>${t('ما يقوله الكتاب', 'What the book says')}</h2><ul class="sourced">${m.points.map(([ar, en, source]) => `<li>${esc(t(ar, en))} ${bookLink(source)}</li>`).join('')}</ul>
+  ${m.target ? `<h2>${t('المستهدف الكمي', 'Measurable target')}</h2><p>${esc(t(m.target.ar, m.target.en))} ${bookLink(m.target.source)}</p>` : ''}
+  ${tasks.length ? `<h2>${t('مهام ذات صلة في خارطة الأيام الـ٥٠٠', 'Related tasks in the 500-day roadmap')}</h2><ul>${tasks.map((task) => `<li>${esc(t(task.ar, task.en))}</li>`).join('')}</ul>` : ''}
+  <h2>${t('على المنصة', 'On this platform')}</h2><ul>${m.services.map((id) => `<li>${link(startPage(byId(SERVICES, id)), name(byId(SERVICES, id)))}</li>`).join('')}</ul>
+  <h2>${t('جهات أخرى', 'Other bodies')}</h2><ul>${MINISTRIES.filter((x) => x.group === m.group && x.id !== m.id).map((x) => `<li>${link(bodyPage(x), name(x))}</li>`).join('')}</ul></article>
+  ${pageFoot('ministry-' + m.id)}`;
 }
 
 /* Step by step */
@@ -162,13 +200,14 @@ const about = () => `${crumbs([null, t('عن المنصة', 'About')])}
 function front() {
   $('#ovPlatform').innerHTML = `<button type="button" class="search-box" data-act="openSearch">${t('ماذا تريد أن تفعل؟ ابحث هنا', 'What do you want to do? Search here')}</button>
   <h2>${t('الأكثر طلبًا', 'Most requested')}</h2><ul class="quick">${POPULAR.map((id) => `<li>${link(startPage(byId(SERVICES, id)), name(byId(SERVICES, id)))}</li>`).join('')}</ul>
-  <h2>${t('الخدمات حسب الموضوع', 'Services by topic')}</h2><ul class="tiles">${TOPICS.map((tp) => tile({ view: 'services', anchor: 'topic-' + tp.id }, name(tp), pick(tp, 'note'))).join('')}</ul>
+  <h2>${t('الخدمات حسب الموضوع', 'Services by topic')}</h2><ul class="tiles">${TOPICS.map((tp) => tile({ view: 'services', anchor: 'topic-' + tp.id }, name(tp), pick(tp, 'note'))).join('')}${tile({ view: 'ministries' }, t('الوزارات المقترحة', 'Proposed ministries'), t('من يفعل ماذا في الدولة التي يقترحها الكتاب', 'Who does what in the state the book proposes'))}</ul>
   <p>${link({ view: 'services' }, t('كل الخدمات', 'All services'), 'btn btn-outline')} ${link({ view: 'journeys' }, t('خطوة بخطوة', 'Step by step'), 'btn btn-outline')}</p>`;
 }
 
 const PAGES = {
   services: (r) => (byId(SERVICES, r.item) ? service(byId(SERVICES, r.item)) : catalogue()),
   journeys: (r) => journey(byId(JOURNEYS, r.item)),
+  ministries: (r) => ministry(byId(MINISTRIES, r.item)),
   account: () => account(),
   about: () => about(),
 };
@@ -187,6 +226,7 @@ function draw(r = route) {
 export const serviceIndex = () => [
   ...SERVICES.map((s) => ({ title: name(s), text: `${s.ar} ${s.en} ${s.sumAr} ${s.sumEn}`, run: () => go('services', { item: s.id }) })),
   ...JOURNEYS.map((j) => ({ title: name(j), text: `${j.ar} ${j.en} ${j.noteAr} ${j.noteEn}`, run: () => go('journeys', { item: j.id }) })),
+  ...MINISTRIES.map((m) => ({ kind: t('وزارة مقترحة', 'Proposed body'), title: name(m), text: `${m.ar} ${m.en} ${m.sumAr} ${m.sumEn}`, run: () => go('ministries', { item: m.id }) })),
 ];
 
 export function initPlatform(addOverviewHook) {

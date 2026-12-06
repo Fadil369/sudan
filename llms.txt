@@ -31,3 +31,17 @@ Book text for search (JSON chunks: u = chapter id, h = heading, t = text): https
 - [Start a production circle](https://fadil369.github.io/sudan/?view=journeys&item=circle): For families, cooperatives and schools.
 - [Discuss the constitutional proposal](https://fadil369.github.io/sudan/?view=journeys&item=constitution): For students, researchers and discussion circles.
 - [Present the project to others](https://fadil369.github.io/sudan/?view=journeys&item=teach): For teachers and facilitators.
+
+## Proposed ministries and public bodies
+Bodies as the book proposes them; not the websites of any government body. No transactions.
+- [Ministry of Finance and Economic Planning](https://fadil369.github.io/sudan/?view=ministries&item=finance): Runs the Single Treasury Account and receives the companies moved out of the security sector
+- [Civilian Ministry of Defense](https://fadil369.github.io/sudan/?view=ministries&item=defence): Civilian oversight of defence industry and of integration into one national army
+- [Ministry of Interior](https://fadil369.github.io/sudan/?view=ministries&item=interior): A single civilian police force takes over internal security from the army
+- [Ministry of Justice](https://fadil369.github.io/sudan/?view=ministries&item=justice): Legislates the ban on commercial and political activity by uniformed forces
+- [Ministries of Education and Higher Education](https://fadil369.github.io/sudan/?view=ministries&item=education): Free basic education, rebuilt schools and a curriculum for citizenship
+- [Supreme Council for Strategic Planning](https://fadil369.github.io/sudan/?view=ministries&item=planning-council): Independent expertise that drafts the ten-year plan, with no executive or coercive power
+- [Merit Commission for civil service renewal](https://fadil369.github.io/sudan/?view=ministries&item=civil-service): Appointment and promotion by open competition, not quotas
+- [National Audit Chamber](https://fadil369.github.io/sudan/?view=ministries&item=audit): Real-time audit of public money and of the transferred assets
+- [Independent National Land Commission](https://fadil369.github.io/sudan/?view=ministries&item=land): A digital land survey and a legal settlement of the Hawakeer system
+- [Independent National Revenue Allocation Commission](https://fadil369.github.io/sudan/?view=ministries&item=revenue): Sends each region its share automatically by a published formula
+- [Independent Commission for Transitional Justice and National Reconciliation](https://fadil369.github.io/sudan/?view=ministries&item=transitional-justice): Accountability, truth-telling, reparations and community reconciliation

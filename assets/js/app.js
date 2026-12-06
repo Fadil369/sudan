@@ -77,7 +77,7 @@ function onClick(event) {
     if (event.metaKey || event.ctrlKey || event.shiftKey) return;
     event.preventDefault();
     const d = link.dataset;
-    if (d.ch) { go('library', { book: d.book, ch: d.ch }); return; }
+    if (d.ch) { go('library', { book: d.book, ch: d.ch, h: d.h }); return; }
     const extra = {};
     if (d.modGo) extra.mod = d.modGo;
     if (d.item) extra.item = d.item;
