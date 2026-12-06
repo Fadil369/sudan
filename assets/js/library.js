@@ -156,13 +156,15 @@ function stripeConfig() {
     }
   }
 
-  const rawFlow = $('meta[name="vs-stripe-verify-flow"]')?.content?.trim() || params.get('verify_flow')?.trim() || '';
+  const fromFlowParam = isLocalhostHost(location.hostname) ? params.get('verify_flow')?.trim() : '';
+  const fromFlowMeta = $('meta[name="vs-stripe-verify-flow"]')?.content?.trim() || '';
+  const rawFlow = fromFlowParam || fromFlowMeta;
   let flowUrl = '';
   if (rawFlow) {
     try {
       const parsedFlow = new URL(rawFlow);
-      if (isTrustedSameOrigin(parsedFlow.href, STRIPE_VERIFY_ORIGIN) && /^\/v\/[A-Za-z0-9_-]+/.test(parsedFlow.pathname)) {
-        flowUrl = `${parsedFlow.origin}${parsedFlow.pathname}`;
+      if (isTrustedSameOrigin(parsedFlow.href, STRIPE_VERIFY_ORIGIN) && /^(?:\/v\/[A-Za-z0-9_-]+)\/?$/.test(parsedFlow.pathname)) {
+        flowUrl = `${parsedFlow.origin}${parsedFlow.pathname.replace(/\/$/, '')}`;
       }
     } catch {
       flowUrl = '';
@@ -214,13 +216,17 @@ function getAccessState() {
   const cfg = stripeConfig();
   const role = validRole(saved?.role);
   const savedMode = typeof saved?.mode === 'string' ? saved.mode : 'preview';
+  const rawExpiresAt = typeof saved?.expiresAt === 'string' ? saved.expiresAt.trim() : '';
+  const expMs = rawExpiresAt ? Date.parse(rawExpiresAt) : NaN;
+  const hasFutureExpiry = Boolean(rawExpiresAt) && Number.isFinite(expMs) && expMs > Date.now();
   const hasCryptographicProof = (savedMode === 'stripe-live' || savedMode === 'stripe-test')
     && SESSION_ID_RE.test(saved?.sessionId || '')
     && typeof saved?.passToken === 'string'
-    && saved.passToken.includes('.');
+    && saved.passToken.includes('.')
+    && hasFutureExpiry;
 
-  // When a live Stripe Identity API worker is configured, only cryptographically verified Stripe sessions count as verified.
-  let verified = Boolean(saved?.verified);
+  // Require unexpired cryptographic proof for Stripe-verified sessions (and whenever the live API worker is configured).
+  let verified = Boolean(saved?.verified) && (hasCryptographicProof || !savedMode.startsWith('stripe-'));
   let mode = hasCryptographicProof ? savedMode : 'preview';
   if (cfg.tier === 'api' && !hasCryptographicProof) {
     verified = false;
@@ -235,11 +241,11 @@ function getAccessState() {
     role,
     ref: sanitizeRef(saved?.ref || ''),
     email: typeof saved?.email === 'string' && EMAIL_RE.test(saved.email) ? saved.email : '',
-    sessionId: SESSION_ID_RE.test(saved?.sessionId || '') || String(saved?.sessionId || '').startsWith('vs_preview_') ? saved.sessionId : '',
+    sessionId: verified && (SESSION_ID_RE.test(saved?.sessionId || '') || String(saved?.sessionId || '').startsWith('vs_preview_')) ? saved.sessionId : '',
     account: ACCOUNT_ID_RE.test(saved?.account || '') ? saved.account : cfg.account,
     passToken: hasCryptographicProof ? saved.passToken : '',
-    verifiedAt: typeof saved?.verifiedAt === 'string' ? saved.verifiedAt.slice(0, 10) : '',
-    expiresAt: typeof saved?.expiresAt === 'string' ? saved.expiresAt.slice(0, 10) : '',
+    verifiedAt: verified && typeof saved?.verifiedAt === 'string' ? saved.verifiedAt.slice(0, 10) : '',
+    expiresAt: hasCryptographicProof ? rawExpiresAt : '',
   };
 }
 
@@ -271,7 +277,7 @@ function formatAccessPass(state) {
     `Ref: ${state.ref || 'SD-61026'}`,
     `Session: ${state.sessionId || 'n/a'}`,
     state.verifiedAt ? `Verified: ${state.verifiedAt}` : '',
-    state.expiresAt ? `Expires: ${state.expiresAt}` : '',
+    state.expiresAt ? `Expires: ${state.expiresAt.slice(0, 10)}` : '',
     state.passToken ? `Signed-Pass: ${state.passToken}` : '',
     `Bookstore: ${bookstoreGrantUrl(state)}`,
   ];
@@ -321,7 +327,7 @@ async function verifyStripeSession(sessionId, roleHint, refHint = '') {
         account: ACCOUNT_ID_RE.test(data.account || '') ? data.account : cfg.account,
         passToken: typeof data.pass_token === 'string' ? data.pass_token : '',
         verifiedAt: String(data.verified_at || new Date().toISOString()).slice(0, 10),
-        expiresAt: String(data.expires_at || '').slice(0, 10),
+        expiresAt: typeof data.expires_at === 'string' ? data.expires_at : '',
       });
       renderAccess();
       toast(t('تم التحقق من الهوية عبر Stripe Identity وتفعيل الوصول المجاني غير المحدود.', 'Sudan ID verified via Stripe Identity — free unlimited access unlocked.'));
@@ -524,7 +530,7 @@ function renderAccess() {
       </div>
 
       <div class="access-grid">
-        <article class="access-vault-card${state.verified ? ' access-unlocked' : ''}">
+        <article class="access-vault-card${isCryptoVerified ? ' access-unlocked' : ''}">
           <div class="access-card-top">
             <h3>${esc(t('متجر كتب برين سايت', 'BrainSAIT Bookstore'))}</h3>
             <span class="badge ${isCryptoVerified ? 'badge-emerald' : (isPreviewVerified ? 'badge-sim' : 'badge-gold')}">${esc(isCryptoVerified ? t('مجاني · غير محدود', 'Free · Unlimited') : isPreviewVerified ? t('معاينة مجانية', 'Preview Unlocked') : t('متجر مدفوع بدون توثيق', 'Paid without Sudan ID'))}</span>
@@ -539,10 +545,10 @@ function renderAccess() {
           </div>
         </article>
 
-        <article class="access-vault-card${state.verified ? ' access-unlocked' : ''}">
+        <article class="access-vault-card${isCryptoVerified ? ' access-unlocked' : ''}">
           <div class="access-card-top">
             <h3>${esc(t('وثائق مشاريع الأعمال', 'Business Projects Docs'))}</h3>
-            <span class="badge ${state.verified ? 'badge-emerald' : 'badge-gold'}">${esc(t(roleObj.ar, roleObj.en))}</span>
+            <span class="badge ${isCryptoVerified ? 'badge-emerald' : (isPreviewVerified ? 'badge-sim' : 'badge-gold')}">${esc(t(roleObj.ar, roleObj.en))}</span>
           </div>
           <p>${esc(t('مخططات المشاريع، دراسات الجدوى، ووثائق البنية الاقتصادية والتقنية المخصصة لدورك.', 'Project blueprints, feasibility models, and technical/economic documentation tailored to your verified role.'))}</p>
           <ul class="access-docs" role="list">${docsList}</ul>
@@ -583,6 +589,23 @@ function renderAccess() {
   }
 }
 
+function legacySilentCopy(text) {
+  const previousFocus = document.activeElement;
+  const field = Object.assign(document.createElement('textarea'), { value: text });
+  field.setAttribute('readonly', '');
+  field.style.cssText = 'position:fixed;inset-block-start:0;opacity:0';
+  document.body.append(field);
+  field.select();
+  try {
+    return Boolean(document.execCommand('copy'));
+  } catch {
+    return false;
+  } finally {
+    field.remove();
+    previousFocus?.focus?.({ preventScroll: true });
+  }
+}
+
 async function copyPassElement(button, target) {
   const text = target?.textContent?.trim() || '';
   if (!text) return;
@@ -592,8 +615,7 @@ async function copyPassElement(button, target) {
     await navigator.clipboard.writeText(text);
     ok = true;
   } catch {
-    await copyText(text);
-    ok = true;
+    ok = legacySilentCopy(text);
   }
   if (!tip) return;
   clearTimeout(copyTimers.get(button));
