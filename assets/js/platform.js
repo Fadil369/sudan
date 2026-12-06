@@ -1,5 +1,6 @@
 // The unified platform layer: service catalogue, start pages, step-by-step journeys, personal workspace and about pages.
 import { CABINET, GROUPS, MINISTRIES } from '../data/ministries.js';
+import { IDEAS, IDEA_CHAINS, RUNGS } from '../data/ideas.js';
 import { OS_TASKS } from '../data/platform.js';
 import { JOURNEYS, POPULAR, SERVICES, TOPICS, UPDATED } from '../data/services.js';
 import { $, $$, clock, esc, lang, onLang, openExport, pick, store, t, toast } from './core.js';
@@ -44,6 +45,7 @@ function catalogue() {
   <section><h2>${t('الأكثر طلبًا', 'Most requested')}</h2><ul class="quick">${POPULAR.map((id) => `<li>${link(startPage(byId(SERVICES, id)), name(byId(SERVICES, id)))}</li>`).join('')}</ul></section>
   ${TOPICS.map((tp) => `<section id="topic-${tp.id}"><h2>${esc(name(tp))}</h2><p class="fine">${esc(pick(tp, 'note'))}</p><ul class="tiles">${SERVICES.filter((s) => s.topic === tp.id).map((s) => tile(startPage(s), name(s), pick(s, 'sum'))).join('')}</ul></section>`).join('')}
   <section id="ministries"><h2>${t('الوزارات المقترحة', 'Proposed ministries')}</h2><p class="fine">${notReal()}</p>${bodyTiles(MINISTRIES.filter((m) => m.group === 'ministry'))}<p>${link({ view: 'ministries' }, t('كل الوزارات والمفوضيات', 'All ministries and commissions'))}</p></section>
+  <section id="ideas"><h2>${t('أفكار مشاريع', 'Venture ideas')}</h2><p class="fine">${proposalNote()}</p><ul class="tiles">${IDEAS.slice(0, 3).map(ideaTile).join('')}</ul><p>${link({ view: 'ideas' }, t('كل الأفكار', 'All ideas'))}</p></section>
   <section><h2>${t('خطوة بخطوة', 'Step by step')}</h2><ul class="tiles">${JOURNEYS.map((j) => tile({ view: 'journeys', item: j.id }, name(j), pick(j, 'note'))).join('')}</ul></section>
   <details class="az"><summary>${t('كل الخدمات أبجديًا', 'All services, A to Z')}</summary><ul>${az.map((s) => `<li>${link(startPage(s), name(s))}</li>`).join('')}</ul></details>
   ${pageFoot('services')}`;
@@ -203,6 +205,37 @@ const about = () => `${crumbs([null, t('عن المنصة', 'About')])}
   <h2 id="accessibility">${t('إمكانية الوصول', 'Accessibility')}</h2><p>${t('نستهدف الاستخدام بلوحة المفاتيح، والعربية والإنجليزية، والشاشات الصغيرة، وتقليل الحركة. لم تخضع المنصة لتدقيق WCAG، وترجمات الفيلم آلية.', 'We aim to support keyboard use, Arabic and English, small screens and reduced motion. The platform has not had a WCAG audit, and the film captions are machine made.')}</p>
   <h2 id="privacy">${t('الخصوصية', 'Privacy')}</h2><p>${t('لا تحليلات ولا حسابات. ما تحفظه يبقى في متصفحك. تستضيف GitHub الملفات وقد تسجّل الطلبات. روابط GitHub ونماذج Google خارج المنصة.', 'No analytics and no accounts. What you save stays in your browser. GitHub hosts the files and may log requests. GitHub links and Google Forms are outside this platform.')}</p></article>${pageFoot('about')}`;
 
+/* Venture ideas: proposals built on the book. Public summaries only; the full documents are not published yet. */
+const ideaPage = (i) => ({ view: 'ideas', item: i.id });
+const rungLabel = (rung) => t(...RUNGS[rung]);
+const proposalNote = () => t('هذه مقترحات مبنية على الكتاب وليست من نصه، وليست نصيحة قانونية أو مالية أو استثمارية.', 'These are proposals built on the book, not its text, and they are not legal, financial or investment advice.');
+const ideaTile = (i) => `<li>${link(ideaPage(i), name(i), 'tile-link')}<p>${esc(pick(i, 'sum'))}</p><p class="fine">${t('درجة الأتمتة: ', 'Automation: ')}${esc(rungLabel(i.rung))}</p></li>`;
+const booksLine = () => `<p class="fine">${t('للتعمق: ', 'To go deeper: ')}<a href="https://fadil369.github.io/books/" target="_blank" rel="noopener">${t('مكتبة برين سايت (متجر كتب عربية مدفوع للسوق السعودي)', 'BrainSAIT Library (a paid Arabic bookstore for the Saudi market)')}</a></p>`;
+
+function ideaList(missing) {
+  return `${crumbs([{ view: 'services' }, t('الخدمات', 'Services')], [null, t('أفكار مشاريع', 'Venture ideas')])}
+  <header class="page-head"><h1>${t('أفكار مشاريع', 'Venture ideas')}</h1>${missing ? `<p class="notice" role="status" data-page-title="${t('الفكرة غير موجودة', 'Idea not found')}">${t('لا توجد فكرة بهذا العنوان. هذه قائمة الأفكار المتاحة.', 'There is no idea at this address. Here are the ideas available.')}</p>` : ''}
+  <p>${t('أفكار لتعاونيات ومجموعات من الداخل والمهجر تجمع مالها، مبنية على ما يقترحه الكتاب ومرتبطة بمواضعه.', 'Ideas for cooperatives and groups, at home and abroad, that pool their money. Each builds on what the book proposes and points to where.')}</p><p class="fine">${proposalNote()}</p></header>
+  ${IDEA_CHAINS.filter((c) => IDEAS.some((i) => i.chain === c.id)).map((c) => `<section><h2>${esc(name(c))}</h2><p class="fine">${esc(pick(c, 'note'))}</p><ul class="tiles">${IDEAS.filter((i) => i.chain === c.id).map(ideaTile).join('')}</ul></section>`).join('')}
+  ${booksLine()}
+  ${pageFoot('ideas')}`;
+}
+
+function idea(i, item) {
+  if (!i) return ideaList(Boolean(item));
+  const chain = IDEA_CHAINS.find((c) => c.id === i.chain);
+  return `${crumbs([{ view: 'services' }, t('الخدمات', 'Services')], [{ view: 'ideas' }, t('أفكار مشاريع', 'Venture ideas')], [null, name(i)])}
+  <article class="start"><h1>${esc(name(i))} <span class="qualifier">${t('(اقتراح مبني على الكتاب)', '(a proposal built on the book)')}</span></h1><p class="lead">${esc(pick(i, 'sum'))}</p>
+  <ul class="facts"><li>${t('السلسلة: ', 'Chain: ')}${esc(name(chain))}</li><li>${t('درجة الأتمتة: ', 'Automation: ')}${esc(rungLabel(i.rung))}</li></ul><p class="fine">${proposalNote()}</p>
+  <h2>${t('لماذا يناسب السودان', 'Why it fits Sudan')}</h2><p>${esc(pick(i, 'fit'))}</p>
+  <h2>${t('ما يقوله الكتاب', 'What the book says')}</h2><ul class="sourced">${i.anchors.map((a) => `<li>${esc(t(a.ar, a.en))} ${bookLink(a.src)}</li>`).join('')}</ul>
+  ${i.figures.length ? `<h2>${t('أرقام من الكتاب', 'Figures from the book')}</h2><ul class="sourced">${i.figures.map((f) => `<li>${esc(t(f.ar, f.en))} ${bookLink(f.src)}</li>`).join('')}</ul>` : ''}
+  <h2>${t('أبرز المخاطر', 'Main risks')}</h2><ul>${i.risks.map(([ar, en]) => `<li>${esc(t(ar, en))}</li>`).join('')}</ul>
+  <h2>${t('وثيقة المنتج والتقرير التجاري الكاملان', 'Full product requirements and business report')}</h2><p>${t('قيد الإعداد. ستُتاح بدعوة من جهة موثوقة، وستُوسَم كل أرقامها بمصدرها أو بكونها افتراضًا قابلًا للتعديل.', 'Being prepared. They will be shared by invitation from a trusted person, and every figure in them will be marked with its source or as an assumption you can change.')}</p>
+  ${booksLine()}<p>${link({ view: 'ideas' }, t('كل الأفكار', 'All ideas'))}</p></article>
+  ${pageFoot('idea-' + i.id)}`;
+}
+
 /* Front page block */
 function front() {
   $('#ovPlatform').innerHTML = `<button type="button" class="search-box" data-act="openSearch">${t('ماذا تريد أن تفعل؟ ابحث هنا', 'What do you want to do? Search here')}</button>
@@ -215,6 +248,7 @@ const PAGES = {
   services: (r) => (byId(SERVICES, r.item) ? service(byId(SERVICES, r.item)) : catalogue()),
   journeys: (r) => journey(byId(JOURNEYS, r.item)),
   ministries: (r) => ministry(byId(MINISTRIES, r.item), r.item),
+  ideas: (r) => idea(byId(IDEAS, r.item), r.item),
   account: () => account(),
   about: () => about(),
 };
@@ -236,6 +270,7 @@ function draw(r = route, navigated = false) {
 export const serviceIndex = () => [
   ...SERVICES.map((s) => ({ title: name(s), text: `${s.ar} ${s.en} ${s.sumAr} ${s.sumEn}`, run: () => go('services', { item: s.id }) })),
   ...JOURNEYS.map((j) => ({ title: name(j), text: `${j.ar} ${j.en} ${j.noteAr} ${j.noteEn}`, run: () => go('journeys', { item: j.id }) })),
+  ...IDEAS.map((i) => ({ kind: t('فكرة مشروع', 'Venture idea'), title: name(i), text: `${i.ar} ${i.en} ${i.sumAr} ${i.sumEn}`, run: () => go('ideas', { item: i.id }) })),
   ...MINISTRIES.map((m) => ({ kind: t('وزارة مقترحة', 'Proposed body'), title: name(m), text: `${m.ar} ${m.en} ${m.sumAr} ${m.sumEn}`, run: () => go('ministries', { item: m.id }) })),
 ];
 

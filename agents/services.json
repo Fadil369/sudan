@@ -1223,6 +1223,323 @@
    }
   ]
  },
+ "ideas": {
+  "note": "Venture ideas for cooperatives and diaspora groups. Proposals built on the book, not its text; not legal, financial or investment advice. Public summaries only.",
+  "items": [
+   {
+    "id": "oil-press-pods",
+    "chain": "oils",
+    "automation": "automated",
+    "title": {
+     "ar": "وحدات عصر وتكرير الزيوت بالطاقة الشمسية",
+     "en": "Solar oil-press and refining pods"
+    },
+    "summary": {
+     "ar": "خط عصر داخل حاوية ينظّف السمسم أو الفول السوداني ويعصره ويرشّحه ويعبّئ زيته قرب المزارع التي تنتجه، وتديره جمعية تعاونية.",
+     "en": "A containerised press line that cleans, presses, filters and bottles sesame or groundnut oil next to the farms that grow it, run by a cooperative."
+    },
+    "page": "https://fadil369.github.io/sudan/?view=ideas&item=oil-press-pods",
+    "risks": [
+     {
+      "ar": "الكهرباء: قد لا تكفي الطاقة الشمسية وحدها لتشغيل المكبس باستمرار، فيلزم مولّد احتياطي أو بطاريات.",
+      "en": "Power: solar alone may not run a press continuously, so a backup generator or batteries are needed."
+     },
+     {
+      "ar": "قطع الغيار والفنيون: المكابس والمرشّحات تحتاج قطع غيار وصيانة محلية.",
+      "en": "Spares and technicians: presses and filters need spare parts and local maintenance."
+     },
+     {
+      "ar": "المادة الخام والأمن: تتفاوت كميات البذور من موسم إلى آخر، وقد يتعذّر نقلها في مناطق النزاع.",
+      "en": "Supply and security: seed volumes vary by season, and moving seed can be impossible in conflict areas."
+     }
+    ],
+    "source": [
+     {
+      "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=ch14&h=%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%A7%D8%AC-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%B1%D9%83%D8%A7%D8%A6%D8%B2-%D8%A7%D9%84%D8%B3%D9%84%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB",
+      "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=ch14&h=the-three-strategic-value-chains-sugar-wheat-and-oils"
+     },
+     {
+      "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=ch14&h=%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%AF%D8%B1%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%D8%A9-%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A9-%D8%A7%D9%84%D9%86%D8%B8%D9%8A%D9%81%D8%A9-%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-lbma-%D9%88%D9%84%D9%88%D8%AC%D8%B3%D8%AA%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1-%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1-%D8%A7%D9%84%D8%B0%D9%83%D9%8A%D8%A9",
+      "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=ch14&h=initiative-3-clean-energy-microgrids-lbma-gold-exchange-red-sea-smart-logistics"
+     },
+     {
+      "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=ch8&h=%D8%AC.-%D9%87%D9%86%D8%AF%D8%B3%D8%A9-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D9%8A%D8%A9%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D9%8A%D8%A9-%D9%88%D8%B3%D9%84%D8%A7%D8%B3%D9%84-%D8%A7%D9%84%D9%82%D9%8A%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D8%B6%D8%A7%D9%81%D8%A9-%D9%81%D9%8A-%D8%A3%D8%B1%D8%A8%D8%B9%D8%A9-%D9%82%D8%B7%D8%A7%D8%B9%D8%A7%D8%AA-%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A%D8%A9",
+      "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=ch8&h=c.-agro-industrial-value-chain-cooperatives-across-four-strategic-sudanese-sectors"
+     }
+    ]
+   },
+   {
+    "id": "flour-mill-bakery",
+    "chain": "wheat",
+    "automation": "automated",
+    "title": {
+     "ar": "مطحنة دقيق نمطية مع خط مخابز آلي",
+     "en": "Modular flour mill with an automated bakery line"
+    },
+    "summary": {
+     "ar": "مطحنة صغيرة وخط مخبز يحوّلان القمح المحصود والمخزّن محليًا إلى دقيق وخبز للبلدات المجاورة.",
+     "en": "A small mill and bakery line that turns locally harvested and stored wheat into flour and bread for the surrounding towns."
+    },
+    "page": "https://fadil369.github.io/sudan/?view=ideas&item=flour-mill-bakery",
+    "risks": [
+     {
+      "ar": "جودة القمح والتخزين: سوء التجفيف أو التخزين يفسد القمح قبل أن يصل إلى المطحنة.",
+      "en": "Grain quality and storage: poor drying or storage spoils wheat before it reaches the mill."
+     },
+     {
+      "ar": "الكهرباء والوقود: خط المخبز يحتاج طاقة مستقرة، وانقطاعها يوقف الإنتاج.",
+      "en": "Power and fuel: a bakery line needs steady power, and outages stop production."
+     },
+     {
+      "ar": "المنافسة: قد يقلّ سعر الدقيق المستورد عن المحلي في بعض المواسم.",
+      "en": "Competition: imported flour can undercut local flour in some seasons."
+     }
+    ],
+    "source": [
+     {
+      "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=ch14&h=%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%A7%D8%AC-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%B1%D9%83%D8%A7%D8%A6%D8%B2-%D8%A7%D9%84%D8%B3%D9%84%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB",
+      "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=ch14&h=the-three-strategic-value-chains-sugar-wheat-and-oils"
+     },
+     {
+      "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=ch14&h=%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%AF%D8%B1%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%D8%A9-%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A9-%D8%A7%D9%84%D9%86%D8%B8%D9%8A%D9%81%D8%A9-%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-lbma-%D9%88%D9%84%D9%88%D8%AC%D8%B3%D8%AA%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1-%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1-%D8%A7%D9%84%D8%B0%D9%83%D9%8A%D8%A9",
+      "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=ch14&h=initiative-3-clean-energy-microgrids-lbma-gold-exchange-red-sea-smart-logistics"
+     }
+    ]
+   },
+   {
+    "id": "gum-sesame-packing",
+    "chain": "exports",
+    "automation": "robotic",
+    "title": {
+     "ar": "خلية روبوتية لفرز وتعبئة الصمغ العربي والسمسم للتصدير",
+     "en": "Robotic grading and packing cell for gum arabic and sesame exports"
+    },
+    "summary": {
+     "ar": "خلية صغيرة تفرز فيها الفرّازات الضوئية الصمغ العربي والسمسم حسب الدرجة، وتملأ ذراع روبوتية الأكياس وتغلقها وترصّها على المنصات للتصدير، وتملكها جمعية منتجين.",
+     "en": "A compact cell where optical sorters grade gum arabic and sesame and a robot arm fills, seals and palletises export bags, owned by a producers' cooperative."
+    },
+    "page": "https://fadil369.github.io/sudan/?view=ideas&item=gum-sesame-packing",
+    "risks": [
+     {
+      "ar": "الفنيون وقطع الغيار: الذراع الروبوتية والفرّازات تحتاج فنيًا مدرَّبًا وقطع غيار مستوردة.",
+      "en": "Technicians and spares: the robot arm and sorters need a trained technician and imported spare parts."
+     },
+     {
+      "ar": "الغبار والحرارة: غبار الصمغ والسمسم والحرارة قد يتلفان المستشعرات والكاميرات.",
+      "en": "Dust and heat: gum and sesame dust and high temperatures can damage sensors and cameras."
+     },
+     {
+      "ar": "ثقة المشتري: التصدير يتطلب مواصفات وفحصًا يقبلهما المشتري، ولا تكفي الآلة وحدها.",
+      "en": "Buyer trust: export needs grading standards and checks the buyer accepts; the machine alone is not enough."
+     }
+    ],
+    "source": [
+     {
+      "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=ch8&h=%D8%AC.-%D9%87%D9%86%D8%AF%D8%B3%D8%A9-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D9%8A%D8%A9%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D9%8A%D8%A9-%D9%88%D8%B3%D9%84%D8%A7%D8%B3%D9%84-%D8%A7%D9%84%D9%82%D9%8A%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D8%B6%D8%A7%D9%81%D8%A9-%D9%81%D9%8A-%D8%A3%D8%B1%D8%A8%D8%B9%D8%A9-%D9%82%D8%B7%D8%A7%D8%B9%D8%A7%D8%AA-%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A%D8%A9",
+      "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=ch8&h=c.-agro-industrial-value-chain-cooperatives-across-four-strategic-sudanese-sectors"
+     },
+     {
+      "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=ch8&h=%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D9%8A%D8%A9-%D9%88%D8%B3%D9%84%D8%A7%D8%B3%D9%84-%D8%A7%D9%84%D9%82%D9%8A%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D9%84%D9%8A%D8%A9",
+      "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=ch8&h=advancing-agricultural-and-industrial-cooperatives-and-local-value-chains"
+     }
+    ]
+   },
+   {
+    "id": "solar-cold-chain",
+    "chain": "livestock",
+    "automation": "assisted",
+    "title": {
+     "ar": "مراكز تبريد بالطاقة الشمسية للألبان ومنتجات الماشية",
+     "en": "Solar cold-chain hubs for dairy and livestock products"
+    },
+    "summary": {
+     "ar": "غرفة تبريد معزولة ومبرّد مشترك تعملان بشبكة شمسية صغيرة مع تسجيل للحرارة، لخدمة المزارعين والرعاة حول بلدة سوق.",
+     "en": "A shared insulated cold room and chiller on a small solar grid, with temperature logging, serving farmers and herders around a market town."
+    },
+    "page": "https://fadil369.github.io/sudan/?view=ideas&item=solar-cold-chain",
+    "risks": [
+     {
+      "ar": "انقطاع التبريد: تعطّل البطاريات أو التخزين الثلجي يفسد المنتج خلال ساعات.",
+      "en": "Cooling failure: a battery or ice-storage fault can spoil product within hours."
+     },
+     {
+      "ar": "من يتحمل الخسارة: يجب الاتفاق مسبقًا على من يدفع عند تلف المنتج المخزّن.",
+      "en": "Who bears the loss: it must be agreed in advance who pays when stored product spoils."
+     },
+     {
+      "ar": "الطرق والمسافات: المنتج الذي يصل متأخرًا إلى المركز يفقد جودته قبل أن يُبرَّد.",
+      "en": "Roads and distance: product that reaches the hub late loses quality before it is cooled."
+     }
+    ],
+    "source": [
+     {
+      "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=ch14&h=%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%AF%D8%B1%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%D8%A9-%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A9-%D8%A7%D9%84%D9%86%D8%B8%D9%8A%D9%81%D8%A9-%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-lbma-%D9%88%D9%84%D9%88%D8%AC%D8%B3%D8%AA%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1-%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1-%D8%A7%D9%84%D8%B0%D9%83%D9%8A%D8%A9",
+      "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=ch14&h=initiative-3-clean-energy-microgrids-lbma-gold-exchange-red-sea-smart-logistics"
+     },
+     {
+      "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=ch8&h=%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D9%8A%D8%A9-%D9%88%D8%B3%D9%84%D8%A7%D8%B3%D9%84-%D8%A7%D9%84%D9%82%D9%8A%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D9%84%D9%8A%D8%A9",
+      "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=ch8&h=advancing-agricultural-and-industrial-cooperatives-and-local-value-chains"
+     },
+     {
+      "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=ch8&h=%D8%AC.-%D9%87%D9%86%D8%AF%D8%B3%D8%A9-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D9%8A%D8%A9%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D9%8A%D8%A9-%D9%88%D8%B3%D9%84%D8%A7%D8%B3%D9%84-%D8%A7%D9%84%D9%82%D9%8A%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D8%B6%D8%A7%D9%81%D8%A9-%D9%81%D9%8A-%D8%A3%D8%B1%D8%A8%D8%B9%D8%A9-%D9%82%D8%B7%D8%A7%D8%B9%D8%A7%D8%AA-%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A%D8%A9",
+      "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=ch8&h=c.-agro-industrial-value-chain-cooperatives-across-four-strategic-sudanese-sectors"
+     }
+    ]
+   },
+   {
+    "id": "feed-pellets",
+    "chain": "livestock",
+    "automation": "automated",
+    "title": {
+     "ar": "مصنع علف مُحبَّب من مخلفات القصب والزيوت",
+     "en": "Feed-pellet plant from cane and oil by-products"
+    },
+    "summary": {
+     "ar": "خط تحبيب يمزج مصاصة القصب وكسب الزيوت ومخلفات الحبوب في علف للماشية يُباع لمزارع التسمين وقطعان الألبان.",
+     "en": "A pelleting line that blends cane bagasse, oil-cake and grain by-products into livestock feed for feedlots and dairy herds."
+    },
+    "page": "https://fadil369.github.io/sudan/?view=ideas&item=feed-pellets",
+    "risks": [
+     {
+      "ar": "جودة العلف وصحة الحيوان: يلزم اختبار الوصفات قبل البيع على نطاق واسع.",
+      "en": "Feed quality and animal health: recipes need testing before large-scale sales."
+     },
+     {
+      "ar": "الاعتماد على مصانع أخرى: يتوقف توفر المخلفات على عمل مصانع السكر والمعاصر.",
+      "en": "Dependence on other plants: by-product supply depends on sugar mills and presses running."
+     },
+     {
+      "ar": "التخزين والرطوبة: العفن يفسد العلف في المواسم الرطبة.",
+      "en": "Storage and moisture: mould can spoil feed in wet seasons."
+     }
+    ],
+    "source": [
+     {
+      "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=ch14&h=%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%A7%D8%AC-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%B1%D9%83%D8%A7%D8%A6%D8%B2-%D8%A7%D9%84%D8%B3%D9%84%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB",
+      "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=ch14&h=the-three-strategic-value-chains-sugar-wheat-and-oils"
+     },
+     {
+      "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=ch8&h=%D8%AC.-%D9%87%D9%86%D8%AF%D8%B3%D8%A9-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D9%8A%D8%A9%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D9%8A%D8%A9-%D9%88%D8%B3%D9%84%D8%A7%D8%B3%D9%84-%D8%A7%D9%84%D9%82%D9%8A%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D8%B6%D8%A7%D9%81%D8%A9-%D9%81%D9%8A-%D8%A3%D8%B1%D8%A8%D8%B9%D8%A9-%D9%82%D8%B7%D8%A7%D8%B9%D8%A7%D8%AA-%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A%D8%A9",
+      "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=ch8&h=c.-agro-industrial-value-chain-cooperatives-across-four-strategic-sudanese-sectors"
+     }
+    ]
+   },
+   {
+    "id": "drone-crop-services",
+    "chain": "agri-tech",
+    "automation": "robotic",
+    "title": {
+     "ar": "تعاونية خدمات زراعية بالطائرات المسيّرة وأجهزة الاستشعار",
+     "en": "Drone and sensor crop-services cooperative"
+    },
+    "summary": {
+     "ar": "تعاونية لديها عدد قليل من الطائرات المسيّرة للمسح والرش، وأجهزة لقياس رطوبة التربة، وطاقم مدرَّب، تبيع للمزارع القريبة خدمات رسم الحقول والرش والإرشاد في الري بالفدان.",
+     "en": "A cooperative with a few survey and spraying drones, soil-moisture sensors and a trained crew, selling field mapping, spraying and irrigation advice to nearby farms by the feddan."
+    },
+    "page": "https://fadil369.github.io/sudan/?view=ideas&item=drone-crop-services",
+    "risks": [
+     {
+      "ar": "التراخيص والأمن: قد يتطلب الطيران موافقات، ويُقيَّد في مناطق النزاع.",
+      "en": "Permission and security: flying drones may need approval and is restricted in conflict areas."
+     },
+     {
+      "ar": "الشحن والصيانة: البطاريات وقطع الغيار والمواقع النائية تُصعّب التشغيل المنتظم.",
+      "en": "Charging and maintenance: batteries, spares and remote sites make regular operation hard."
+     },
+     {
+      "ar": "قدرة المزارعين على الدفع: يجب أن يكون الدفع بالفدان ميسورًا وبعد الحصاد إن لزم.",
+      "en": "Farmers' ability to pay: per-feddan pricing must be affordable, with payment after harvest where needed."
+     }
+    ],
+    "source": [
+     {
+      "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=ch14&h=%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%AF%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89-%D8%A7%D9%84%D8%AA%D9%82%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%AD%D9%8A%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%A6%D9%85-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%A7%D8%A6%D9%8A%D8%A9-agro-biotech-hydro-twins",
+      "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=ch14&h=initiative-1-agro-biotech-climate-resilient-germplasm-nilotic-hydro-digital-twins"
+     }
+    ]
+   },
+   {
+    "id": "solar-kit-assembly",
+    "chain": "energy",
+    "automation": "assisted",
+    "title": {
+     "ar": "خط تجميع مجموعات المضخات والشبكات الشمسية الصغيرة",
+     "en": "Assembly line for solar pump and mini-grid kits"
+    },
+    "summary": {
+     "ar": "ورشة تجمّع مجموعات قياسية (ألواح ووحدة تحكم ومضخة أو عاكس وتمديدات) من قطع مستوردة، وتختبر كل مجموعة وتركّبها بطواقم محلية.",
+     "en": "A workshop that assembles standard kits (panels, controller, pump or inverter, wiring) from imported parts, tests each one and installs them with local crews."
+    },
+    "page": "https://fadil369.github.io/sudan/?view=ideas&item=solar-kit-assembly",
+    "risks": [
+     {
+      "ar": "الاستيراد والجمارك: الاعتماد على قطع مستوردة يعرّض الورشة للتأخير وتقلب العملة.",
+      "en": "Imports and customs: reliance on imported parts exposes the workshop to delays and currency swings."
+     },
+     {
+      "ar": "قطع مقلّدة: المكوّنات الرديئة تُتلف المجموعات وتضرّ بسمعة الورشة.",
+      "en": "Counterfeit parts: poor components damage kits and the workshop's reputation."
+     },
+     {
+      "ar": "الضمان: عبء خدمة ما بعد البيع كبير في المناطق البعيدة.",
+      "en": "Warranty: after-sales service is a heavy burden in remote areas."
+     }
+    ],
+    "source": [
+     {
+      "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=ch8&h=%D8%AA%D8%AC%D8%AF%D9%8A%D8%AF-%D8%A7%D9%84%D8%B9%D9%82%D8%AF-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A-%D9%88%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%A7%D9%84%D8%A8%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%A7%D8%AC%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D9%82%D8%A7%D9%84%D9%8A%D9%85",
+      "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=ch8&h=renewing-the-social-contract-and-rural-productive-infrastructure"
+     },
+     {
+      "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=ch8&h=%D8%A5%D9%86%D8%B4%D8%A7%D8%A1-%D8%A7%D9%84%D8%B5%D9%86%D8%AF%D9%88%D9%82-%D8%A7%D9%84%D9%82%D9%88%D9%85%D9%8A-%D9%84%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%A7%D8%AC%D9%8A-%D9%84%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%8A%D8%B9-%D8%A7%D9%84%D8%B5%D8%BA%D9%8A%D8%B1%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%AA%D9%88%D8%B3%D8%B7%D8%A9-smes",
+      "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=ch8&h=establishing-the-national-productive-finance-fund-for-small-and-medium-enterprises-smes"
+     },
+     {
+      "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=ch14&h=%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%AF%D8%B1%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%D8%A9-%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A9-%D8%A7%D9%84%D9%86%D8%B8%D9%8A%D9%81%D8%A9-%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-lbma-%D9%88%D9%84%D9%88%D8%AC%D8%B3%D8%AA%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1-%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1-%D8%A7%D9%84%D8%B0%D9%83%D9%8A%D8%A9",
+      "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=ch14&h=initiative-3-clean-energy-microgrids-lbma-gold-exchange-red-sea-smart-logistics"
+     }
+    ]
+   },
+   {
+    "id": "earth-block-reconstruction",
+    "chain": "build",
+    "automation": "assisted",
+    "title": {
+     "ar": "إنتاج الطوب الترابي المثبَّت لإعادة الإعمار",
+     "en": "Stabilised-earth block production for reconstruction"
+    },
+    "summary": {
+     "ar": "مكابس متنقلة تصنع طوبًا ترابيًا مثبَّتًا من تربة محلية قرب مواقع إعادة البناء، لتزويد المدارس والعيادات والمساكن.",
+     "en": "Mobile block presses that make stabilised-earth blocks from local soil near rebuild sites, supplying schools, clinics and homes."
+    },
+    "page": "https://fadil369.github.io/sudan/?view=ideas&item=earth-block-reconstruction",
+    "risks": [
+     {
+      "ar": "فحص التربة والجودة: الطوب الرديء ينهار مع المطر، ويلزم اختبار التربة والمثبّت.",
+      "en": "Soil testing and quality: poor blocks fail in rain, so soil and stabiliser must be tested."
+     },
+     {
+      "ar": "الطلب: يعتمد على تمويل فعلي لإعادة البناء.",
+      "en": "Demand: it depends on rebuilding that is actually funded."
+     },
+     {
+      "ar": "المثبّت والمعايير: نقل الأسمنت أو الجير وإقرار معايير البناء قد يؤخران العمل.",
+      "en": "Stabiliser and standards: transporting cement or lime and getting building standards approved can delay work."
+     }
+    ],
+    "source": [
+     {
+      "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=ch11&h=%D8%A3.-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D8%B7%D8%A7%D8%B1%D8%A6-%D8%A7%D9%84%D9%85%D8%B9%D9%8A%D8%A7%D8%B1%D9%8A-%D9%84%D9%84%D9%86%D8%A7%D8%B2%D8%AD%D9%8A%D9%86-%D9%88%D8%A7%D9%84%D9%84%D8%A7%D8%AC%D8%A6%D9%8A%D9%86-modular-emergency-schooling",
+      "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=ch11&h=a.-modular-emergency-schooling-for-idps-and-refugees"
+     },
+     {
+      "ar": "https://fadil369.github.io/sudan/?view=library&book=ar&ch=ch8&h=%D8%AA%D8%AC%D8%AF%D9%8A%D8%AF-%D8%A7%D9%84%D8%B9%D9%82%D8%AF-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A-%D9%88%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%A7%D9%84%D8%A8%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%A7%D8%AC%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D9%82%D8%A7%D9%84%D9%8A%D9%85",
+      "en": "https://fadil369.github.io/sudan/?view=library&book=en&ch=ch8&h=renewing-the-social-contract-and-rural-productive-infrastructure"
+     }
+    ]
+   }
+  ]
+ },
  "plan": {
   "regions": [
    "Gezira / الجزيرة",
