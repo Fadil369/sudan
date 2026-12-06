@@ -1,11 +1,245 @@
-// The library: both complete books, read in the app or as the print PDF.
+// The library: both complete books, read in the app or as the print PDF, plus Sudan ID (Stripe Identity) role access to BrainSAIT Bookstore & business project docs.
 import { BOOKS } from '../data/media.js';
-import { $, $$, applyLang, copyText, esc, lang, store, t, toast } from './core.js';
+import { $, $$, applyLang, copyText, esc, lang, params, store, t, toast } from './core.js';
 import { href, onView, route, setTitle, setUrl } from './router.js';
 
 const tocs = new Map();
 const pages = new Map();
 export const OFFLINE_CACHE = 'vs-offline-v1';
+const BOOKS_STORE_URL = 'https://fadil369.github.io/books/';
+const ACCESS_KEY = 'vs-sudan-id-access';
+
+const ACCESS_ROLES = [
+  {
+    id: 'citizen',
+    ar: 'مواطن سوداني',
+    en: 'Sudanese Citizen',
+    scopeAr: 'وصول مجاني غير محدود لجميع كتب متجر برين سايت + وثائق المشاريع التعاونية والمحلية.',
+    scopeEn: 'Free unlimited access to the entire BrainSAIT Bookstore + community & cooperative project docs.',
+    docs: [
+      { ar: 'نماذج المشاريع التعاونية والإنتاجية', en: 'Cooperative & Venture Models', view: 'ideas' },
+      { ar: 'وثيقة المنصة الوطنية للذكاء الاصطناعي السيادي (PDF)', en: 'National Sovereign AI Platform V1.0 (PDF)', href: 'media/documents/national-sovereign-ai-platform-v1.0.pdf', external: true },
+      { ar: 'حقيبة الإنتاج وحاسبة الأثر — سودان تُنتِج', en: 'Production Toolkit & Impact Calculator', view: 'home' },
+    ],
+  },
+  {
+    id: 'entrepreneur',
+    ar: 'رائد أعمال ومؤسس مشروع',
+    en: 'Business & Venture Founder',
+    scopeAr: 'وصول مجاني غير محدود لمتجر الكتب + كامل وثائق مشاريع الأعمال، حاسبات الجدوى، وخرائط التنفيذ.',
+    scopeEn: 'Free unlimited Bookstore access + full business project docs, feasibility calculators, and execution playbooks.',
+    docs: [
+      { ar: 'دليل أفكار المشاريع وحاسبات الجدوى المالية', en: 'Venture Blueprints & Financial Calculators', view: 'ideas' },
+      { ar: 'وثيقة المنصة الوطنية للذكاء الاصطناعي السيادي (PDF)', en: 'National Sovereign AI Platform V1.0 (PDF)', href: 'media/documents/national-sovereign-ai-platform-v1.0.pdf', external: true },
+      { ar: 'ممرات النيل السيادية ومبادرات البحث والابتكار', en: 'NUS Sovereign Corridors & 5 R&I Initiatives', view: 'nus' },
+      { ar: 'مصفوفة تنفيذ الأيام الـ٥٠٠', en: '500-Day Execution Matrix', view: 'os' },
+    ],
+  },
+  {
+    id: 'researcher',
+    ar: 'باحث وأكاديمي',
+    en: 'Researcher & Educator',
+    scopeAr: 'وصول مجاني غير محدود لمتجر الكتب + أوراق السياسات، الأرشيف، ومختبر الهوية والمواطنة.',
+    scopeEn: 'Free unlimited Bookstore access + policy whitepapers, archives, and the Identity & Citizenship Studio.',
+    docs: [
+      { ar: 'وثيقة المنصة الوطنية للذكاء الاصطناعي السيادي (PDF)', en: 'National Sovereign AI Platform V1.0 (PDF)', href: 'media/documents/national-sovereign-ai-platform-v1.0.pdf', external: true },
+      { ar: 'المواد الدستورية والأرشيف والمعجم النيلي', en: 'Constitutional Articles, Archives & Lexicon', view: 'studio' },
+      { ar: 'الوزارات المقترحة ومواثيق الحوكمة', en: 'Proposed Ministries & Governance Charters', view: 'ministries' },
+    ],
+  },
+  {
+    id: 'diaspora',
+    ar: 'سوداني بالخارج',
+    en: 'Diaspora Builder',
+    scopeAr: 'وصول مجاني غير محدود لمتجر الكتب + وثائق مشاريع الاستثمار العابر للحدود وممرات الأعمال.',
+    scopeEn: 'Free unlimited Bookstore access + cross-border venture docs, diaspora syndication, and NUS corridors.',
+    docs: [
+      { ar: 'مشاريع الأعمال والتعاونيات العابرة للحدود', en: 'Diaspora & Cooperative Venture Blueprints', view: 'ideas' },
+      { ar: 'ممرات النيل السيادية (سلة الغذاء، الطاقة، الموانئ)', en: 'NUS Economic Corridors (Food, Energy, Ports)', view: 'nus' },
+      { ar: 'وثيقة المنصة الوطنية للذكاء الاصطناعي السيادي (PDF)', en: 'National Sovereign AI Platform V1.0 (PDF)', href: 'media/documents/national-sovereign-ai-platform-v1.0.pdf', external: true },
+    ],
+  },
+];
+
+function stripeVerifyEndpoint() {
+  const fromParam = params.get('verify_api')?.trim();
+  const fromMeta = $('meta[name="vs-stripe-verify-url"]')?.content?.trim();
+  const raw = fromParam || fromMeta || '';
+  if (!raw) return '';
+  try {
+    const u = new URL(raw, location.href);
+    return u.protocol === 'https:' || u.hostname === 'localhost' ? u.href : '';
+  } catch { return ''; }
+}
+
+function getAccessState() {
+  const saved = store.get(ACCESS_KEY, null);
+  const role = ACCESS_ROLES.some((r) => r.id === saved?.role) ? saved.role : 'entrepreneur';
+  return {
+    verified: Boolean(saved?.verified),
+    mode: saved?.mode || 'preview',
+    role,
+    ref: saved?.ref || '',
+    sessionId: saved?.sessionId || '',
+    verifiedAt: saved?.verifiedAt || '',
+  };
+}
+
+function saveAccessState(next) {
+  store.set(ACCESS_KEY, next);
+}
+
+function hydrateStripeCallback() {
+  const status = params.get('vs_verify_status');
+  const role = params.get('vs_role');
+  const sessionId = params.get('vs_session');
+  if (status === 'verified' && ACCESS_ROLES.some((r) => r.id === role)) {
+    saveAccessState({
+      verified: true,
+      mode: 'stripe',
+      role,
+      ref: params.get('vs_ref') || 'SD-ID',
+      sessionId: sessionId || 'vs_live',
+      verifiedAt: new Date().toISOString().slice(0, 10),
+    });
+  }
+}
+
+function bookstoreGrantUrl(state) {
+  const url = new URL(BOOKS_STORE_URL);
+  if (state.verified) {
+    url.searchParams.set('access', 'sudan-id');
+    url.searchParams.set('role', state.role);
+    url.searchParams.set('oid', '61026');
+    url.searchParams.set('verifier', 'stripe-identity');
+  }
+  return url.href;
+}
+
+function renderAccess() {
+  const host = $('#libAccess');
+  if (!host) return;
+  const state = getAccessState();
+  const roleObj = ACCESS_ROLES.find((r) => r.id === state.role) || ACCESS_ROLES[0];
+  const endpoint = stripeVerifyEndpoint();
+  const storeUrl = bookstoreGrantUrl(state);
+
+  const rolePills = ACCESS_ROLES.map((r) => `
+    <button type="button" class="pill${r.id === state.role ? ' active' : ''}" data-access-role="${r.id}" aria-pressed="${r.id === state.role}">
+      ${esc(t(r.ar, r.en))}
+    </button>`).join('');
+
+  const docsList = roleObj.docs.map((d) => {
+    const label = esc(t(d.ar, d.en));
+    if (!state.verified) return `<li class="locked-doc"><span>${label}</span><span class="badge">${t('يُفتح بعد التوثيق', 'Unlocks after verification')}</span></li>`;
+    if (d.external) return `<li><a href="${esc(d.href)}" target="_blank" rel="noopener">${label}</a><span class="badge badge-emerald">${t('مجاني · مفتوح', 'Free · Unlocked')}</span></li>`;
+    return `<li><a href="${href(d.view)}" data-go="${d.view}">${label}</a><span class="badge badge-emerald">${t('مجاني · مفتوح', 'Free · Unlocked')}</span></li>`;
+  }).join('');
+
+  host.innerHTML = `
+    <div class="access-head">
+      <div>
+        <span class="badge ${state.verified ? 'badge-emerald' : 'badge-gold'}">${state.verified ? t('تم توثيق الهوية السودانية · Stripe Identity', 'Sudan ID Verified · Stripe Identity') : t('بوابة الوصول المجاني · Stripe Identity + OID 61026', 'Free Unlimited Access · Stripe Identity + OID 61026')}</span>
+        <h2 id="libAccessHeading">${t('مكتبة برين سايت ووثائق مشاريع الأعمال', 'BrainSAIT Bookstore & Business Projects Docs')}</h2>
+        <p class="fine">${t('توثيق الهوية السودانية عبر Stripe Identity يمنحك وصولاً مجانيًا غير محدود لكل كتب متجر برين سايت ووثائق مشاريع الأعمال وفق دورك.', 'Verifying a Sudan ID via Stripe Identity grants free, unlimited access to the entire BrainSAIT Bookstore and all business project documentation based on your role.')}</p>
+      </div>
+    </div>
+
+    ${!endpoint ? `<p class="sim-note">${t('وضع معاينة التوثيق: هذه النسخة المنشورة على GitHub Pages تعمل دون خادم Stripe خلفي بعد. اربط عنوان خادم Stripe Identity في <meta name="vs-stripe-verify-url"> لتفعيل جلسات التوثيق الحية، أو جرّب بوابة الأدوار مباشرة أدناه.', 'Verification preview mode: this static GitHub Pages build is not yet connected to a live Stripe Identity backend. Set <meta name="vs-stripe-verify-url"> to your Stripe Identity session endpoint for live KYC, or preview the role-access flow below.')}</p>` : ''}
+
+    <div class="access-panel">
+      <div class="access-controls">
+        <div class="field">
+          <label>${t('١. اختر دورك للوصول إلى الوثائق', '1. Select your access role')}</label>
+          <div class="access-roles" role="group" aria-label="${esc(t('دور الوصول', 'Access role'))}">${rolePills}</div>
+          <p class="fine access-scope">${esc(t(roleObj.scopeAr, roleObj.scopeEn))}</p>
+        </div>
+
+        <div class="access-verify-row">
+          <div class="field">
+            <label for="sudanIdRef">${t('٢. مرجع الهوية السودانية / OID 61026 (اختياري — آخر ٤ أرقام فقط)', '2. Sudan ID / OID 61026 reference (optional — last 4 digits only)')}</label>
+            <input type="text" id="sudanIdRef" dir="ltr" maxlength="24" autocomplete="off" value="${esc(state.ref)}" placeholder="SD-61026-XXXX">
+          </div>
+          <div class="actions">
+            ${state.verified
+              ? `<button type="button" class="btn btn-outline" data-access-copy>${t('انسخ بطاقة الوصول', 'Copy access pass')}</button>
+                 <button type="button" class="link-btn" data-access-reset>${t('إعادة ضبط التوثيق', 'Reset verification')}</button>`
+              : `<button type="button" class="btn btn-primary" data-access-verify>${endpoint ? t('وثّق الهوية السودانية عبر Stripe', 'Verify Sudan ID with Stripe') : t('جرّب توثيق الهوية السودانية (Stripe Identity)', 'Verify Sudan ID (Stripe Identity preview)')}</button>`
+            }
+          </div>
+        </div>
+      </div>
+
+      <div class="access-grid">
+        <article class="access-vault-card${state.verified ? ' access-unlocked' : ''}">
+          <div class="access-card-top">
+            <h3>${t('متجر كتب برين سايت', 'BrainSAIT Bookstore')}</h3>
+            <span class="badge ${state.verified ? 'badge-emerald' : 'badge-sim'}">${state.verified ? t('مجاني · غير محدود', 'Free · Unlimited') : t('متجر مدفوع بدون توثيق', 'Paid without Sudan ID')}</span>
+          </div>
+          <p>${t('جميع إصدارات وكتب BrainSAIT الرقمية والمراجع المتخصصة — مجانية بالكامل وبلا حدود لحاملي الهوية السودانية الموثّقة.', 'All BrainSAIT digital books and specialist editions — completely free and unlimited for verified Sudan ID holders.')}</p>
+          <p class="fine" dir="ltr">${esc(BOOKS_STORE_URL)}</p>
+          <div class="actions">
+            <a class="btn ${state.verified ? 'btn-primary' : 'btn-outline'}" href="${esc(storeUrl)}" target="_blank" rel="noopener">
+              ${state.verified ? t('افتح متجر الكتب (وصول مجاني مفعّل)', 'Open Bookstore (Free Unlimited Active)') : t('تصفّح متجر برين سايت', 'Browse BrainSAIT Bookstore')}
+            </a>
+          </div>
+        </article>
+
+        <article class="access-vault-card${state.verified ? ' access-unlocked' : ''}">
+          <div class="access-card-top">
+            <h3>${t('وثائق مشاريع الأعمال', 'Business Projects Docs')}</h3>
+            <span class="badge ${state.verified ? 'badge-emerald' : 'badge-gold'}">${esc(t(roleObj.ar, roleObj.en))}</span>
+          </div>
+          <p>${t('مخططات المشاريع، دراسات الجدوى، ووثائق البنية الاقتصادية والتقنية المخصصة لدورك.', 'Project blueprints, feasibility models, and technical/economic documentation tailored to your verified role.')}</p>
+          <ul class="access-docs">${docsList}</ul>
+        </article>
+      </div>
+    </div>
+  `;
+}
+
+async function startStripeVerification(button) {
+  const state = getAccessState();
+  const ref = ($('#sudanIdRef')?.value || '').trim().slice(0, 24);
+  const endpoint = stripeVerifyEndpoint();
+  if (endpoint) {
+    button.disabled = true;
+    button.textContent = t('جارٍ إنشاء جلسة Stripe Identity…', 'Starting Stripe Identity session…');
+    try {
+      const res = await fetch(endpoint, {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({
+          role: state.role,
+          country: 'SD',
+          oid: '1.3.6.1.4.1.61026',
+          ref,
+          returnUrl: new URL(href('library'), location.href).href,
+        }),
+      });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const data = await res.json();
+      if (data.url) { location.assign(data.url); return; }
+      throw new Error('Missing verification session URL');
+    } catch {
+      button.disabled = false;
+      toast(t('تعذّر الاتصال بخادم Stripe Identity. تحقق من عنوان الخدمة وحاول مجددًا.', 'Could not reach the Stripe Identity backend. Check the endpoint and try again.'));
+      renderAccess();
+      return;
+    }
+  }
+  const sessionId = `vs_sd_${Math.random().toString(36).slice(2, 10)}`;
+  saveAccessState({
+    verified: true,
+    mode: 'preview',
+    role: state.role,
+    ref: ref || 'SD-61026',
+    sessionId,
+    verifiedAt: new Date().toISOString().slice(0, 10),
+  });
+  renderAccess();
+  toast(t('تم تفعيل الوصول المجاني غير المحدود لمتجر الكتب ووثائق المشاريع.', 'Free unlimited access unlocked for BrainSAIT Bookstore & business project docs.'));
+}
 
 async function fetchText(url) {
   const response = await fetch(url);
@@ -45,6 +279,7 @@ function shelf() {
         </div>
       </div></article>`;
   }).join('');
+  renderAccess();
 }
 
 async function saveOffline(code, button) {
@@ -209,6 +444,7 @@ export function renderLibrary(next) {
 }
 
 export function initLibrary() {
+  hydrateStripeCallback();
   onView('library', renderLibrary);
   setSize(0);
   const root = $('#pg-library');
@@ -219,6 +455,24 @@ export function initLibrary() {
     else if (el.dataset.heading) { event.preventDefault(); read(current.book, current.id, el.dataset.heading); }
     else if (el.dataset.anchor) { event.preventDefault(); scrollToHeading(el.dataset.anchor, true); }
     else if (el.dataset.offline) saveOffline(el.dataset.offline, el);
+    else if (el.dataset.accessRole) {
+      const state = getAccessState();
+      const ref = ($('#sudanIdRef')?.value || state.ref || '').trim().slice(0, 24);
+      saveAccessState({ ...state, role: el.dataset.accessRole, ref });
+      renderAccess();
+    }
+    else if (el.hasAttribute('data-access-verify')) startStripeVerification(el);
+    else if (el.hasAttribute('data-access-copy')) {
+      const s = getAccessState();
+      const pass = `BrainSAIT Sudan ID Access Pass\nVerifier: Stripe Identity (${s.mode})\nOID: 1.3.6.1.4.1.61026\nRole: ${s.role}\nRef: ${s.ref || 'SD-61026'}\nSession: ${s.sessionId}\nBookstore: ${bookstoreGrantUrl(s)}`;
+      copyText(pass);
+    }
+    else if (el.hasAttribute('data-access-reset')) {
+      const state = getAccessState();
+      saveAccessState({ ...state, verified: false, sessionId: '', verifiedAt: '' });
+      renderAccess();
+      toast(t('تمت إعادة ضبط حالة التوثيق على هذا الجهاز.', 'Verification status reset on this device.'));
+    }
     else if (el.id === 'tocToggle') { const open = $('#reader').classList.toggle('toc-open'); el.setAttribute('aria-expanded', open); }
     else if (el.id === 'sizeDown') setSize(-0.1);
     else if (el.id === 'sizeUp') setSize(0.1);

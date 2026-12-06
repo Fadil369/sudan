@@ -899,3 +899,25 @@ dialog::backdrop { overflow: hidden; overscroll-behavior: contain; }
   }
 }
 
+/* Library: BrainSAIT Bookstore & Sudan ID (Stripe Identity) role-based access */
+.lib-access { margin-block: 1.5rem 2.2rem; padding-top: 2rem; border-top: 2px solid var(--ink); }
+.access-head { margin-bottom: 1.1rem; }
+.access-head h2 { margin-top: .45rem; }
+.access-panel { display: grid; gap: 1.3rem; }
+.access-controls { background: var(--sheet); border: 1.5px solid var(--ink); border-radius: var(--r); padding: 1.2rem; display: grid; gap: 1rem; }
+.access-roles { display: flex; flex-wrap: wrap; gap: .45rem; margin-top: .25rem; }
+.access-scope { margin: .35rem 0 0; }
+.access-verify-row { display: flex; flex-wrap: wrap; gap: .9rem 1.2rem; align-items: flex-end; justify-content: space-between; border-top: 1px dashed var(--line); padding-top: 1rem; }
+.access-verify-row .field { flex: 1 1 260px; max-width: 420px; }
+.access-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 1.2rem; }
+.access-vault-card { background: var(--sheet); border: 1.5px solid var(--line); border-radius: var(--r); padding: 1.2rem; display: flex; flex-direction: column; gap: .75rem; }
+.access-vault-card.access-unlocked { border-color: var(--ok); }
+.access-card-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem; }
+.access-card-top h3 { margin: 0; font-family: var(--display); font-size: 1.25rem; }
+.access-vault-card p { margin: 0; font-size: .93rem; }
+.access-vault-card .actions { margin-top: auto; padding-top: .35rem; }
+.access-docs { list-style: none; display: grid; gap: .45rem; border-top: 1px dashed var(--line); padding-top: .75rem; }
+.access-docs li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .4rem .8rem; font-size: .9rem; padding-block: .2rem; }
+.access-docs li.locked-doc { color: var(--ink-2); }
+
+
