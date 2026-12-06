@@ -75,7 +75,7 @@ function labelPlayer() {
   if (!track) return;
   $('#playerTitle').textContent = t(track.ar, track.en);
   const at = audio.currentTime || 0;
-  const chapter = [...track.chapters].reverse().find((c) => c[0] <= at + 0.5);
+  const chapter = track.chapters.findLast((c) => c[0] <= at + 0.5);
   $('#playerChapter').textContent = chapter ? t(chapter[1], chapter[2]) : '';
 }
 

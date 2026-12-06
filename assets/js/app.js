@@ -1,5 +1,5 @@
 // Entry point: wires the views, the global controls and the Google Sites embed mode.
-import { $, $$, applyLang, copyText, downloadExport, embedded, esc, lang, onLang, params, setLang, store, t, toast } from './core.js';
+import { $, $$, applyLang, copyText, downloadExport, embedded, esc, lang, onLang, params, reducedMotion, setLang, store, t, toast } from './core.js';
 import { go, href, onView, parse, render, route, setTitle, setUrl } from './router.js';
 import { initCommand, renderCommand } from './command.js';
 import { initProduction, renderProduction, showFormBanner } from './production.js';
@@ -13,11 +13,24 @@ import { initPlatform, ownsTitle } from './platform.js';
 
 /* Theme */
 const root = document.documentElement;
-function toggleTheme() {
-  const dark = root.dataset.theme !== 'dark';
+function applyTheme(dark) {
   root.dataset.theme = dark ? 'dark' : 'light';
   store.set('vs-theme', root.dataset.theme);
   paintTheme();
+}
+function toggleTheme(trigger) {
+  const dark = root.dataset.theme !== 'dark';
+  if (!document.startViewTransition || reducedMotion()) return applyTheme(dark);
+  const rect = trigger?.getBoundingClientRect?.();
+  const x = rect && rect.width ? rect.left + rect.width / 2 : innerWidth / 2;
+  const y = rect && rect.height ? rect.top + rect.height / 2 : innerHeight / 2;
+  const radius = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
+  root.style.setProperty('--vt-x', `${x}px`);
+  root.style.setProperty('--vt-y', `${y}px`);
+  root.style.setProperty('--vt-r', `${radius}px`);
+  root.dataset.themeTransition = '1';
+  const transition = document.startViewTransition(() => applyTheme(dark));
+  transition.finished.finally(() => { delete root.dataset.themeTransition; });
 }
 function paintTheme() {
   const dark = root.dataset.theme === 'dark';
@@ -67,11 +80,10 @@ function onClick(event) {
   if (event.defaultPrevented) return;
   const close = event.target.closest('[data-close]');
   if (close) return close.closest('dialog').close();
-  if (event.target.tagName === 'DIALOG') return event.target.close();
   const copy = event.target.closest('[data-copy-url]');
   if (copy) return copyText(copy.dataset.copyUrl);
   const act = event.target.closest('[data-act]');
-  if (act && actions[act.dataset.act]) { event.preventDefault(); return actions[act.dataset.act](); }
+  if (act && actions[act.dataset.act]) { event.preventDefault(); return actions[act.dataset.act](act); }
   const link = event.target.closest('[data-nav],[data-go]');
   if (link) {
     if (event.metaKey || event.ctrlKey || event.shiftKey) return;
@@ -96,6 +108,19 @@ function onClick(event) {
   }
 }
 
+function initDialogLightDismissFallback() {
+  if ('closedBy' in HTMLDialogElement.prototype) return;
+  const outside = (e, dialog) => {
+    const r = dialog.getBoundingClientRect();
+    return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+  };
+  for (const dialog of $$('dialog[closedby="any"]')) {
+    let pressedOutside = false;
+    dialog.addEventListener('pointerdown', (e) => { pressedOutside = outside(e, dialog); });
+    dialog.addEventListener('pointerup', (e) => { if (pressedOutside && outside(e, dialog)) dialog.close(); });
+  }
+}
+
 function init() {
   // Embedded in Google Sites: the front page keeps a compact menu, a deep link shows only its own view.
   if (params.get('gs') === '1' || params.get('embed') === '1') {
@@ -104,6 +129,7 @@ function init() {
   }
   if (embedded) document.body.classList.add('framed');
   paintTheme();
+  initDialogLightDismissFallback();
 
   initOverview();
   initCommand();

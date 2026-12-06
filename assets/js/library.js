@@ -116,9 +116,9 @@ function highlight(term) {
 /** The book loaded but has no such chapter: say so and offer the contents, not a retry. */
 function notFound(toc, book) {
   $('#readerBody').innerHTML = `<div class="load-error"><p dir="auto"><b ${bi('لا يوجد في الكتاب فصل بهذا الرابط. اختر من المحتويات.', 'This book has no chapter at that link. Choose one from the contents.')}</b></p><ol>${tocList(toc, book)}</ol></div>`;
-  $('#readerNav').innerHTML = '';
-  $('#readerMeta').innerHTML = '';
-  $('#readerProgress').style.transform = 'scaleX(0)';
+  $('#readerNav').replaceChildren();
+  $('#readerMeta').replaceChildren();
+  if (!CSS.supports('animation-timeline', 'scroll()')) $('#readerProgress').style.transform = 'scaleX(0)';
   setTitle(t('الفصل غير موجود', 'Chapter not found'));
   current.missing = true;
   pendingFind = '';
@@ -173,7 +173,10 @@ async function openUnit(book, id, heading) {
   }
 }
 
+const supportsScrollTimeline = () => Boolean(window.CSS?.supports?.('animation-timeline', 'scroll()'));
+
 function progress() {
+  if (supportsScrollTimeline()) return;
   if (route.view !== 'library' || $('#reader').hidden || !current || current.missing) return;
   const box = $('#readerBody').getBoundingClientRect();
   const ratio = Math.min(1, Math.max(0, -box.top / Math.max(1, box.height - innerHeight)));
@@ -223,6 +226,6 @@ export function initLibrary() {
     else if (el.id === 'readerLink') copyText(new URL(unitHref(current?.book ?? route.book, current?.id ?? route.ch, route.h), location.href).href);
     else if (el.id === 'readerPrint') print();
   });
-  addEventListener('scroll', progress, { passive: true });
+  if (!supportsScrollTimeline()) addEventListener('scroll', progress, { passive: true });
   applyLang(root);
 }

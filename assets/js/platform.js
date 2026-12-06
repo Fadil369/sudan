@@ -39,7 +39,7 @@ function pageFoot(id) {
 
 /* Services: catalogue and start pages */
 function catalogue() {
-  const az = [...SERVICES].sort((a, b) => name(a).localeCompare(name(b), lang));
+  const az = SERVICES.toSorted((a, b) => name(a).localeCompare(name(b), lang));
   return `${crumbs([null, t('الخدمات', 'Services')])}
   <header class="page-head"><h1>${t('الخدمات', 'Services')}</h1><p>${t('كل ما تستطيع فعله على المنصة، مرتبًا حسب ما تريد إنجازه.', 'Everything you can do on the platform, arranged by what you want to get done.')}</p>
   <button type="button" class="search-box" data-act="openSearch">${t('ابحث في الخدمات والكتابين والوسائط', 'Search services, both books and the media')}</button></header>
