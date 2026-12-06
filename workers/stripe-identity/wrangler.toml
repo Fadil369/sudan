@@ -1,0 +1,15 @@
+name = "vs-stripe-identity"
+main = "worker.mjs"
+compatibility_date = "2026-12-01"
+
+# Public non-secret configuration for BRAINSAIT LTD (GB) & Sudan ID OID 1.3.6.1.4.1.61026.
+# Store secrets solely in encrypted Worker secret storage (never in this file or git):
+#   npx wrangler secret put STRIPE_SECRET_KEY
+#   npx wrangler secret put ACCESS_PASS_SECRET
+#   npx wrangler secret put STRIPE_WEBHOOK_SECRET
+[vars]
+STRIPE_ACCOUNT_ID = "acct_1NU4x3HNiG2Z9ziC"
+SUDAN_OID = "1.3.6.1.4.1.61026"
+ALLOWED_ORIGINS = "https://fadil369.github.io,http://localhost:8080,http://127.0.0.1:8080"
+STRIPE_VERIFICATION_FLOW_ID = ""
+STRIPE_REQUIRE_SELFIE = "true"

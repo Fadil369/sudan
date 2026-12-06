@@ -1,7 +1,7 @@
 // Offline support: network first, falling back to what this device has already seen.
 // Film, audio and PDFs are never intercepted, so seeking (range requests) works as normal.
 // Install bypasses the browser's HTTP cache (GitHub Pages lets it hold files ~10 minutes), or a new cache can be filled with the old files.
-const SHELL_CACHE = 'vs-shell-v8';
+const SHELL_CACHE = 'vs-shell-v9';
 const BOOK_CACHE = 'vs-offline-v1'; // filled by "Save for offline reading"
 const SHELL = [
   'index.html', 'manifest.webmanifest', 'assets/css/fonts.css', 'assets/css/app.css',
@@ -25,7 +25,7 @@ self.addEventListener('fetch', (event) => {
   const { request } = event;
   const url = new URL(request.url);
   if (request.method !== 'GET' || url.origin !== location.origin || request.headers.has('range')) return;
-  if (/\.(mp4|m4a|pdf|vtt)$/.test(url.pathname)) return;
+  if (/\.(mp4|m4a|pdf|vtt)$/.test(url.pathname) || /\/(verify-session|verify-pass|health)$/.test(url.pathname)) return;
   const page = request.mode === 'navigate';
   const key = page ? 'index.html' : request;
   event.respondWith(
