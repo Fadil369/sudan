@@ -1,4 +1,5 @@
 // The unified platform layer: service catalogue, start pages, step-by-step journeys, personal workspace and about pages.
+import { calcSection, mountCalc } from './calc.js';
 import { CABINET, GROUPS, MINISTRIES } from '../data/ministries.js';
 import { IDEAS, IDEA_CHAINS, RUNGS } from '../data/ideas.js';
 import { OS_TASKS } from '../data/platform.js';
@@ -231,6 +232,7 @@ function idea(i, item) {
   <h2>${t('ما يقوله الكتاب', 'What the book says')}</h2><ul class="sourced">${i.anchors.map((a) => `<li>${esc(t(a.ar, a.en))} ${bookLink(a.src)}</li>`).join('')}</ul>
   ${i.figures.length ? `<h2>${t('أرقام من الكتاب', 'Figures from the book')}</h2><ul class="sourced">${i.figures.map((f) => `<li>${esc(t(f.ar, f.en))} ${bookLink(f.src)}</li>`).join('')}</ul>` : ''}
   <h2>${t('أبرز المخاطر', 'Main risks')}</h2><ul>${i.risks.map(([ar, en]) => `<li>${esc(t(ar, en))}</li>`).join('')}</ul>
+  ${calcSection(i.id)}
   <h2>${t('وثيقة المنتج والتقرير التجاري الكاملان', 'Full product requirements and business report')}</h2><p>${t('قيد الإعداد. ستُتاح بدعوة من جهة موثوقة، وستُوسَم كل أرقامها بمصدرها أو بكونها افتراضًا قابلًا للتعديل.', 'Being prepared. They will be shared by invitation from a trusted person, and every figure in them will be marked with its source or as an assumption you can change.')}</p>
   ${booksLine()}<p>${link({ view: 'ideas' }, t('كل الأفكار', 'All ideas'))}</p></article>
   ${pageFoot('idea-' + i.id)}`;
@@ -259,6 +261,7 @@ function draw(r = route, navigated = false) {
   if (!PAGES[r.view]) return;
   const box = $(`#pg-${r.view} .wrap`);
   box.innerHTML = PAGES[r.view](r);
+  mountCalc($('[data-calc]', box));
   const key = `${r.view}/${r.item || ''}`;
   if (key !== shown) { shown = key; pending = null; confirming = false; if (!r.anchor) scrollTo(0, 0); }
   const heading = $('h1', box);
