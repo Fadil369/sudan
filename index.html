@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>الدولة الفاضلة | جمهورية النيل المتحدة</title>
+<meta name="description" content="الدولة الفاضلة: كتاب ومنصة تفاعلية لإعادة بناء السودان. The Virtuous State: a book and interactive platform for rebuilding Sudan, by Dr. Mohamed El Fadil.">
+<meta name="theme-color" content="#f3f1ea">
+<link rel="alternate" type="application/json" title="Service catalogue" href="agents/services.json">
+<link rel="alternate" type="text/plain" title="llms.txt" href="llms.txt">
+<meta property="og:type" content="website">
+<meta property="og:title" content="الدولة الفاضلة | The Virtuous State">
+<meta property="og:description" content="جمهورية النيل المتحدة وهندسة الدولة الممكنة. The Nile United States and the Architecture of the Viable State.">
+<meta property="og:url" content="https://fadil369.github.io/sudan/">
+<meta property="og:image" content="https://fadil369.github.io/sudan/assets/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/app.css">
+<script>
+(function () {
+  var d = document.documentElement, q = new URLSearchParams(location.search), l = q.get('lang'), th;
+  try { if (!l) l = JSON.parse(localStorage.getItem('vs-lang')); th = JSON.parse(localStorage.getItem('vs-theme')); } catch (e) {}
+  if (l === 'en') { d.lang = 'en'; d.dir = 'ltr'; }
+  if (th !== 'dark' && th !== 'light') th = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  d.dataset.theme = th;
+})();
+</script>
+<script type="module" src="assets/js/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main" data-ar="انتقل إلى المحتوى" data-en="Skip to content">انتقل إلى المحتوى</a>
+<header class="top">
+<div class="wrap top-inner">
+<a class="brand" href="?view=overview" data-nav="overview"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><path d="M6 29C8 22 16 21 16 16M26 29C24 22 16 21 16 16M16 16C16 12 19 11 16 7C14 5 16 4 16 3"/><circle cx="16" cy="16" r="3.2"/></svg><span data-ar="الدولة الفاضلة" data-en="The Virtuous State">الدولة الفاضلة</span></a>
+<nav class="nav" data-ar-label="أقسام المنصة" data-en-label="Sections" aria-label="أقسام المنصة"><a href="?view=overview" data-nav="overview" data-ar="الرئيسية" data-en="Front page">الرئيسية</a><a href="?view=services" data-nav="services" data-ar="الخدمات" data-en="Services">الخدمات</a><a href="?view=library" data-nav="library" data-ar="الكتاب" data-en="Book">الكتاب</a><a href="?view=media" data-nav="media" data-ar="الفيلم والصوت" data-en="Film and audio">الفيلم والصوت</a><a href="?view=os" data-nav="os" data-ar="الأيام الـ٥٠٠" data-en="500 days">الأيام الـ٥٠٠</a><a href="?view=home" data-nav="home" data-ar="سودان تُنتِج" data-en="Sudan Produces">سودان تُنتِج</a><a href="?view=studio" data-nav="studio" data-ar="مختبر الهوية" data-en="Identity studio">مختبر الهوية</a><a href="?view=nus" data-nav="nus" data-ar="النيل المتحدة" data-en="Nile United States">النيل المتحدة</a></nav>
+<div class="top-tools">
+<a class="icon-btn" href="?view=account" data-nav="account" data-ar-label="مساحتي" data-en-label="My workspace" aria-label="مساحتي" title="مساحتي"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="3.8"/><path d="M5 20c0-4 3-6 7-6s7 2 7 6"/></svg></a>
+<button type="button" class="icon-btn " data-act="openSearch" data-ar-label="بحث (Ctrl K)" data-en-label="Search (Ctrl K)" aria-label="بحث (Ctrl K)" title="بحث (Ctrl K)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l5 5"/></svg></button>
+<button type="button" class="icon-btn lang-btn" data-act="toggleLang" data-ar="English" data-en="العربية">English</button>
+<button type="button" class="icon-btn " data-act="toggleTheme" data-ar-label="بدّل بين الفاتح والداكن" data-en-label="Toggle light and dark" aria-label="بدّل بين الفاتح والداكن" title="بدّل بين الفاتح والداكن"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="7.5"/><path class="fill" d="M12 4.5a7.5 7.5 0 0 1 0 15z"/></svg></button>
+<button type="button" class="icon-btn publish-btn" data-act="openPublish" data-ar-label="انشر في Google Sites" data-en-label="Publish to Google Sites" aria-label="انشر في Google Sites" title="انشر في Google Sites"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7L4 12l5 5M15 7l5 5-5 5"/></svg></button>
+</div>
+</div>
+</header>
+<p class="phase"><span class="wrap" data-ar="نسخة تجريبية · مشروع مستقل، وليس موقعًا حكوميًا" data-en="Beta · An independent project, not a government website">نسخة تجريبية · مشروع مستقل، وليس موقعًا حكوميًا</span></p>
+<noscript><p class="wrap noscript">تحتاج المنصة إلى JavaScript. يمكنك تنزيل الكتاب: <a href="media/books/the-virtuous-state-ar.pdf">العربية</a> · <a href="media/books/the-virtuous-state-en.pdf">English</a></p></noscript>
+<main id="main" tabindex="-1">
+<div id="pg-overview" class="page view-active"><div class="wrap ov-hero"><div class="ov-text"><h1 data-ar="الدولة الفاضلة" data-en="The Virtuous State">الدولة الفاضلة</h1><p class="ov-subtitle" data-ar="جمهورية النيل المتحدة وهندسة الدولة الممكنة" data-en="The Nile United States (NUS) and the Architecture of the Viable State">جمهورية النيل المتحدة وهندسة الدولة الممكنة</p><p class="ov-author" data-ar="د. محمد الفاضل" data-en="Dr. Mohamed El Fadil">د. محمد الفاضل</p><p class="ov-intro" data-ar="كتاب ومنصة عمل يصلان بوصلة أفلاطون القيمية بضمانات أرسطو المؤسسية، لإعادة بناء السودان بعد الحرب. اقرأ الكتاب كاملاً، وشاهد الفيلم، ثم جرّب خارطة الطريق بنفسك." data-en="A book and a working platform that join Plato’s moral compass to Aristotle’s institutional guarantees, for rebuilding Sudan after war. Read the whole book, watch the film, then try the roadmap yourself.">كتاب ومنصة عمل يصلان بوصلة أفلاطون القيمية بضمانات أرسطو المؤسسية، لإعادة بناء السودان بعد الحرب. اقرأ الكتاب كاملاً، وشاهد الفيلم، ثم جرّب خارطة الطريق بنفسك.</p><div class="actions"><a class="btn btn-primary" href="?view=library" data-go="library" data-ar="اقرأ الكتاب" data-en="Read the book">اقرأ الكتاب</a><a class="btn btn-outline" href="?view=media&amp;item=film" data-go="media" data-item="film" data-ar="شاهد الفيلم (٧ دقائق)" data-en="Watch the film (7 min)">شاهد الفيلم (٧ دقائق)</a><a class="link-btn" href="?view=os" data-go="os" data-ar="افتح خارطة الأيام الـ٥٠٠" data-en="Open the 500-day roadmap">افتح خارطة الأيام الـ٥٠٠</a></div></div><figure class="confluence"><div class="drawing"><svg viewBox="0 0 600 720" aria-hidden="true" focusable="false"><g class="survey"><path d="M40 430H560M300 440V705"/><circle cx="300" cy="430" r="46"/><circle cx="300" cy="430" r="92"/></g><g class="river white"><path pathLength="1" d="M62 712C84 642 128 612 170 575C218 533 300 505 300 430" transform="translate(0 0)" class="s0"/><path pathLength="1" d="M62 712C84 642 128 612 170 575C218 533 300 505 300 430" transform="translate(-11 0)" class="s1"/><path pathLength="1" d="M62 712C84 642 128 612 170 575C218 533 300 505 300 430" transform="translate(11 0)" class="s2"/><path pathLength="1" d="M62 712C84 642 128 612 170 575C218 533 300 505 300 430" transform="translate(-21 0)" class="s3"/><path pathLength="1" d="M62 712C84 642 128 612 170 575C218 533 300 505 300 430" transform="translate(21 0)" class="s4"/></g><g class="river blue"><path pathLength="1" d="M548 712C522 648 482 628 440 590C392 546 300 505 300 430" transform="translate(0 0)" class="s0"/><path pathLength="1" d="M548 712C522 648 482 628 440 590C392 546 300 505 300 430" transform="translate(-11 0)" class="s1"/><path pathLength="1" d="M548 712C522 648 482 628 440 590C392 546 300 505 300 430" transform="translate(11 0)" class="s2"/><path pathLength="1" d="M548 712C522 648 482 628 440 590C392 546 300 505 300 430" transform="translate(-21 0)" class="s3"/><path pathLength="1" d="M548 712C522 648 482 628 440 590C392 546 300 505 300 430" transform="translate(21 0)" class="s4"/></g><g class="river stem"><path pathLength="1" d="M300 430C300 405 318 395 318 370C318 340 282 315 282 285C282 255 318 230 318 200C318 170 286 145 286 115C286 88 300 60 300 22" transform="translate(0 0)" class="s0"/><path pathLength="1" d="M300 430C300 405 318 395 318 370C318 340 282 315 282 285C282 255 318 230 318 200C318 170 286 145 286 115C286 88 300 60 300 22" transform="translate(-11 0)" class="s1"/><path pathLength="1" d="M300 430C300 405 318 395 318 370C318 340 282 315 282 285C282 255 318 230 318 200C318 170 286 145 286 115C286 88 300 60 300 22" transform="translate(11 0)" class="s2"/><path pathLength="1" d="M300 430C300 405 318 395 318 370C318 340 282 315 282 285C282 255 318 230 318 200C318 170 286 145 286 115C286 88 300 60 300 22" transform="translate(-21 0)" class="s3"/><path pathLength="1" d="M300 430C300 405 318 395 318 370C318 340 282 315 282 285C282 255 318 230 318 200C318 170 286 145 286 115C286 88 300 60 300 22" transform="translate(21 0)" class="s4"/></g><circle class="mogran-ring" cx="300" cy="430" r="15"/><g class="north"><path d="M540 64V22M530 36l10-14 10 14"/></g></svg><button type="button" class="station e" data-station="0" aria-pressed="true" style="left:53.000%;top:51.389%"><i></i><span dir="auto" data-ar="العدالة البنيوية" data-en="Structural justice">العدالة البنيوية</span></button><button type="button" class="station w" data-station="1" aria-pressed="false" style="right:53.000%;top:39.583%"><i></i><span dir="auto" data-ar="الكفاءة والدستور المختلط" data-en="Competence, mixed constitution">الكفاءة والدستور المختلط</span></button><button type="button" class="station e" data-station="2" aria-pressed="false" style="left:53.000%;top:27.778%"><i></i><span dir="auto" data-ar="تمكين الطبقة الوسطى" data-en="An empowered middle class">تمكين الطبقة الوسطى</span></button><button type="button" class="station w" data-station="3" aria-pressed="false" style="right:52.333%;top:15.972%"><i></i><span dir="auto" data-ar="الوحدة في التنوع" data-en="Unity in diversity">الوحدة في التنوع</span></button><span class="mark mogran" data-ar="المقرن" data-en="al-Mogran">المقرن</span><span class="mark plato" data-ar="أفلاطون: البوصلة القيمية" data-en="Plato: the value compass">أفلاطون: البوصلة القيمية</span><span class="mark aristotle" data-ar="أرسطو: الضمانات المؤسسية" data-en="Aristotle: institutional guarantees">أرسطو: الضمانات المؤسسية</span></div><figcaption class="station-note" aria-live="polite"><h2 id="stationTitle"></h2><p id="stationEquation" class="equation"></p><p id="stationBody"></p></figcaption></figure></div><section class="wrap hub-page" id="ovPlatform"></section>
+<div class="wrap ov-index"><h2 data-ar="فهرس اللوحات" data-en="Drawing index">فهرس اللوحات</h2><ol id="indexRows" class="index"></ol></div><div class="wrap ov-works"><a class="film-card" href="?view=media&amp;item=film" data-go="media" data-item="film"><img src="media/film-poster.webp" width="1280" height="720" alt="" loading="lazy"><span class="play" aria-hidden="true"></span><b data-ar="الفيلم: هندسة جمهورية النيل المتحدة" data-en="Film: Engineering the Nile United States">الفيلم: هندسة جمهورية النيل المتحدة</b><small data-ar="٦:٤٨، تعليق بالإنجليزية وترجمة عربية" data-en="6:48, English narration with Arabic subtitles">٦:٤٨، تعليق بالإنجليزية وترجمة عربية</small></a><div class="ov-covers"><a href="?view=library" data-go="library"><img id="ovCover" src="assets/img/cover-ar.webp" width="720" height="1016" alt="الدولة الفاضلة" loading="lazy"></a><a href="?view=library" data-go="library"><img id="ovCover2" src="assets/img/cover-en.webp" width="720" height="1016" alt="The Virtuous State" loading="lazy"></a></div></div></div>
+<div id="pg-services" class="page"><div class="wrap hub-page"></div></div>
+<div id="pg-journeys" class="page"><div class="wrap hub-page"></div></div>
+<div id="pg-ministries" class="page"><div class="wrap hub-page"></div></div>
+<div id="pg-account" class="page"><div class="wrap hub-page"></div></div>
+<div id="pg-about" class="page"><div class="wrap hub-page"></div></div>
+<div id="pg-library" class="page"><div id="libShelfWrap" class="wrap"><div class="page-head"><h1 data-ar="المكتبة" data-en="Library">المكتبة</h1><p data-ar="الكتاب كاملاً بنسختيه: المقدمات، أربعة عشر فصلاً، أربعة ملاحق، والمراجع. اقرأه هنا أو نزّل نسخة الطباعة." data-en="The complete book in both editions: front matter, fourteen chapters, four appendices and the bibliography. Read it here or download the print edition.">الكتاب كاملاً بنسختيه: المقدمات، أربعة عشر فصلاً، أربعة ملاحق، والمراجع. اقرأه هنا أو نزّل نسخة الطباعة.</p></div><div id="libShelf" class="shelf"></div><p class="fine" data-ar="© د. محمد الفاضل. جميع الحقوق محفوظة للكتاب والوسائط." data-en="© Dr. Mohamed El Fadil. All rights in the books and media are reserved.">© د. محمد الفاضل. جميع الحقوق محفوظة للكتاب والوسائط.</p></div><div id="reader" class="reader" hidden><div class="reader-bar"><div class="wrap reader-bar-inner"><button type="button" id="readerShelf" class="tool-btn" data-ar="المكتبة" data-en="Library">المكتبة</button><button type="button" id="tocToggle" class="tool-btn toc-toggle" aria-expanded="false" aria-controls="tocPanel" data-ar="المحتويات" data-en="Contents">المحتويات</button><span id="readerMeta" class="reader-meta"></span><button type="button" id="sizeDown" class="tool-btn" data-ar-label="صغّر الخط" data-en-label="Smaller text" aria-label="صغّر الخط" data-ar="أ−" data-en="A−">أ−</button><button type="button" id="sizeUp" class="tool-btn" data-ar-label="كبّر الخط" data-en-label="Larger text" aria-label="كبّر الخط" data-ar="أ+" data-en="A+">أ+</button><button type="button" id="bookSwitch" class="tool-btn"></button><button type="button" id="readerLink" class="tool-btn" data-ar="انسخ الرابط" data-en="Copy link">انسخ الرابط</button><button type="button" id="readerPrint" class="tool-btn" data-ar="اطبع" data-en="Print">اطبع</button><a id="readerPdf" class="tool-btn" target="_blank" rel="noopener">PDF</a></div><div class="reader-progress"><i id="readerProgress"></i></div></div><div class="wrap reader-layout"><nav id="tocPanel" class="toc" data-ar-label="محتويات الكتاب" data-en-label="Book contents" aria-label="محتويات الكتاب"><ol id="tocList"></ol></nav><div class="reader-main"><article id="readerBody" class="prose"></article><nav id="readerNav" class="reader-nav"></nav></div></div></div></div>
+<div id="pg-media" class="page"><div class="wrap"><div class="page-head"><h1 data-ar="الفيلم والصوت والعرض" data-en="Film, audio and slides">الفيلم والصوت والعرض</h1></div><section id="media-film" class="media-block"><h2 data-ar="الدولة الفاضلة: هندسة جمهورية النيل المتحدة" data-en="The Virtuous State: Engineering the Nile United States">الدولة الفاضلة: هندسة جمهورية النيل المتحدة</h2><video id="film" controls playsinline preload="none" width="1280" height="720"><track kind="subtitles" srclang="ar" label="العربية (ترجمة آلية)" src="media/film.ar.vtt"><track kind="captions" srclang="en" label="English (auto-transcribed)" src="media/film.en.vtt"></video><div class="film-bar"><div class="seg" role="group" data-ar-label="جودة الفيلم" data-en-label="Film quality" aria-label="جودة الفيلم"><button type="button" data-quality="hd" data-ar="عالية (٣٤ م.ب)" data-en="HD (34 MB)">عالية (٣٤ م.ب)</button><button type="button" data-quality="lite" data-ar="موفّرة للبيانات (١٢ م.ب)" data-en="Data saver (12 MB)">موفّرة للبيانات (١٢ م.ب)</button></div><a id="filmDownload" class="link-btn" href="media/film-720.mp4" download data-ar="نزّل الفيلم" data-en="Download the film">نزّل الفيلم</a><a class="link-btn" href="media/film-720.mp4" target="_blank" rel="noopener" data-ar="افتحه في تبويب جديد" data-en="Open in a new tab">افتحه في تبويب جديد</a></div><ol id="filmChapters" class="chapters columns"></ol><p class="fine" data-ar="التعليق الصوتي بالإنجليزية. الترجمة العربية آلية ولم يراجعها المؤلف، والنص الإنجليزي مفرّغ آليًا ومصحّح تصحيحًا خفيفًا." data-en="The narration is in English. The Arabic subtitles are a machine translation not reviewed by the author; the English captions were transcribed automatically and lightly corrected.">التعليق الصوتي بالإنجليزية. الترجمة العربية آلية ولم يراجعها المؤلف، والنص الإنجليزي مفرّغ آليًا ومصحّح تصحيحًا خفيفًا.</p></section><section id="media-audio" class="media-block"><h2 data-ar="حواران صوتيان" data-en="Two audio conversations">حواران صوتيان</h2><div id="audioList" class="audio-list"></div></section><section id="media-slides" class="media-block"><h2 data-ar="عرض «هندسة الدولة الفاضلة»" data-en="Slide deck: Engineering the Virtuous State">عرض «هندسة الدولة الفاضلة»</h2><div id="slideStage" class="stage" tabindex="0"><img id="slideImage" width="1376" height="768" alt=""></div><div class="slide-bar"><button type="button" id="slidePrev" class="btn btn-outline small" data-ar="السابقة" data-en="Previous">السابقة</button><span id="slideCount" dir="ltr"></span><button type="button" id="slideNext" class="btn btn-outline small" data-ar="التالية" data-en="Next">التالية</button><b id="slideTitle" aria-live="polite"></b><button type="button" id="slideFull" class="link-btn" data-ar="ملء الشاشة" data-en="Full screen">ملء الشاشة</button><a id="slideOpen" class="link-btn" target="_blank" rel="noopener" data-ar="افتح الشريحة" data-en="Open this slide">افتح الشريحة</a><a class="link-btn" href="media/engineering-the-virtuous-state.pdf" download data-ar="نزّل العرض PDF (٣٤ م.ب)" data-en="Download the deck PDF (34 MB)">نزّل العرض PDF (٣٤ م.ب)</a></div><ol id="slideStrip" class="strip"></ol></section><section id="media-docs" class="media-block"><h2 data-ar="وثائق" data-en="Documents">وثائق</h2><p><b data-ar="المنصة الوطنية للذكاء الاصطناعي السيادي (الإصدار 1.0)" data-en="National Sovereign AI Platform (V1.0)">المنصة الوطنية للذكاء الاصطناعي السيادي (الإصدار 1.0)</b></p><p class="fine" data-ar="مقترح استراتيجي أولي من BrainSAIT Ltd (ديسمبر 2026)، ١٢ صفحة، للنقاش والتقييم المؤسسي. ليس مشروعًا معتمدًا ولا تفويضًا بالوصول إلى بيانات أي جهة." data-en="A preliminary strategic proposal by BrainSAIT Ltd (December 2026), 12 pages, for discussion and institutional evaluation. It is not an approved project and not an authorisation to access any entity's data.">مقترح استراتيجي أولي من BrainSAIT Ltd (ديسمبر 2026)، ١٢ صفحة، للنقاش والتقييم المؤسسي. ليس مشروعًا معتمدًا ولا تفويضًا بالوصول إلى بيانات أي جهة.</p><a class="link-btn" href="media/documents/national-sovereign-ai-platform-v1.0.pdf" target="_blank" rel="noopener" data-ar="افتح PDF" data-en="Open PDF">افتح PDF</a> · <a class="link-btn" href="media/documents/national-sovereign-ai-platform-v1.0.pdf" download data-ar="نزّل PDF (٠٫٢ م.ب)" data-en="Download PDF (0.2 MB)">نزّل PDF (٠٫٢ م.ب)</a></section></div></div>
+<div id="pg-os" class="page">
+<section class="os-hero"><div class="os-wrap"><h1 data-ar="منظومة الدولة الفاضلة: من الفلسفة إلى التنفيذ" data-en="The Virtuous State System: From Philosophy to Execution">منظومة الدولة الفاضلة: من الفلسفة إلى التنفيذ</h1>
+<p data-ar="قلب المنصة التكاملية: هنا تُدار أولويات إعادة البناء عبر خارطة الأيام الخمسمئة الأولى، محكومةً بأربع معادلات توليفية تجمع البوصلة القيمية الأفلاطونية بالضمانات المؤسسية الأرسطية. أكمل المهام بالترتيب — كل مهمة تفتح البوابة التي تليها." data-en="The integrative core of the platform: national rebuilding priorities governed by the first 500-day roadmap, constrained by four synthesis equations joining Plato&#x27;s normative compass with Aristotle&#x27;s institutional guarantees. Complete tasks in sequence to unlock each downstream gate.">قلب المنصة التكاملية: هنا تُدار أولويات إعادة البناء عبر خارطة الأيام الخمسمئة الأولى، محكومةً بأربع معادلات توليفية تجمع البوصلة القيمية الأفلاطونية بالضمانات المؤسسية الأرسطية. أكمل المهام بالترتيب — كل مهمة تفتح البوابة التي تليها.</p>
+<div class="os-gauges"><div class="os-gauge"><div class="g-l" data-ar="تقدم خارطة الأيام الـ٥٠٠" data-en="500-Day Roadmap Progress">تقدم خارطة الأيام الـ٥٠٠</div>
+<div class="g-v" id="osRoadmapPct">0%</div>
+<div class="bar"><i id="osRoadmapBar"></i></div>
+</div>
+<div class="os-gauge"><div class="g-l" data-ar="مؤشر الجاهزية الدستورية" data-en="Constitutional Readiness Index">مؤشر الجاهزية الدستورية</div>
+<div class="g-v" id="osIntegrity">30%</div>
+<div class="bar"><i id="osIntegrityBar"></i></div>
+</div>
+<div class="os-gauge"><div class="g-l" data-ar="البوابات المؤسسية المفتوحة" data-en="Institutional Gates Unlocked">البوابات المؤسسية المفتوحة</div>
+<div class="g-v" id="osGates">0/12</div>
+<div class="bar"><i id="osGatesBar"></i></div>
+</div>
+</div>
+</div>
+</section>
+<section class="os-section"><div class="os-wrap"><h2 data-ar="المعادلات الأربع للتوليف الأفلاطوني–الأرسطي" data-en="The Four Platonic–Aristotelian Synthesis Equations">المعادلات الأربع للتوليف الأفلاطوني–الأرسطي</h2>
+<p class="os-sub" data-ar="كل قرار مؤسسي في المنصة يُرجع إلى إحدى هذه المعادلات: غاية قيمية من أفلاطون، تُضبط بضمانة مؤسسية من أرسطو." data-en="Every institutional decision traces back to one of these equations: a Platonic normative goal disciplined by an Aristotelian institutional guarantee.">كل قرار مؤسسي في المنصة يُرجع إلى إحدى هذه المعادلات: غاية قيمية من أفلاطون، تُضبط بضمانة مؤسسية من أرسطو.</p>
+<div class="os-eq-grid"><div class="os-eq"><span class="n" data-ar="١" data-en="1">١</span><h4 aria-level="3" data-ar="الغاية القيمية (أفلاطون) + سيادة القانون (أرسطو)" data-en="Value Compass (Plato) + Rule of Law (Aristotle)">الغاية القيمية (أفلاطون) + سيادة القانون (أرسطو)</h4>
+<p data-ar="العدالة البنيوية: كل مؤسسة تؤدي وظيفتها دون تغول، تحت قانونٍ مجردٍ من الهوى (Nomos)." data-en="Structural justice: every institution stays in its lane under passion-free Law (Nomos).">العدالة البنيوية: كل مؤسسة تؤدي وظيفتها دون تغول، تحت قانونٍ مجردٍ من الهوى (Nomos).</p>
+</div>
+<div class="os-eq"><span class="n" data-ar="٢" data-en="2">٢</span><h4 aria-level="3" data-ar="الكفاءة المعرفية (أفلاطون) + الدستور المختلط (أرسطو)" data-en="Epistemic Competence (Plato) + Mixed Constitution (Aristotle)">الكفاءة المعرفية (أفلاطون) + الدستور المختلط (أرسطو)</h4>
+<p data-ar="التخطيط لأهل الكفاءة والنزاهة، تحت رقابة وتمثيل شعبي — لا استبداد نخبة ولا فوضى ظن." data-en="Planning by competent, upright experts under democratic oversight — neither elite rule nor mob opinion.">التخطيط لأهل الكفاءة والنزاهة، تحت رقابة وتمثيل شعبي — لا استبداد نخبة ولا فوضى ظن.</p>
+</div>
+<div class="os-eq"><span class="n" data-ar="٣" data-en="3">٣</span><h4 aria-level="3" data-ar="منع احتكار الثروة (أفلاطون) + تمكين الطبقة الوسطى (أرسطو)" data-en="Anti-Plunder (Plato) + Empowered Middle Class (Aristotle)">منع احتكار الثروة (أفلاطون) + تمكين الطبقة الوسطى (أرسطو)</h4>
+<p data-ar="فصل السلاح عن المال، والطبقة الوسطى المنتجة (Mesoi) هي صمام الأمان ضد انقسام «المدينتين المتعاديتين»." data-en="Separating arms from wealth; the productive middle class (Mesoi) is the safety valve against the &#x27;two hostile cities&#x27;.">فصل السلاح عن المال، والطبقة الوسطى المنتجة (Mesoi) هي صمام الأمان ضد انقسام «المدينتين المتعاديتين».</p>
+</div>
+<div class="os-eq"><span class="n" data-ar="٤" data-en="4">٤</span><h4 aria-level="3" data-ar="الوحدة الوطنية (أفلاطون) + الوحدة في التنوع (أرسطو)" data-en="National Unity (Plato) + Unity in Diversity (Aristotle)">الوحدة الوطنية (أفلاطون) + الوحدة في التنوع (أرسطو)</h4>
+<p data-ar="هوية جامعة عبر التربية المدنية (Paideia)، دون صهر قسري — «الدولة بطبيعتها كثرة وتنوع»." data-en="A unifying identity through civic Paideia without forced assimilation — &#x27;a state is by nature a plurality&#x27;.">هوية جامعة عبر التربية المدنية (Paideia)، دون صهر قسري — «الدولة بطبيعتها كثرة وتنوع».</p>
+</div>
+</div>
+<h2 data-ar="مصفوفة التنفيذ: الأيام الخمسمئة الأولى (بوابات تحقق مشروطة)" data-en="Execution Matrix: The First 500 Days (Gated)">مصفوفة التنفيذ: الأيام الخمسمئة الأولى (بوابات تحقق مشروطة)</h2>
+<p class="os-sub" data-ar="انقر على المهمة لاكتمالها. المهام المقفلة تحتاج أولاً إلى إتمام المهمة التي تفتحها — منطق التتابع السببي." data-en="Click a task to mark it complete. Locked tasks require their unlocking prerequisite first — causal sequencing.">انقر على المهمة لاكتمالها. المهام المقفلة تحتاج أولاً إلى إتمام المهمة التي تفتحها — منطق التتابع السببي.</p>
+<div class="sim-note"><p data-ar="محاكاة تخطيطية على جهازك: العلامات المبدئية مثال من المؤلف وليست إنجازات متحققة على الأرض. تُحفظ تغييراتك في هذا المتصفح فقط." data-en="A planning simulator on your device: the starting ticks are the author’s example scenario, not achievements on the ground. Your changes stay in this browser.">محاكاة تخطيطية على جهازك: العلامات المبدئية مثال من المؤلف وليست إنجازات متحققة على الأرض. تُحفظ تغييراتك في هذا المتصفح فقط.</p><div class="actions"><button type="button" class="btn btn-outline small" id="osReset" data-ar="ابدأ من الصفر" data-en="Clear all ticks">ابدأ من الصفر</button><button type="button" class="btn btn-outline small" id="osRestore" data-ar="أعد مثال المؤلف" data-en="Restore the example">أعد مثال المؤلف</button></div></div>
+<div id="osPhases" class="phases"></div>
+<div class="os-msg" id="osMsg" role="status" aria-live="polite"></div>
+<div class="os-bridge"><button type="button" class="os-bridge-card" data-go="home"><h4 aria-level="3" data-ar="الوعي الإنتاجي: السكر · القمح · الزيوت" data-en="Production Awakening: Sugar · Wheat · Oils">الوعي الإنتاجي: السكر · القمح · الزيوت</h4>
+<p data-ar="حملة التوعية العامة، حاسبة الأثر، جدار العهد، وحقيبة الأدوات — فكّر، خطّط، نفّذ." data-en="The public-awareness campaign, impact calculator, pledge wall, and toolkit — Think, Plan, Execute.">حملة التوعية العامة، حاسبة الأثر، جدار العهد، وحقيبة الأدوات — فكّر، خطّط، نفّذ.</p>
+<span class="go" data-ar="افتح الحملة" data-en="Open the campaign">افتح الحملة</span></button>
+<button type="button" class="os-bridge-card" data-go="studio"><h4 aria-level="3" data-ar="مختبر الهوية النيلية والمواطنة السيادية" data-en="Nile Identity &amp; Sovereign Citizenship Studio">مختبر الهوية النيلية والمواطنة السيادية</h4>
+<p data-ar="المواد المحصّنة، المعجم المدني النيلي، الهوية الرقمية OID 61026، الأرشيف، وتربية Paideia." data-en="Entrenched articles, the Nile civic lexicon, OID 61026 digital identity, archives, and Paideia.">المواد المحصّنة، المعجم المدني النيلي، الهوية الرقمية OID 61026، الأرشيف، وتربية Paideia.</p>
+<span class="go" data-ar="افتح المختبر" data-en="Open the studio">افتح المختبر</span></button>
+<button type="button" class="os-bridge-card" data-go="nus"><h4 aria-level="3" data-ar="جمهورية النيل المتحدة (NUS) ومبادرات البحث والابتكار" data-en="Nile United States (NUS) &amp; 5 R&amp;I Initiatives">جمهورية النيل المتحدة (NUS) ومبادرات البحث والابتكار</h4>
+<p data-ar="ممرات السودان السيادية المتكاملة (سلة الغذاء، الطاقة النظيفة، موانئ البحر الأحمر) ومؤشرات مبادرات الابتكار الخمس." data-en="Sudan&#x27;s sovereign integrated corridors (Nile Breadbasket, Clean Energy, Red Sea Ports) &amp; 5 R&amp;I trackers.">ممرات السودان السيادية المتكاملة (سلة الغذاء، الطاقة النظيفة، موانئ البحر الأحمر) ومؤشرات مبادرات الابتكار الخمس.</p>
+<span class="go" data-ar="افتح أفق NUS" data-en="Open NUS &amp; R&amp;I">افتح أفق NUS</span></button>
+</div>
+</div>
+</section>
+</div>
+<div id="pg-home" class="page">
+<div class="subnav-strip"><div class="wrap subnav-inner"><strong data-ar="سودان تُنتِج · حملة التوعية الإنتاجية" data-en="Sudan Produces · Production Campaign">سودان تُنتِج · حملة التوعية الإنتاجية</strong> <nav class="subnav-links" aria-label="Campaign Sections"><a href="#pillars" data-ar="المنتجات" data-en="Products">المنتجات</a> <a href="#tpe" data-ar="فكّر خطّط نفّذ" data-en="Think · Plan · Execute">فكّر خطّط نفّذ</a> <a href="#spark" data-ar="شرارة المجتمعات" data-en="Community Spark">شرارة المجتمعات</a> <a href="#calc" data-ar="حاسبة الأثر" data-en="Impact Calculator">حاسبة الأثر</a> <a href="#pledge" data-ar="جدار العهد" data-en="Pledge Wall">جدار العهد</a> <a href="#toolkit" data-ar="الحقيبة" data-en="Toolkit">الحقيبة</a></nav>
+</div>
+</div>
+<section class="hero"><div class="wrap"><div class="hero-grid"><div><h1><span data-ar="من حقلنا إلى موائدنا:" data-en="From our fields:">من حقلنا إلى موائدنا:</span><br> <span class="accent" data-ar="السكر · القمح · الزيوت" data-en="Sugar · Wheat · Oils">السكر · القمح · الزيوت</span></h1>
+<p class="lead" data-ar="حملة وعي عام تُحوّل كل قرية ومحلة ومدرسة وسوق إلى دائرة إنتاج. لا ننتظر التنمية — نُنتِجها. فنجمّع، ونُعصف ذهنيًا، ثم نبني: فكّر، خطّط، نفّذ." data-en="A public-awareness campaign turning every village, neighbourhood, school, and market into a production circle. We do not wait for development — we produce it. Regroup, brainstorm, build: Think, Plan, Execute.">حملة وعي عام تُحوّل كل قرية ومحلة ومدرسة وسوق إلى دائرة إنتاج. لا ننتظر التنمية — نُنتِجها. فنجمّع، ونُعصف ذهنيًا، ثم نبني: فكّر، خطّط، نفّذ.</p>
+<div class="hero-ctas"><a href="#pledge" class="btn-primary" data-ar="سجّل عهدك الإنتاجي" data-en="Take the production pledge">سجّل عهدك الإنتاجي</a> <a href="#tpe" class="btn-ghost" data-ar="ابدأ رحلة: فكّر، خطّط، نفّذ" data-en="Start: Think, Plan, Execute">ابدأ رحلة: فكّر، خطّط، نفّذ</a></div>
+<div class="hero-tags"><span class="tag" data-ar="١٨ ولاية" data-en="18 states">١٨ ولاية</span> <span class="tag" data-ar="الهدف: ٤٠ مليون مستفيد" data-en="Aim: 40M+ beneficiaries">الهدف: ٤٠ مليون مستفيد</span> <span class="tag" data-ar="٣ سلاسل إنتاجية" data-en="3 production chains">٣ سلاسل إنتاجية</span> <span class="tag" data-ar="منهجية: فكّر · خطّط · نفّذ" data-en="Method: Think · Plan · Execute">منهجية: فكّر · خطّط · نفّذ</span></div>
+</div>
+<div class="hero-art"><div class="row"><div class="mini-card"><b data-ar="السكر" data-en="Sugar">السكر</b><span data-ar="حلاوة من يدنا" data-en="Sweetness by our hands">حلاوة من يدنا</span></div>
+<div class="mini-card"><b data-ar="القمح" data-en="Wheat">القمح</b><span data-ar="كسرة الخبز أمانة" data-en="The loaf is a trust">كسرة الخبز أمانة</span></div>
+<div class="mini-card"><b data-ar="الزيوت" data-en="Oils">الزيوت</b><span data-ar="سمسم وفول وعباد" data-en="Sesame · groundnut · sunflower">سمسم وفول وعباد</span></div>
+</div>
+<div class="hero-quote"><p><b data-ar="قاعدة الإنتاج الثلاثية:" data-en="The triple production rule:">قاعدة الإنتاج الثلاثية:</b> <span data-ar="كل أسرة تزرع · كل مدرسة تُنتج · كل سوق تُدوّر. الإنتاج ليس خطوة اقتصادية فقط، بل فعل حرية واستقلال وكرامة." data-en="Every family plants · every school produces · every market circulates. Production is not merely economic — it is an act of freedom, independence, and dignity.">كل أسرة تزرع · كل مدرسة تُنتج · كل سوق تُدوّر. الإنتاج ليس خطوة اقتصادية فقط، بل فعل حرية واستقلال وكرامة.</span></p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<div class="marquee" aria-hidden="true"><div class="marquee-track" id="marqueeTrack"><span data-ar="أرضنا قادرة — يدنا قادرة" data-en="Our land is able — our hands are able">أرضنا قادرة — يدنا قادرة</span> <span data-ar="السكر من السودان · القمح من السودان · الزيت من السودان" data-en="Sudanese sugar · Sudanese wheat · Sudanese oil">السكر من السودان · القمح من السودان · الزيت من السودان</span> <span data-ar="فكّر · خطّط · نفّذ" data-en="Think · Plan · Execute">فكّر · خطّط · نفّذ</span> <span data-ar="الزرع اليوم أمانة الأجيال غدًا" data-en="What we plant today is tomorrow&#x27;s inheritance">الزرع اليوم أمانة الأجيال غدًا</span> <span data-ar="كل فدان فرصة · كل يد طاقة · كل فكرة مشروع" data-en="Every feddan an opportunity · every hand a force · every idea a project">كل فدان فرصة · كل يد طاقة · كل فكرة مشروع</span></div>
+</div>
+<section class="section" id="why"><div class="wrap"><div class="section-head"><h2 class="title" data-ar="مفارقة الوفرة: أرضٌ تكفي، وفجوةٌ يجب سدّها" data-en="The abundance paradox: enough land, a gap we must close">مفارقة الوفرة: أرضٌ تكفي، وفجوةٌ يجب سدّها</h2>
+<p class="lead" data-ar="السودان يملك من الزراعة المطرية والمروية ما يكفي لإطعام ملايين الناس وتصدير الفائض. لكن الإنتاج لا يبدأ من المعدات — يبدأ من الإنسان: من يقينٍ بأن يديه تصنعان الثروة، ومجتمعٍ يُعصف ذهنيًا ثم يبني." data-en="Sudan holds enough rain-fed and irrigated agriculture to feed millions and export surplus. Production does not begin with machinery — it begins with citizens who brainstorm and build.">السودان يملك من الزراعة المطرية والمروية ما يكفي لإطعام ملايين الناس وتصدير الفائض. لكن الإنتاج لا يبدأ من المعدات — يبدأ من الإنسان: من يقينٍ بأن يديه تصنعان الثروة، ومجتمعٍ يُعصف ذهنيًا ثم يبني.</p>
+</div>
+<div class="stats"><div class="stat"><div class="n">~200<small>M</small></div>
+<div class="l" data-ar="فدان قابل للاستزراع" data-en="Feddans fit for cultivation">فدان قابل للاستزراع</div>
+<div class="d" data-ar="أحد أكبر الأرصدة الزراعية في أفريقيا — ربع المساحة فقط مزروع الآن." data-en="One of Africa&#x27;s largest agricultural endowments — only about a quarter is cultivated.">أحد أكبر الأرصدة الزراعية في أفريقيا — ربع المساحة فقط مزروع الآن.</div>
+</div>
+<div class="stat"><div class="n">2.2<small>M+</small></div>
+<div class="l" data-ar="فدان في مشروع الجزيرة وحده" data-en="Feddans in the Gezira scheme alone">فدان في مشروع الجزيرة وحده</div>
+<div class="d" data-ar="أكبر مشروع ري زراعي في العالم وأداة رئيسة في حملة القمح والسكر." data-en="One of the world&#x27;s largest irrigation schemes — flagship engine for wheat and sugar.">أكبر مشروع ري زراعي في العالم وأداة رئيسة في حملة القمح والسكر.</div>
+</div>
+<div class="stat"><div class="n">60<small>%+</small></div>
+<div class="l" data-ar="من السكان تحت سن الثلاثين" data-en="Of the population under 30">من السكان تحت سن الثلاثين</div>
+<div class="d" data-ar="أكبر طاقة إنتاجية غير مُفعَّلة: شبابٌ يبحث عن معنى ومهنة — وهم محرك الدائرة الإنتاجية." data-en="The largest under-activated productive force: youth driving every production circle.">أكبر طاقة إنتاجية غير مُفعَّلة: شبابٌ يبحث عن معنى ومهنة — وهم محرك الدائرة الإنتاجية.</div>
+</div>
+<div class="stat"><div class="n">3</div>
+<div class="l" data-ar="سلاسل تُغيّر اللعبة" data-en="Game-changing chains">سلاسل تُغيّر اللعبة</div>
+<div class="d" data-ar="السكر يغطي الاستهلاك المحلي، القمح يكسر فاتورة الاستيراد، والزيوت تفتح أسواق التصدير." data-en="Sugar covers local demand, wheat breaks import bills, oils open export markets.">السكر يغطي الاستهلاك المحلي، القمح يكسر فاتورة الاستيراد، والزيوت تفتح أسواق التصدير.</div>
+</div>
+</div>
+</div>
+</section>
+<section class="section" id="pillars"><div class="wrap"><div class="section-head"><h2 class="title" data-ar="ثلاث ثورات إنتاجية يقودها المواطن، لا تنتظره" data-en="Three production revolutions led by citizens">ثلاث ثورات إنتاجية يقودها المواطن، لا تنتظره</h2>
+</div>
+<div class="pillars"><article class="pillar"><div class="pillar-top"><h3 data-ar="سكرُنا من قصبنا" data-en="Our sugar from our cane">سكرُنا من قصبنا</h3>
+<div class="pillar-slogan" data-ar="«حلاوة بلادنا تُصنع بأيدينا — لا باستيرادها»" data-en="“Our country&#x27;s sweetness is made by our hands — not imported”">«حلاوة بلادنا تُصنع بأيدينا — لا باستيرادها»</div>
+</div>
+<div class="pillar-body"><p data-ar="مجمعات كنانة وحلفا الجديدة والعسلاية وسنار ليست مصانع فقط — بل مدن إنتاج يعيش حولها مئات الآلاف. أعدّ قصبك، ادخل في دورة الزراعة والحصاد، وحوّل كل فدان جانبي إلى ثروة محلية." data-en="Kenana, New Halfa, Assalaya, and Sinnar are production cities. Prepare your cane, join the cycle, and turn every marginal feddan into local wealth.">مجمعات كنانة وحلفا الجديدة والعسلاية وسنار ليست مصانع فقط — بل مدن إنتاج يعيش حولها مئات الآلاف. أعدّ قصبك، ادخل في دورة الزراعة والحصاد، وحوّل كل فدان جانبي إلى ثروة محلية.</p>
+<div class="kv"><div class="kv-row"><span data-ar="الهدف القومي: الاكتفاء الذاتي الكامل" data-en="National target: full self-sufficiency">الهدف القومي: الاكتفاء الذاتي الكامل</span><b>100%</b></div>
+<div class="bar"><i></i></div>
+</div>
+<div class="acts"><div class="act"><span class="tick">✓</span><span data-ar="ازرع قصب السكر في الحوش أو الحاكورة الصغيرة وسجّل أرضك في السجل الرقمي." data-en="Plant cane in your plot and register your land in the digital cadastre.">ازرع قصب السكر في الحوش أو الحاكورة الصغيرة وسجّل أرضك في السجل الرقمي.</span></div>
+<div class="act"><span class="tick">✓</span><span data-ar="كوّن «حلقة إنتاج» من ٧ جيران لشراء البذور والآلات مشتركًا." data-en="Form a 7-neighbour production circle to buy seeds and tools collectively.">كوّن «حلقة إنتاج» من ٧ جيران لشراء البذور والآلات مشتركًا.</span></div>
+<div class="act"><span class="tick">✓</span><span data-ar="حوّل مخلفات القصب إلى أعلاف ومغذيات تُباع في السوق المحلي." data-en="Turn cane residue into feed and fertiliser sold locally.">حوّل مخلفات القصب إلى أعلاف ومغذيات تُباع في السوق المحلي.</span></div>
+</div>
+</div>
+</article>
+<article class="pillar"><div class="pillar-top"><h3 data-ar="كسرة الخبز تبدأ من الحقل" data-en="The loaf of bread starts in the field">كسرة الخبز تبدأ من الحقل</h3>
+<div class="pillar-slogan" data-ar="«كل فدان قمح = أمانة أمة على مائدة كل بيت»" data-en="“Every wheat feddan = a nation&#x27;s trust on every table”">«كل فدان قمح = أمانة أمة على مائدة كل بيت»</div>
+</div>
+<div class="pillar-body"><p data-ar="فاتورة استيراد القمح تلتهم ميزانية الدولة. الموسم الشتوي فرصة ذهبية: أرضٌ واسعة، مياه، وخبرة فلاحية متوارثة لإنتاج قمح يُطحن محليًا ويصل للبيت بسعر عادل." data-en="The wheat import bill drains the state budget. Winter wheat turns vast irrigated land and inherited expertise into locally milled bread at fair prices.">فاتورة استيراد القمح تلتهم ميزانية الدولة. الموسم الشتوي فرصة ذهبية: أرضٌ واسعة، مياه، وخبرة فلاحية متوارثة لإنتاج قمح يُطحن محليًا ويصل للبيت بسعر عادل.</p>
+<div class="kv"><div class="kv-row"><span data-ar="الهدف القومي: سدّ فجوة القمح محليًا" data-en="National target: close the wheat gap locally">الهدف القومي: سدّ فجوة القمح محليًا</span><b>85%</b></div>
+<div class="bar"><i></i></div>
+</div>
+<div class="acts"><div class="act"><span class="tick">✓</span><span data-ar="شارك في «موسم القمح الشتوي» عبر التسجيل المسبق للبذرة المحسّنة." data-en="Join the Winter Wheat Season by pre-registering for improved seed.">شارك في «موسم القمح الشتوي» عبر التسجيل المسبق للبذرة المحسّنة.</span></div>
+<div class="act"><span class="tick">✓</span><span data-ar="مدرسة تُنتِج: خصصوا فناء المدرسة لحقل قمح نموذجي يديره الطلاب." data-en="Schools that produce: dedicate a student-run model wheat plot.">مدرسة تُنتِج: خصصوا فناء المدرسة لحقل قمح نموذجي يديره الطلاب.</span></div>
+<div class="act"><span class="tick">✓</span><span data-ar="اربطوا الحلقة بالحلقة: حصاد ← تجفيف ← تخزين ← طحن محلي." data-en="Link the chain: harvest → dry → store → local milling.">اربطوا الحلقة بالحلقة: حصاد ← تجفيف ← تخزين ← طحن محلي.</span></div>
+</div>
+</div>
+</article>
+<article class="pillar"><div class="pillar-top"><h3 data-ar="زيت أرضنا يضيء موائدنا" data-en="Our land&#x27;s oil lights our tables">زيت أرضنا يضيء موائدنا</h3>
+<div class="pillar-slogan" data-ar="«السمسم ذهبنا الأبيض — والفول والعباد طاقتنا»" data-en="“Sesame is our white gold — groundnut and sunflower are our power”">«السمسم ذهبنا الأبيض — والفول والعباد طاقتنا»</div>
+</div>
+<div class="pillar-body"><p data-ar="السودان من أكبر منتجي السمسم في العالم. من البذرة إلى العصرة إلى العبوة المُصمَّمة محليًا — كل خطوة تضيف قيمة داخل السودان بدل تصدير الخام." data-en="Sudan is among the world&#x27;s largest sesame producers. From seed to village press to local packaging, keep value-add inside Sudan.">السودان من أكبر منتجي السمسم في العالم. من البذرة إلى العصرة إلى العبوة المُصمَّمة محليًا — كل خطوة تضيف قيمة داخل السودان بدل تصدير الخام.</p>
+<div class="kv"><div class="kv-row"><span data-ar="الهدف القومي: تكرير وتعبئة محلية" data-en="National target: local refining &amp; packaging">الهدف القومي: تكرير وتعبئة محلية</span><b>75%</b></div>
+<div class="bar"><i></i></div>
+</div>
+<div class="acts"><div class="act"><span class="tick">✓</span><span data-ar="ازرع السمسم أو عباد الشمس أو الفول السوداني في الموسم المطري القادم." data-en="Plant sesame, sunflower, or groundnut in the rainy season.">ازرع السمسم أو عباد الشمس أو الفول السوداني في الموسم المطري القادم.</span></div>
+<div class="act"><span class="tick">✓</span><span data-ar="أنشئوا «معصرة قرية» تعاونية: زيتٌ نقي وتعبئة تحمل اسم منطقتك." data-en="Launch a cooperative village press bearing your region&#x27;s brand.">أنشئوا «معصرة قرية» تعاونية: زيتٌ نقي وتعبئة تحمل اسم منطقتك.</span></div>
+<div class="act"><span class="tick">✓</span><span data-ar="استخدموا مخلفات البذور (الكُسب) أعلافًا للماشية بدل إهدارها." data-en="Use oil-cake residue as livestock feed instead of wasting it.">استخدموا مخلفات البذور (الكُسب) أعلافًا للماشية بدل إهدارها.</span></div>
+</div>
+</div>
+</article>
+</div>
+</div>
+</section>
+<section class="section" id="tpe"><div class="wrap"><div class="section-head"><h2 class="title" data-ar="فكّر · خطّط · نفّذ — دورة لا تتوقف" data-en="Think · Plan · Execute — a cycle that never stops">فكّر · خطّط · نفّذ — دورة لا تتوقف</h2>
+</div>
+<div class="tpe-tabs"><button type="button" class="tpe-tab on" data-tab="think"><span class="step" data-ar="١" data-en="1">١</span><span data-ar="فكّر" data-en="Think">فكّر</span></button>
+<button type="button" class="tpe-tab" data-tab="plan"><span class="step" data-ar="٢" data-en="2">٢</span><span data-ar="خطّط" data-en="Plan">خطّط</span></button>
+<button type="button" class="tpe-tab" data-tab="execute"><span class="step" data-ar="٣" data-en="3">٣</span><span data-ar="نفّذ" data-en="Execute">نفّذ</span></button>
+</div>
+<div class="tpe-panel on" id="tab-think"><div class="tpe-grid"><div class="tpe-card"><h4 aria-level="3"><span data-ar="افحص أرضك ومواردك" data-en="Map your land and assets">افحص أرضك ومواردك</span></h4>
+<ul><li><span class="b" data-ar="١" data-en="1">١</span><span data-ar="سجّل مساحة الأرض، نوع التربة، مصدر المياه، والمسافة للسوق." data-en="Record land size, soil type, water source, and distance to market.">سجّل مساحة الأرض، نوع التربة، مصدر المياه، والمسافة للسوق.</span></li>
+<li><span class="b" data-ar="٢" data-en="2">٢</span><span data-ar="حدّد ما تُنتجه المنطقة الآن، وما تشتريه من خارجها." data-en="Identify what your area produces versus what it imports.">حدّد ما تُنتجه المنطقة الآن، وما تشتريه من خارجها.</span></li>
+<li><span class="b" data-ar="٣" data-en="3">٣</span><span data-ar="اسأل سؤال الشرارة: «ما الذي يفتقده سوقنا المحلي ونستطيع نحن صنعه؟»" data-en="Ask the spark question: what does our local market lack that we can make?">اسأل سؤال الشرارة: «ما الذي يفتقده سوقنا المحلي ونستطيع نحن صنعه؟»</span></li>
+</ul>
+</div>
+<div class="tpe-card"><h4 aria-level="3"><span data-ar="فكّر مع الآخرين، لا وحدك" data-en="Think with others, not alone">فكّر مع الآخرين، لا وحدك</span></h4>
+<ul><li><span class="b" data-ar="١" data-en="1">١</span><span data-ar="اجمع «حلقة التفكير»: ٧–١٥ شخصًا من مهن مختلفة (فلاح، تاجر، معلم، شاب، امرأة)." data-en="Assemble a thinking circle: 7–15 people across trades.">اجمع «حلقة التفكير»: ٧–١٥ شخصًا من مهن مختلفة (فلاح، تاجر، معلم، شاب، امرأة).</span></li>
+<li><span class="b" data-ar="٢" data-en="2">٢</span><span data-ar="قاعدة العصف: كل فكرة مرحّب بها — لا نقد قبل انتهاء الجلسة." data-en="Brainstorm rule: every idea is welcome before evaluation.">قاعدة العصف: كل فكرة مرحّب بها — لا نقد قبل انتهاء الجلسة.</span></li>
+<li><span class="b" data-ar="٣" data-en="3">٣</span><span data-ar="اختموا الجلسة بثلاث أفكار قابلة للتنفيذ خلال ٣٠ يومًا." data-en="Close with three ideas executable within 30 days.">اختموا الجلسة بثلاث أفكار قابلة للتنفيذ خلال ٣٠ يومًا.</span></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="tpe-panel" id="tab-plan"><div class="tpe-grid"><div class="tpe-card"><h4 aria-level="3"><span data-ar="خطة ٩٠ يومًا" data-en="The 90-day plan">خطة ٩٠ يومًا</span></h4>
+<ul><li><span class="b" data-ar="١" data-en="1">١</span><span data-ar="حدّدوا منتج الموسم: سكر، قمح، أو زيت — لا تشتتوا الجهد." data-en="Pick one season crop: sugar, wheat, or oil — stay focused.">حدّدوا منتج الموسم: سكر، قمح، أو زيت — لا تشتتوا الجهد.</span></li>
+<li><span class="b" data-ar="٢" data-en="2">٢</span><span data-ar="وزّعوا الأدوار: من يحرث؟ من يسقي؟ من يسوّق؟ من يوثّق؟" data-en="Assign roles: plough, irrigate, market, document.">وزّعوا الأدوار: من يحرث؟ من يسقي؟ من يسوّق؟ من يوثّق؟</span></li>
+<li><span class="b" data-ar="٣" data-en="3">٣</span><span data-ar="احسبوا التكاليف بدقة واشتروا مشتركًا — القوة في الشراء الجماعي." data-en="Cost precisely and purchase collectively.">احسبوا التكاليف بدقة واشتروا مشتركًا — القوة في الشراء الجماعي.</span></li>
+</ul>
+</div>
+<div class="tpe-card"><h4 aria-level="3"><span data-ar="الموارد والشراكات" data-en="Resources &amp; partnerships">الموارد والشراكات</span></h4>
+<ul><li><span class="b" data-ar="١" data-en="1">١</span><span data-ar="التمويل: ادخار أسبوعي صغير + تمويل إنتاجي تعاوني + دعم القطاع الزراعي." data-en="Finance: weekly savings + cooperative credit + agricultural bank.">التمويل: ادخار أسبوعي صغير + تمويل إنتاجي تعاوني + دعم القطاع الزراعي.</span></li>
+<li><span class="b" data-ar="٢" data-en="2">٢</span><span data-ar="الشريك: المدرسة للتجربة، المسجد/الكنيسة للتعبئة، السوق للتوزيع." data-en="Partners: school for trials, worship houses for mobilisation, market for distribution.">الشريك: المدرسة للتجربة، المسجد/الكنيسة للتعبئة، السوق للتوزيع.</span></li>
+<li><span class="b" data-ar="٣" data-en="3">٣</span><span data-ar="القياس: مؤشر واحد واضح لكل حلقة (طن/فدان، أو إيراد/شهر)." data-en="One clear KPI per circle (tons/feddan or monthly revenue).">القياس: مؤشر واحد واضح لكل حلقة (طن/فدان، أو إيراد/شهر).</span></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="tpe-panel" id="tab-execute"><div class="tpe-grid"><div class="tpe-card"><h4 aria-level="3"><span data-ar="ابدأ صغيرًا، وابدأ اليوم" data-en="Start small, start today">ابدأ صغيرًا، وابدأ اليوم</span></h4>
+<ul><li><span class="b" data-ar="١" data-en="1">١</span><span data-ar="التجربة الأولى: قطعة أرض ١٠٠ م² أو ٥ أشجار قصب أو دفعة زيت تجريبية." data-en="First trial: 100 m² plot, 5 cane stools, or one test oil batch.">التجربة الأولى: قطعة أرض ١٠٠ م² أو ٥ أشجار قصب أو دفعة زيت تجريبية.</span></li>
+<li><span class="b" data-ar="٢" data-en="2">٢</span><span data-ar="أعلنوا النتيجة للحي كله — النجاح الصغير يُلهم الآخرين." data-en="Share results with the neighbourhood — small wins spread.">أعلنوا النتيجة للحي كله — النجاح الصغير يُلهم الآخرين.</span></li>
+<li><span class="b" data-ar="٣" data-en="3">٣</span><span data-ar="ثم وسّعوا: أرض أكثر، أسر أكثر، خط إنتاج واحد." data-en="Then scale: more land, more families, one shared line.">ثم وسّعوا: أرض أكثر، أسر أكثر، خط إنتاج واحد.</span></li>
+</ul>
+</div>
+<div class="tpe-card"><h4 aria-level="3"><span data-ar="قِس، احتفل، ثم كرّر" data-en="Measure, celebrate, repeat">قِس، احتفل، ثم كرّر</span></h4>
+<ul><li><span class="b" data-ar="١" data-en="1">١</span><span data-ar="قِسوا بالمحصول والإيراد وعدد الأيدي المشاركة — الأرقام تُحفّز." data-en="Track yield, revenue, and hands involved.">قِسوا بالمحصول والإيراد وعدد الأيدي المشاركة — الأرقام تُحفّز.</span></li>
+<li><span class="b" data-ar="٢" data-en="2">٢</span><span data-ar="احتفوا بكل محصول: مهرجان القرية، جائزة «أفضل حقل»، معرض المدرسة." data-en="Celebrate harvests: village festival, best-field prize, school fair.">احتفوا بكل محصول: مهرجان القرية، جائزة «أفضل حقل»، معرض المدرسة.</span></li>
+<li><span class="b" data-ar="٣" data-en="3">٣</span><span data-ar="علّموا غيركم: كل حلقة ناجحة تُدرّب حلقة جديدة." data-en="Every successful circle trains a new circle.">علّموا غيركم: كل حلقة ناجحة تُدرّب حلقة جديدة.</span></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="section spark" id="spark"><div class="wrap"><div class="section-head"><h2 class="title" data-ar="نُجمّع · نُعصف ذهنيًا · نبني" data-en="Regroup · Brainstorm · Build">نُجمّع · نُعصف ذهنيًا · نبني</h2>
+</div>
+<div class="spark-grid"><div class="spark-card"><div class="step-n" data-ar="١" data-en="1">١</div>
+<h3 data-ar="نُعيد تجمّع الناس حول عمل" data-en="We regroup people around work">نُعيد تجمّع الناس حول عمل</h3>
+<p data-ar="الإنتاج هو الجسر: نبدأ بعملٍ مشترك يُعيد بناء الثقة قبل أن يُعيد بناء الأرض." data-en="Production is the bridge: shared work rebuilds trust before it rebuilds the land.">الإنتاج هو الجسر: نبدأ بعملٍ مشترك يُعيد بناء الثقة قبل أن يُعيد بناء الأرض.</p>
+<ul><li data-ar="«حلقة الإنتاج» في كل محلة: ٧–١٥ فردًا، اجتماع أسبوعي واحد." data-en="7–15 members per neighbourhood circle, one weekly meeting.">«حلقة الإنتاج» في كل محلة: ٧–١٥ فردًا، اجتماع أسبوعي واحد.</li>
+<li data-ar="ادعُ من لا يُدعى عادة: نساء، شباب، نازحون عائدون، ذوو إعاقة." data-en="Include women, youth, returnees, and persons with disabilities.">ادعُ من لا يُدعى عادة: نساء، شباب، نازحون عائدون، ذوو إعاقة.</li>
+</ul>
+</div>
+<div class="spark-card"><div class="step-n" data-ar="٢" data-en="2">٢</div>
+<h3 data-ar="نُطلق أفكارًا بلا خوف" data-en="We unleash ideas without fear">نُطلق أفكارًا بلا خوف</h3>
+<p data-ar="خريطة الأصول، سوق الأفكار، وقاعدة «نعم، و…» لبناء الأفكار الجماعية." data-en="Asset maps, idea souks, and &#x27;yes, and…&#x27; rules turn ideas into village enterprises.">خريطة الأصول، سوق الأفكار، وقاعدة «نعم، و…» لبناء الأفكار الجماعية.</p>
+<ul><li data-ar="خريطة الأصول: أرض، ماء، مهارة، معدة، سوق." data-en="Asset map: land, water, skill, tool, market.">خريطة الأصول: أرض، ماء، مهارة، معدة، سوق.</li>
+<li data-ar="سوق الأفكار: ٣ دقائق لكل فكرة، ثم تصويت بالنقاط." data-en="Idea souk: 3 minutes per idea, then dot-voting.">سوق الأفكار: ٣ دقائق لكل فكرة، ثم تصويت بالنقاط.</li>
+</ul>
+</div>
+<div class="spark-card"><div class="step-n" data-ar="٣" data-en="3">٣</div>
+<h3 data-ar="نحوّل الكلام إلى حبوب وزيت" data-en="We turn talk into grain and oil">نحوّل الكلام إلى حبوب وزيت</h3>
+<p data-ar="كل حلقة تختار مشروعًا واحدًا وتنتجه فعليًا مع لوحة إنجاز علنية في السوق." data-en="Each circle ships one tangible project tracked on a public market board.">كل حلقة تختار مشروعًا واحدًا وتنتجه فعليًا مع لوحة إنجاز علنية في السوق.</p>
+<ul><li data-ar="سجل الإنجاز العام: لوحة في السوق تُحدَّث أسبوعيًا." data-en="Public market progress board updated weekly.">سجل الإنجاز العام: لوحة في السوق تُحدَّث أسبوعيًا.</li>
+<li data-ar="التوثيق: صور، أرقام، قصص نجاح تُلهم القرى المجاورة." data-en="Document photos, yields, and stories to inspire neighbours.">التوثيق: صور، أرقام، قصص نجاح تُلهم القرى المجاورة.</li>
+</ul>
+</div>
+</div>
+<div class="spark-flow"><div class="flow-chip" data-ar="نُجمّع" data-en="Regroup">نُجمّع</div>
+<div class="flow-arrow" aria-hidden="true"></div>
+<div class="flow-chip" data-ar="نُعصف ذهنيًا" data-en="Brainstorm">نُعصف ذهنيًا</div>
+<div class="flow-arrow" aria-hidden="true"></div>
+<div class="flow-chip" data-ar="نبني" data-en="Build">نبني</div>
+<div class="flow-arrow" aria-hidden="true"></div>
+<div class="flow-chip" data-ar="نقيس ونحتفي" data-en="Measure &amp; celebrate">نقيس ونحتفي</div>
+<div class="flow-arrow" aria-hidden="true"></div>
+<div class="flow-chip" data-ar="نُعيد الدورة" data-en="Repeat">نُعيد الدورة</div>
+</div>
+</div>
+</section>
+<section class="section" id="calc"><div class="wrap"><div class="section-head"><h2 class="title" data-ar="ماذا لو انطلق نصف الأسر المنتجة؟" data-en="What if half of producing families mobilised?">ماذا لو انطلق نصف الأسر المنتجة؟</h2>
+</div>
+<div class="calc"><div class="calc-panel"><div class="slider-row"><div class="top"><label for="famRange" data-ar="عدد الأسر المنتجة المشاركة" data-en="Participating producing families">عدد الأسر المنتجة المشاركة</label><div class="val" id="famVal">500,000</div>
+</div>
+<input type="range" id="famRange" min="50000" max="3000000" step="50000" value="500000" aria-label="عدد الأسر المنتجة المشاركة"></div>
+<div class="slider-row"><div class="top"><label for="areaRange" data-ar="متوسط المساحة المزروعة (فدان/أسرة)" data-en="Average cultivated area (feddan/family)">متوسط المساحة المزروعة (فدان/أسرة)</label><div class="val" id="areaVal">1.0</div>
+</div>
+<input type="range" id="areaRange" min="2" max="50" step="1" value="10" aria-label="متوسط المساحة المزروعة (فدان/أسرة)"></div>
+<div class="slider-row"><div class="top"><label for="womenRange" data-ar="نسبة المشاركة النسائية والشبابية" data-en="Women &amp; youth participation share">نسبة المشاركة النسائية والشبابية</label><div class="val" id="womenVal">45%</div>
+</div>
+<input type="range" id="womenRange" min="10" max="80" step="5" value="45" aria-label="نسبة المشاركة النسائية والشبابية"></div>
+<div class="slider-row"><div class="top"><label for="focusRange" data-ar="التركيز الإنتاجي للموسم" data-en="Season production focus">التركيز الإنتاجي للموسم</label><div class="val" id="focusVal">قمح</div>
+</div>
+<input type="range" id="focusRange" min="0" max="2" step="1" value="1" aria-label="التركيز الإنتاجي للموسم"> <div><span data-ar="سكر" data-en="Sugar">سكر</span><span data-ar="قمح" data-en="Wheat">قمح</span><span data-ar="زيوت" data-en="Oils">زيوت</span></div>
+</div>
+</div>
+<div class="calc-out"><h3 data-ar="الأثر القومي المقدَّر" data-en="Estimated national impact">الأثر القومي المقدَّر</h3>
+<div class="out-row"><span class="lbl" data-ar="المساحة المزروعة الإجمالية" data-en="Total cultivated area">المساحة المزروعة الإجمالية</span><span class="big" id="outArea">500,000</span></div>
+<div class="out-row"><span class="lbl" id="outProdLabel" data-ar="الإنتاج السنوي المقدَّر (قمح)" data-en="Estimated annual output (wheat)">الإنتاج السنوي المقدَّر (قمح)</span><span class="big" id="outProd">1,750,000</span></div>
+<div class="out-row"><span class="lbl" id="outBenefitLabel" data-ar="تكفي لـ (ربطة خبز يوميًا)" data-en="Enough for (daily bread loaves)">تكفي لـ (ربطة خبز يوميًا)</span><span class="big" id="outBenefit">8.0M</span></div>
+<div class="out-row"><span class="lbl" data-ar="فرص عمل موسمية ودائمة" data-en="Seasonal &amp; permanent jobs">فرص عمل موسمية ودائمة</span><span class="big" id="outJobs">1,250,000</span></div>
+<div class="out-row"><span class="lbl" data-ar="مشاركة نساء وشباب" data-en="Women &amp; youth engaged">مشاركة نساء وشباب</span><span class="big" id="outWomen">225,000</span></div>
+<div class="impact-note" id="impactNote"></div><p class="fine" data-ar="تقديرات توضيحية بمعاملات ثابتة، وليست توقعات رسمية." data-en="Illustrative estimates from fixed coefficients, not official forecasts.">تقديرات توضيحية بمعاملات ثابتة، وليست توقعات رسمية.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="section" id="pledge"><div class="wrap"><div class="section-head"><h2 class="title" data-ar="اكتب اسمك — وابدأ التزامك اليوم" data-en="Write your name — start your commitment today">اكتب اسمك — وابدأ التزامك اليوم</h2>
+</div>
+<form class="pledge-form" id="pledgeForm"><div class="field"><label for="pledgeName" data-ar="اسمك أو اسم حلقة الإنتاج" data-en="Your name or production circle">اسمك أو اسم حلقة الإنتاج</label><input type="text" id="pledgeName" maxlength="60" required></div><div class="field"><label for="pledgeProduct" data-ar="سلسلة الإنتاج" data-en="Production chain">سلسلة الإنتاج</label><select id="pledgeProduct"><option value="sugar" data-ar="السكر" data-en="Sugar">السكر</option><option value="wheat" selected data-ar="القمح" data-en="Wheat">القمح</option><option value="oils" data-ar="الزيوت" data-en="Oils">الزيوت</option></select></div><div class="field wide"><label for="pledgeLine" data-ar="عهدك" data-en="Your pledge">عهدك</label><input type="text" id="pledgeLine" maxlength="140" required data-ar-ph="مثال: نصف فدان قمح هذا الموسم" data-en-ph="For example: half a feddan of wheat this season" placeholder="مثال: نصف فدان قمح هذا الموسم"></div><button type="submit" class="btn btn-primary" data-ar="أضف عهدي" data-en="Add my pledge">أضف عهدي</button></form>
+<div class="gform-banner" id="gformBanner"><span data-ar="رُبط نموذج Google بهذه الصفحة. ما ترسله فيه يصل إلى صاحب النموذج." data-en="A Google Form is linked to this page. What you submit there goes to the form’s owner.">رُبط نموذج Google بهذه الصفحة. ما ترسله فيه يصل إلى صاحب النموذج.</span><a id="gformLink" href="#" target="_blank" rel="noopener" class="btn btn-primary" data-ar="افتح النموذج" data-en="Open the form">افتح النموذج</a></div>
+<p class="fine" data-ar="ما تكتبه يُحفظ في هذا المتصفح فقط ولا يُرسل إلى أي جهة. البطاقات المعلَّمة «مثال» توضيحية." data-en="What you write stays in this browser and is not sent anywhere. Cards marked Example are illustrations.">ما تكتبه يُحفظ في هذا المتصفح فقط ولا يُرسل إلى أي جهة. البطاقات المعلَّمة «مثال» توضيحية.</p>
+<div class="wall" id="myWall"></div>
+<div class="wall" id="wall"><div class="pcard s-sugar"><span class="example" data-ar="مثال" data-en="Example">مثال</span><div class="who" data-ar="حلقة إنتاج — ود نوباوي" data-en="Production circle — Wad Nobawi">حلقة إنتاج — ود نوباوي</div>
+<div class="what" data-ar="الخرطوم" data-en="Khartoum">الخرطوم</div>
+<div class="line" data-ar="«نزرع ١٠ أفدنة قصب ونُدير نقطة تجميع محلية»" data-en="“We plant 10 feddans of cane and run a local collection point”">«نزرع ١٠ أفدنة قصب ونُدير نقطة تجميع محلية»</div>
+<span class="badge b-sugar" data-ar="سكر" data-en="Sugar">سكر</span></div>
+<div class="pcard s-wheat"><span class="example" data-ar="مثال" data-en="Example">مثال</span><div class="who" data-ar="مدرسة الأمل الثانوية" data-en="Al-Amal Secondary School">مدرسة الأمل الثانوية</div>
+<div class="what" data-ar="الجزيرة — ودمدني" data-en="Gezira — Wad Madani">الجزيرة — ودمدني</div>
+<div class="line" data-ar="«حقل قمح نموذجي يديره ١٢٠ طالبًا وطالبة»" data-en="“A model wheat plot run by 120 students”">«حقل قمح نموذجي يديره ١٢٠ طالبًا وطالبة»</div>
+<span class="badge b-wheat" data-ar="قمح" data-en="Wheat">قمح</span></div>
+<div class="pcard s-oils"><span class="example" data-ar="مثال" data-en="Example">مثال</span><div class="who" data-ar="أسرة الريحاني" data-en="Al-Rayhani family">أسرة الريحاني</div>
+<div class="what" data-ar="كسلا" data-en="Kassala">كسلا</div>
+<div class="line" data-ar="«فدان سمسم + معصرة منزلية صغيرة»" data-en="“One feddan of sesame + a small home press”">«فدان سمسم + معصرة منزلية صغيرة»</div>
+<span class="badge b-oils" data-ar="زيوت" data-en="Oils">زيوت</span></div>
+<div class="pcard s-wheat"><span class="example" data-ar="مثال" data-en="Example">مثال</span><div class="who" data-ar="تعاونية الفلاحين الشباب" data-en="Young Farmers Cooperative">تعاونية الفلاحين الشباب</div>
+<div class="what" data-ar="نهر النيل — الدامر" data-en="River Nile — Ad-Damer">نهر النيل — الدامر</div>
+<div class="line" data-ar="«تجفيف وتخزين ٥٠٠ طن قمح بمعايير حديثة»" data-en="“Drying and storing 500 tons of wheat to modern standards”">«تجفيف وتخزين ٥٠٠ طن قمح بمعايير حديثة»</div>
+<span class="badge b-wheat" data-ar="قمح" data-en="Wheat">قمح</span></div>
+<div class="pcard s-sugar"><span class="example" data-ar="مثال" data-en="Example">مثال</span><div class="who" data-ar="سوق أم درمان الشعبي" data-en="Omdurman Popular Market">سوق أم درمان الشعبي</div>
+<div class="what" data-ar="الخرطوم — أم درمان" data-en="Khartoum — Omdurman">الخرطوم — أم درمان</div>
+<div class="line" data-ar="«ركن منتجات سودانية ١٠٠٪ في كل دكان»" data-en="“A 100% Sudanese-products corner in every shop”">«ركن منتجات سودانية ١٠٠٪ في كل دكان»</div>
+<span class="badge b-sugar" data-ar="سكر" data-en="Sugar">سكر</span></div>
+</div>
+</div>
+</section>
+<section class="section" id="toolkit"><div class="wrap"><div class="section-head"><h2 class="title" data-ar="أدوات جاهزة — انسخها، اطبعها، ابثّها" data-en="Ready tools — copy, print, broadcast">أدوات جاهزة — انسخها، اطبعها، ابثّها</h2>
+</div>
+<div class="tools"><div class="tool"><h4 aria-level="3" data-ar="شعارات الحملة" data-en="Campaign slogans">شعارات الحملة</h4>
+<ul><li><span data-ar="«أرضنا قادرة — يدنا قادرة»" data-en="“Our land is able — our hands are able”">«أرضنا قادرة — يدنا قادرة»</span><button type="button" class="copy-btn" data-copy data-ar="نسخ" data-en="Copy">نسخ</button>
+</li>
+<li><span data-ar="«فكّر · خطّط · نفّذ — سودان تُنتِج»" data-en="“Think · Plan · Execute — Sudan Produces”">«فكّر · خطّط · نفّذ — سودان تُنتِج»</span><button type="button" class="copy-btn" data-copy data-ar="نسخ" data-en="Copy">نسخ</button>
+</li>
+<li><span data-ar="«كسرة الخبز تبدأ من الحقل»" data-en="“The loaf of bread starts in the field”">«كسرة الخبز تبدأ من الحقل»</span><button type="button" class="copy-btn" data-copy data-ar="نسخ" data-en="Copy">نسخ</button>
+</li>
+<li><span data-ar="«السمسم ذهبنا الأبيض»" data-en="“Sesame is our white gold”">«السمسم ذهبنا الأبيض»</span><button type="button" class="copy-btn" data-copy data-ar="نسخ" data-en="Copy">نسخ</button>
+</li>
+</ul>
+</div>
+<div class="tool"><h4 aria-level="3" data-ar="سكربت إذاعي · ٣٠ ثانية" data-en="30-second radio spot">سكربت إذاعي · ٣٠ ثانية</h4>
+<ul><li><span data-ar="«يا أهل السودان… القمح في أرضك، والسكر في قصبك، والزيت في بذرك. ما تنتظرش أحد — ابدأ فدانك الصغير هذا الموسم. كل يد تزرع، كل بيت ينتِج، وكل سوق يقوتنا. سودان تُنتِج — فكّر، خطّط، نفّذ.»" data-en="“People of Sudan… the wheat is in your land, the sugar in your cane, the oil in your seed. Start your small feddan this season. Every hand plants, every home produces. Sudan Produces — Think, Plan, Execute.”">«يا أهل السودان… القمح في أرضك، والسكر في قصبك، والزيت في بذرك. ما تنتظرش أحد — ابدأ فدانك الصغير هذا الموسم. كل يد تزرع، كل بيت ينتِج، وكل سوق يقوتنا. سودان تُنتِج — فكّر، خطّط، نفّذ.»</span> <button type="button" class="copy-btn" data-copy data-ar="نسخ السكربت" data-en="Copy script">نسخ السكربت</button>
+</li>
+</ul>
+</div>
+<div class="tool"><h4 aria-level="3" data-ar="برنامج «مدرسة تُنتِج»" data-en="“Schools that produce”">برنامج «مدرسة تُنتِج»</h4>
+<ul><li><span data-ar="أسبوع ١–٢: زراعة الحقل المدرسي (قمح/قصب/سمسم)." data-en="Weeks 1–2: plant school plot (wheat/cane/sesame).">أسبوع ١–٢: زراعة الحقل المدرسي (قمح/قصب/سمسم).</span></li>
+<li><span data-ar="أسبوع ٣–٦: العناية والقياس واليوميات." data-en="Weeks 3–6: tending, measuring, diary.">أسبوع ٣–٦: العناية والقياس واليوميات.</span></li>
+<li><span data-ar="أسبوع ٧–٨: الحصاد، التعبئة، معرض الإنتاج." data-en="Weeks 7–8: harvest, packaging, production fair.">أسبوع ٧–٨: الحصاد، التعبئة، معرض الإنتاج.</span></li>
+</ul>
+</div>
+</div>
+<div class="actions center"><button type="button" class="btn btn-primary" id="printWorksheet" data-ar="اطبع ورقة عهد الـ٩٠ يومًا" data-en="Print the 90-day pledge worksheet">اطبع ورقة عهد الـ٩٠ يومًا</button></div></div></section>
+<section class="section" id="waves"><div class="wrap"><div class="section-head"><h2 class="title" data-ar="سنة واحدة تُغيّر عادة أمة" data-en="One year to change a nation&#x27;s habits">سنة واحدة تُغيّر عادة أمة</h2>
+</div>
+<div class="tl"><div class="tl-item"><div class="tl-dot" data-ar="١" data-en="1">١</div>
+<div class="when" data-ar="الشهر ١–٢" data-en="Months 1–2">الشهر ١–٢</div>
+<h4 aria-level="3" data-ar="موجة الوعي" data-en="Awareness wave">موجة الوعي</h4>
+<p data-ar="إطلاق الشعارات، الإذاعات، وتشكيل أول ١٠٠٠ حلقة إنتاج." data-en="Launch slogans, radio, and the first 1,000 circles.">إطلاق الشعارات، الإذاعات، وتشكيل أول ١٠٠٠ حلقة إنتاج.</p>
+</div>
+<div class="tl-item"><div class="tl-dot" data-ar="٢" data-en="2">٢</div>
+<div class="when" data-ar="الشهر ٣–٥" data-en="Months 3–5">الشهر ٣–٥</div>
+<h4 aria-level="3" data-ar="موجة البذرة" data-en="Seed wave">موجة البذرة</h4>
+<p data-ar="توزيع البذور المحسّنة، تدريب الحلقات، وتشغيل الحقول المدرسية." data-en="Distribute improved seed and launch school plots.">توزيع البذور المحسّنة، تدريب الحلقات، وتشغيل الحقول المدرسية.</p>
+</div>
+<div class="tl-item"><div class="tl-dot" data-ar="٣" data-en="3">٣</div>
+<div class="when" data-ar="الشهر ٦–٩" data-en="Months 6–9">الشهر ٦–٩</div>
+<h4 aria-level="3" data-ar="موجة الحصاد" data-en="Harvest wave">موجة الحصاد</h4>
+<p data-ar="مهرجانات القرى، معارض الإنتاج، وربط المنتج بالسوق مباشرة." data-en="Village festivals, fairs, and direct market links.">مهرجانات القرى، معارض الإنتاج، وربط المنتج بالسوق مباشرة.</p>
+</div>
+<div class="tl-item"><div class="tl-dot" data-ar="٤" data-en="4">٤</div>
+<div class="when" data-ar="الشهر ١٠–١٢" data-en="Months 10–12">الشهر ١٠–١٢</div>
+<h4 aria-level="3" data-ar="موجة التوسّع" data-en="Expansion wave">موجة التوسّع</h4>
+<p data-ar="تكرار النماذج الناجحة، تأسيس المعامل الصغيرة، وتصدير أول دفعة." data-en="Replicate winners, launch workshops, export first batch.">تكرار النماذج الناجحة، تأسيس المعامل الصغيرة، وتصدير أول دفعة.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="final"><div class="wrap"><h2 data-ar="الوطن لا يُبنى بالانتظار — يُبنى بالحقل والمصنع واليد الواحدة" data-en="A nation is built by the field, the workshop, and every hand">الوطن لا يُبنى بالانتظار — يُبنى بالحقل والمصنع واليد الواحدة</h2>
+<div class="final-ctas"><a href="#pledge" class="btn-primary" data-ar="سجّل عهدك الآن" data-en="Take your pledge now">سجّل عهدك الآن</a> <button type="button" class="btn-ghost" data-go="studio" data-mod-go="mod6" data-ar="ولّد خطة الـ ٩٠ يومًا" data-en="Generate 90-Day Plan">ولّد خطة الـ ٩٠ يومًا</button>
+</div>
+<div class="tri"><div class="t" data-ar="فكّر" data-en="Think">فكّر</div>
+<div class="t" data-ar="خطّط" data-en="Plan">خطّط</div>
+<div class="t" data-ar="نفّذ" data-en="Execute">نفّذ</div>
+<div class="t" data-ar="كرّر" data-en="Repeat">كرّر</div>
+</div>
+</div>
+</section>
+</div>
+<div id="pg-studio" class="page">
+<div class="studio-subbar"><div class="wrap studio-subbar-inner"><nav class="module-nav" role="tablist" aria-label="Studio Modules"><button type="button" class="mod-tab active" role="tab" aria-selected="true" data-mod="mod1" data-mod-tab="mod1"><span class="mod-num">01</span><span data-ar="الديباجة والمواد المحصّنة" data-en="Preamble &amp; Articles">الديباجة والمواد المحصّنة</span></button>
+<button type="button" class="mod-tab" role="tab" aria-selected="false" data-mod="mod2" data-mod-tab="mod2"><span class="mod-num">02</span><span data-ar="المعجم المدني النيلي" data-en="Nile Civic Lexicon">المعجم المدني النيلي</span></button>
+<button type="button" class="mod-tab" role="tab" aria-selected="false" data-mod="mod3" data-mod-tab="mod3"><span class="mod-num">03</span><span data-ar="الهوية السيادية و ⁦*61026#⁩" data-en="Sovereign ID &amp; *61026#">الهوية السيادية و ⁦*61026#⁩</span></button>
+<button type="button" class="mod-tab" role="tab" aria-selected="false" data-mod="mod4" data-mod-tab="mod4"><span class="mod-num">04</span><span data-ar="أطلس الاستمرارية والأرشيف" data-en="Continuum &amp; Archives">أطلس الاستمرارية والأرشيف</span></button>
+<button type="button" class="mod-tab" role="tab" aria-selected="false" data-mod="mod5" data-mod-tab="mod5"><span class="mod-num">05</span><span data-ar="مختبر التربية (Paideia)" data-en="Paideia Stress Lab">مختبر التربية (Paideia)</span></button>
+<button type="button" class="mod-tab" role="tab" aria-selected="false" data-mod="mod6" data-mod-tab="mod6"><span class="mod-num">06</span><span data-ar="جسر الهوية إلى الإنتاج" data-en="Identity → Production">جسر الهوية إلى الإنتاج</span></button>
+</nav>
+<button type="button" class="btn btn-gold" data-act="exportStudioTxt" data-ar="تصدير المختبر كاملاً" data-en="Export Full Studio">تصدير المختبر كاملاً</button>
+</div>
+</div>
+<section class="studio-hero"><div class="wrap hero-inner"><div><h1 data-ar="مختبر إصلاح الهوية النيلية والمواطنة السيادية" data-en="Nile Identity Reform &amp; Sovereign Citizenship Studio">مختبر إصلاح الهوية النيلية والمواطنة السيادية</h1>
+<p data-ar="منصة تفاعلية توحّد بين الشرعية الحضارية النيلية–الكوشية والهندسة الدستورية الأرسطية (الوحدة في التنوع) وتقنيات الهوية التشفيرية غير الإقصائية (OID 1.3.6.1.4.1.61026)." data-en="An interactive studio uniting Nilotic–Kushite legitimacy, Aristotelian constitutionalism (Unity in Diversity), and non-exclusionary cryptographic citizenship (OID 1.3.6.1.4.1.61026).">منصة تفاعلية توحّد بين الشرعية الحضارية النيلية–الكوشية والهندسة الدستورية الأرسطية (الوحدة في التنوع) وتقنيات الهوية التشفيرية غير الإقصائية (OID 1.3.6.1.4.1.61026).</p>
+</div>
+<div class="hero-quote-card"><strong data-ar="القاعدة الدستورية التأسيسية:" data-en="Foundational Constitutional Axiom:">القاعدة الدستورية التأسيسية:</strong> <span data-ar="«الدولة بطبيعتها كثرة وتنوع» (أرسطو، السياسة 1261a)؛ ومواطنة جمهورية المقرن تستعيد إرث الماعت والعقلانية العربية-الإسلامية تحت قانون مجرد من الهوى." data-en="“A state is by nature a plurality” (Aristotle, Politics 1261a); citizenship in the Republic of the Confluence reclaims Ma&#x27;at under passion-free Law.">«الدولة بطبيعتها كثرة وتنوع» (أرسطو، السياسة 1261a)؛ ومواطنة جمهورية المقرن تستعيد إرث الماعت والعقلانية العربية-الإسلامية تحت قانون مجرد من الهوى.</span></div>
+</div>
+</section>
+<section class="panel-section active" id="mod1"><div class="wrap"><div class="section-header"><div><h2 data-ar="الديباجة الدستورية والمواد الست المحصّنة (ملحق ج)" data-en="Constitutional Preamble &amp; 6 Entrenched Articles (Appendix C)">الديباجة الدستورية والمواد الست المحصّنة (ملحق ج)</h2>
+<p data-ar="انقر على أي مادة لاستعراض نسبها الفلسفي (الماعت، أفلاطون، أرسطو، النشار، راسل)، أو انسخها وصدّر المسودة الكاملة." data-en="Click any Eternity Clause to inspect its Philosophical Lineage, copy articles, or export Appendix C.">انقر على أي مادة لاستعراض نسبها الفلسفي (الماعت، أفلاطون، أرسطو، النشار، راسل)، أو انسخها وصدّر المسودة الكاملة.</p>
+</div>
+<div><button type="button" class="btn btn-gold" data-act="exportConstitutionTxt" data-ar="تصدير المسودة الكاملة" data-en="Export Full Draft">تصدير المسودة الكاملة</button>
+<button type="button" class="btn btn-indigo" data-act="print" data-ar="طباعة" data-en="Print">طباعة</button>
+</div>
+</div>
+<div class="preamble-box"><div><span class="badge badge-gold" data-ar="ديباجة دستور جمهورية المقرن" data-en="Constitutional Preamble — Republic of the Confluence">ديباجة دستور جمهورية المقرن</span> <button type="button" class="btn btn-outline" data-act="copyPreamble" data-ar="نسخ الديباجة" data-en="Copy Preamble">نسخ الديباجة</button>
+</div>
+<p class="preamble-text" id="preambleText"></p>
+</div>
+<div class="grid-2" id="articlesGrid"></div>
+<div class="lineage-drawer" id="lineageDrawer"></div>
+</div>
+</section>
+<section class="panel-section" id="mod2"><div class="wrap"><div class="section-header"><div><h2 data-ar="المعجم المدني-الدستوري النيلي (16 مفهوماً تأسيسياً)" data-en="The Living Nile Civic Lexicon (16 Core Concepts)">المعجم المدني-الدستوري النيلي (16 مفهوماً تأسيسياً)</h2>
+<p data-ar="مصفوفة تفاعلية تصل الفلسفة اليونانية بالجذر النيلي-الكوشي والجسر العربي-الإسلامي والمؤسسة السودانية الحديثة." data-en="Interactive matrix bridging Classical Greek philosophy, Nilotic-Kushite roots, Arab-Islamic rationalism, and modern Sudanese institutions.">مصفوفة تفاعلية تصل الفلسفة اليونانية بالجذر النيلي-الكوشي والجسر العربي-الإسلامي والمؤسسة السودانية الحديثة.</p>
+</div>
+</div>
+<div class="lexicon-controls"><input type="text" class="search-box" id="lexSearch" data-on-input="renderLexicon" data-ar-ph="ابحث في المعجم (مثال: Nomos، الماعت، Politeia، الفارابي)..." data-en-ph="Search lexicon (e.g., Nomos, Ma&#x27;at, Politeia, Mesoi)..." placeholder="ابحث في المعجم (مثال: Nomos، الماعت، Politeia، الفارابي)..."> <div class="filter-pills" id="lexFilters"></div>
+</div>
+<div class="lex-table-wrap"><table class="lex-table"><thead><tr><th data-ar="المصطلح اليوناني والإحالة" data-en="Classical Greek &amp; Citation">المصطلح اليوناني والإحالة</th> <th data-ar="الجذر النيلي-الكوشي" data-en="Nilotic-Kushite Root">الجذر النيلي-الكوشي</th> <th data-ar="الجسر العربي-الإسلامي" data-en="Arab-Islamic Bridge">الجسر العربي-الإسلامي</th> <th data-ar="المعنى السوداني والآلية المؤسسية" data-en="Sudanese Institution">المعنى السوداني والآلية المؤسسية</th></tr>
+</thead> <tbody id="lexTableBody"></tbody></table>
+</div>
+<div class="dual-drawer" id="lexDualDrawer"></div>
+</div>
+</section>
+<section class="panel-section" id="mod3"><div class="wrap"><div class="section-header"><div><h2 data-ar="مختبر الهوية الرقمية السيادية وبراهين المعرفة الصفرية (OID 61026)" data-en="Sovereign Digital Identity &amp; Zero-Knowledge Lab">مختبر الهوية الرقمية السيادية وبراهين المعرفة الصفرية (OID 61026)</h2>
+<p data-ar="محاكاة إصدار شهادات المواطنة (W3C VC) مع الفلتر التشفيري ضد التصنيف القبلي، وبوابة الهواتف البسيطة ⁦*61026#⁩." data-en="Simulate W3C Verifiable Credentials with anti-profiling ZKP Selective Disclosure plus offline 2G USSD (*61026#).">محاكاة إصدار شهادات المواطنة (W3C VC) مع الفلتر التشفيري ضد التصنيف القبلي، وبوابة الهواتف البسيطة ⁦*61026#⁩.</p>
+</div>
+</div><p class="sim-note" data-ar="محاكاة توضيحية للإفصاح الانتقائي وبوابة USSD: لا تشفير حقيقيًا ولا شهادة صادرة، ولا يُرسل ما تكتبه إلى أي جهة." data-en="An illustration of selective disclosure and the USSD gateway: no real cryptography, no credential is issued, and nothing you type is sent anywhere.">محاكاة توضيحية للإفصاح الانتقائي وبوابة USSD: لا تشفير حقيقيًا ولا شهادة صادرة، ولا يُرسل ما تكتبه إلى أي جهة.</p>
+<div class="grid-3"><div class="card"><span class="badge badge-teal" data-ar="1. ملف المواطن وسيناريو التحقق" data-en="1. Citizen Profile &amp; Scenario">1. ملف المواطن وسيناريو التحقق</span> <div class="form-grid"><div class="field"><label for="idName" data-ar="الاسم الكامل" data-en="Full Name">الاسم الكامل</label><input type="text" id="idName" value="آمنة التجاني / Amna El-Tigani" data-on-input="renderZkp"></div>
+<div class="field"><label for="idRegion" data-ar="الإقليم الفدرالي" data-en="Federal Region">الإقليم الفدرالي</label> <select id="idRegion" data-on-change="renderZkp"><option value="Darfur / دارفور">Darfur / دارفور</option><option value="Khartoum / الخرطوم">Khartoum / الخرطوم</option> <option value="Red Sea / البحر الأحمر">Red Sea / البحر الأحمر</option><option value="Gezira / الجزيرة" selected>Gezira / الجزيرة</option> <option value="Northern / الشمالية">Northern / الشمالية</option><option value="Kordofan / كردفان">Kordofan / كردفان</option> <option value="Blue Nile / النيل الأزرق">Blue Nile / النيل الأزرق</option></select></div>
+<div class="field"><label for="idLang" data-ar="التراث اللغوي" data-en="Language">التراث اللغوي</label> <select id="idLang" data-on-change="renderZkp"><option value="Arabic &amp; Nubian">Arabic &amp; Nubian / عربية ونوبية</option><option value="Arabic &amp; Beja">Arabic &amp; Beja / عربية وبجاوية</option> <option value="Arabic &amp; Fur">Arabic &amp; Fur / عربية وفوراوية</option><option value="Arabic">Arabic / عربية سودانية</option></select></div>
+<div class="field"><label for="idLand" data-ar="الأرض / التعاونية" data-en="Land / Co-op">الأرض / التعاونية</label> <select id="idLand" data-on-change="renderZkp"><option value="Hawakeer Title + Agro Co-op">Hawakeer Title + Agro Co-op</option><option value="Gezira Irrigated Scheme">Gezira Irrigated Scheme</option><option value="IDP Returnee Seed Grant">IDP Returnee Seed Grant</option></select></div>
+</div>
+<div><div data-ar="اختر سيناريو التحقق المؤسسي:" data-en="Select Verification Scenario:">اختر سيناريو التحقق المؤسسي:</div>
+<div class="scenario-pills" id="scenarioPills"></div>
+</div>
+</div>
+<div class="card-dark"><div><span class="badge badge-gold" data-ar="2. الشهادة التشفيرية وفلتر ZKP" data-en="2. W3C VC &amp; ZKP Filter">2. الشهادة التشفيرية وفلتر ZKP</span> <span class="badge badge-sim" data-ar="محاكاة" data-en="Simulation">محاكاة</span></div>
+<div class="zkp-grid" id="zkpFilterOutput"></div>
+<div><div data-ar="شهادة W3C وإيصال الموافقة:" data-en="W3C Verifiable Credential &amp; Consent Receipt:">شهادة W3C وإيصال الموافقة:</div>
+<pre class="code-block" id="vcJsonOutput"></pre></div>
+</div>
+<div class="phone-shell"><div class="phone-top"><span data-ar="محاكاة هاتف 2G" data-en="2G phone simulation">محاكاة هاتف 2G</span><span dir="ltr">USSD *61026#</span></div>
+<div class="phone-screen" id="ussdDisplay"></div>
+<div class="phone-keypad"><button type="button" class="key-btn" data-ussd="verify">1</button>
+<button type="button" class="key-btn" data-ussd="land">2</button>
+<button type="button" class="key-btn" data-ussd="credit">3</button>
+<button type="button" class="key-btn" data-ussd="consent">4</button>
+<button type="button" class="key-btn" data-ussd="home">0</button>
+<button type="button" class="key-btn" data-ussd="home">#</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="panel-section" id="mod4"><div class="wrap"><div class="section-header"><div><h2 data-ar="أطلس الاستمرارية النيلية والأرشيف الوطني اللامركزي" data-en="Nilotic Continuum &amp; Decentralized Archive Atlas">أطلس الاستمرارية النيلية والأرشيف الوطني اللامركزي</h2>
+<p data-ar="تدفق المعرفة من كرمة ونبتة ومروي إلى أثينا وعودتها عبر كلية غردون، مع المراكز الأرشيفية الأربعة خارج الخرطوم." data-en="Unbroken flow from Kerma, Napata, and Meroe to Athens and Khartoum, paired with 4 regional archive hubs.">تدفق المعرفة من كرمة ونبتة ومروي إلى أثينا وعودتها عبر كلية غردون، مع المراكز الأرشيفية الأربعة خارج الخرطوم.</p>
+</div>
+</div>
+<div class="timeline-bar" id="timelineBar"></div>
+<div class="card-dark" id="timelineDetail"></div>
+<div><h3 data-ar="المراكز الأرشيفية اللامركزية الأربعة (5% من صندوق الإعمار)" data-en="4 Decentralized Regional Archive Hubs (5% Reconstruction Fund)">المراكز الأرشيفية اللامركزية الأربعة (5% من صندوق الإعمار)</h3>
+<span class="badge badge-emerald" data-ar="مقترح: نسخ ثلاثي مشفّر (محلي، إقليمي، يونسكو)" data-en="Proposed: three-copy encrypted backup (local, regional, UNESCO)">مقترح: نسخ ثلاثي مشفّر (محلي، إقليمي، يونسكو)</span></div>
+<div class="grid-4" id="hubsGrid"></div>
+</div>
+</section>
+<section class="panel-section" id="mod5"><div class="wrap"><div class="section-header"><div><h2 data-ar="مختبر الدوائر الثلاث للتربية المدنية (Paideia) ومناعة الاستقطاب" data-en="Three-Circle Paideia &amp; Anti-Polarization Stress Lab">مختبر الدوائر الثلاث للتربية المدنية (Paideia) ومناعة الاستقطاب</h2>
+<p data-ar="حرّك مؤشرات المناهج الدراسية الثلاثة لاختبار مناعة المجتمع ضد الانغلاق الإثني، والاغتراب الثقافي، وخطاب الكراهية (Doxa)." data-en="Adjust the three curriculum sliders to stress-test societal immunity against nativism, alienation, and hate speech (Doxa).">حرّك مؤشرات المناهج الدراسية الثلاثة لاختبار مناعة المجتمع ضد الانغلاق الإثني، والاغتراب الثقافي، وخطاب الكراهية (Doxa).</p>
+</div>
+</div>
+<div class="grid-2"><div class="card"><div class="preset-row"><button type="button" class="preset-btn" data-preset="postwar" data-ar="حالة ما بعد الحرب" data-en="Post-War Recovery">حالة ما بعد الحرب</button>
+<button type="button" class="preset-btn" data-preset="stability" data-ar="الاستقرار المؤسسي" data-en="Institutional Stability">الاستقرار المؤسسي</button>
+<button type="button" class="preset-btn" data-preset="renaissance" data-ar="النهضة (Eudaimonia)" data-en="Renaissance">النهضة (Eudaimonia)</button>
+<button type="button" class="preset-btn" data-preset="balance" data-ar="موازنة آلية" data-en="Auto-Balance">موازنة آلية</button>
+</div>
+<div class="slider-card"><div class="slider-top"><label for="c1Range" data-ar="الدائرة 1: التاريخ السوداني-النيلي المتصل والتعددي" data-en="Circle 1: Pluralistic Nilotic-Sudanese History">الدائرة 1: التاريخ السوداني-النيلي المتصل والتعددي</label><span class="slider-val" id="c1Val">35%</span></div>
+<input type="range" id="c1Range" min="5" max="70" value="35" data-on-input="updatePaideia"></div>
+<div class="slider-card"><div class="slider-top"><label for="c2Range" data-ar="الدائرة 2: المنطق الإلزامي والتفكير النقدي ومنهج البيروني" data-en="Circle 2: Mandatory Logic &amp; Al-Biruni Method">الدائرة 2: المنطق الإلزامي والتفكير النقدي ومنهج البيروني</label><span class="slider-val" id="c2Val">35%</span></div>
+<input type="range" id="c2Range" min="5" max="70" value="35" data-on-input="updatePaideia"></div>
+<div class="slider-card"><div class="slider-top"><label for="c3Range" data-ar="الدائرة 3: الفلسفة السياسية المقارنة والمواطنة العالمية" data-en="Circle 3: Comparative Political Philosophy">الدائرة 3: الفلسفة السياسية المقارنة والمواطنة العالمية</label><span class="slider-val" id="c3Val">30%</span></div>
+<input type="range" id="c3Range" min="5" max="70" value="30" data-on-input="updatePaideia"></div>
+</div>
+<div class="card-dark"><div><span class="badge badge-gold" data-ar="مقياس المناعة المدنية (محاكاة)" data-en="Civic immunity gauge (simulator)">مقياس المناعة المدنية (محاكاة)</span> <span id="overallImmunity">84%</span></div>
+<div class="meter-row"><div class="meter-head"><span data-ar="1. المناعة ضد الانغلاق العرقي والشوفينية" data-en="1. Resistance to Reactionary Nativism">1. المناعة ضد الانغلاق العرقي والشوفينية</span><span id="mNativismVal">85%</span></div>
+<div class="meter-bar"><div class="meter-fill" id="mNativismBar"></div>
+</div>
+</div>
+<div class="meter-row"><div class="meter-head"><span data-ar="2. المناعة ضد الاغتراب الثقافي" data-en="2. Resistance to Cultural Alienation">2. المناعة ضد الاغتراب الثقافي</span><span id="mAlienationVal">79%</span></div>
+<div class="meter-bar"><div class="meter-fill" id="mAlienationBar"></div>
+</div>
+</div>
+<div class="meter-row"><div class="meter-head"><span data-ar="3. المناعة ضد خطاب الكراهية (Doxa)" data-en="3. Resistance to Hate Speech (Doxa)">3. المناعة ضد خطاب الكراهية (Doxa)</span><span id="mDoxaVal">87%</span></div>
+<div class="meter-bar"><div class="meter-fill" id="mDoxaBar"></div>
+</div>
+</div>
+<div id="paideiaDiag" class="diag-box diag-ok"></div>
+</div>
+</div>
+</div>
+</section>
+<section class="panel-section" id="mod6"><div class="wrap"><div class="section-header"><div><h2 data-ar="جسر الهوية السيادية إلى الإنتاج والمواطنة الفاعلة" data-en="From Sovereign ID to Production &amp; Active Citizenship">جسر الهوية السيادية إلى الإنتاج والمواطنة الفاعلة</h2>
+<p data-ar="اربط شهادة المواطنة (OID 61026) بسلاسل الإنتاج الثلاث — السكر، القمح، الزيوت — وولّد خطتك التنفيذية لأول ٩٠ يومًا." data-en="Link your Citizen Credential (OID 61026) to sugar, wheat, and oils, and generate your 90-day execution plan.">اربط شهادة المواطنة (OID 61026) بسلاسل الإنتاج الثلاث — السكر، القمح، الزيوت — وولّد خطتك التنفيذية لأول ٩٠ يومًا.</p>
+</div>
+</div>
+<div class="pipeline"><div class="pipe-step"><div class="n" data-ar="١" data-en="1">١</div>
+<h4 aria-level="3" data-ar="سجّل" data-en="Register">سجّل</h4>
+<p data-ar="شهادة مواطنة سيادية رقمياً أو عبر ⁦*61026#⁩." data-en="Sovereign credential online or via *61026#.">شهادة مواطنة سيادية رقمياً أو عبر ⁦*61026#⁩.</p>
+<span class="oid">OID 61026.1</span></div>
+<div class="pipe-step"><div class="n" data-ar="٢" data-en="2">٢</div>
+<h4 aria-level="3" data-ar="أثبت" data-en="Prove">أثبت</h4>
+<p data-ar="برهان معرفة صفرية يحجب القبيلة والدين." data-en="ZKP proof with tribe &amp; religion redacted.">برهان معرفة صفرية يحجب القبيلة والدين.</p>
+<span class="oid">BBS+ ZKP</span></div>
+<div class="pipe-step"><div class="n" data-ar="٣" data-en="3">٣</div>
+<h4 aria-level="3" data-ar="أنتج" data-en="Produce">أنتج</h4>
+<p data-ar="أرض موثقة (حواكير/GIS) + تمويل عبر الخزانة الموحدة." data-en="Registered land + direct STA production finance.">أرض موثقة (حواكير/GIS) + تمويل عبر الخزانة الموحدة.</p>
+<span class="oid">STA + 61026.2</span></div>
+<div class="pipe-step"><div class="n" data-ar="٤" data-en="4">٤</div>
+<h4 aria-level="3" data-ar="شارِك" data-en="Participate">شارِك</h4>
+<p data-ar="تصويت مؤمّن وعضوية في التعاونية ومجلس الإنتاج." data-en="Verified voting &amp; co-op council membership.">تصويت مؤمّن وعضوية في التعاونية ومجلس الإنتاج.</p>
+<span class="oid">61026.4</span></div>
+</div>
+<div class="grid-3"><div class="tri-card"><div class="tri-head"><h4 aria-level="3" data-ar="مثلث السكر" data-en="Sugar Triangle">مثلث السكر</h4>
+<div class="slog" data-ar="قصب + مجمعات + تعبئة محلية" data-en="Cane + complexes + local packing">قصب + مجمعات + تعبئة محلية</div>
+</div>
+<div class="tri-body"><div class="row"><span data-ar="الأرض الموثقة" data-en="Land">الأرض الموثقة</span><b>OID 61026.2</b></div>
+<div class="row"><span data-ar="الهدف" data-en="Target">الهدف</span><b data-ar="اكتفاء ذاتي كامل" data-en="Full self-sufficiency">اكتفاء ذاتي كامل</b></div>
+<button type="button" class="tri-link" data-bridge="sugar" data-ar="ولّد خطة السكر" data-en="Generate sugar plan">ولّد خطة السكر</button>
+</div>
+</div>
+<div class="tri-card"><div class="tri-head"><h4 aria-level="3" data-ar="مثلث القمح" data-en="Wheat Triangle">مثلث القمح</h4>
+<div class="slog" data-ar="بذرة + ري + طحن محلي" data-en="Seed + irrigation + local milling">بذرة + ري + طحن محلي</div>
+</div>
+<div class="tri-body"><div class="row"><span data-ar="الأرض الموثقة" data-en="Land">الأرض الموثقة</span><b data-ar="الجزيرة / GIS" data-en="Gezira / GIS">الجزيرة / GIS</b></div>
+<div class="row"><span data-ar="الهدف" data-en="Target">الهدف</span><b data-ar="سدّ ٨٥٪ من الفجوة" data-en="Close 85% gap">سدّ ٨٥٪ من الفجوة</b></div>
+<button type="button" class="tri-link" data-bridge="wheat" data-ar="ولّد خطة القمح" data-en="Generate wheat plan">ولّد خطة القمح</button>
+</div>
+</div>
+<div class="tri-card"><div class="tri-head"><h4 aria-level="3" data-ar="مثلث الزيوت" data-en="Oils Triangle">مثلث الزيوت</h4>
+<div class="slog" data-ar="سمسم + معصرة + علامة محلية" data-en="Sesame + village press + brand">سمسم + معصرة + علامة محلية</div>
+</div>
+<div class="tri-body"><div class="row"><span data-ar="الأرض الموثقة" data-en="Land">الأرض الموثقة</span><b data-ar="حيازات رقمية" data-en="Digital titles">حيازات رقمية</b></div>
+<div class="row"><span data-ar="الهدف" data-en="Target">الهدف</span><b data-ar="٧٥٪ تعبئة محلية" data-en="75% local packing">٧٥٪ تعبئة محلية</b></div>
+<button type="button" class="tri-link" data-bridge="oils" data-ar="ولّد خطة الزيوت" data-en="Generate oils plan">ولّد خطة الزيوت</button>
+</div>
+</div>
+</div>
+<div class="card"><div><span class="badge badge-gold" data-ar="مولّد خطة التنفيذ التسعينية (فكّر · خطّط · نفّذ)" data-en="90-Day Action Plan Generator">مولّد خطة التنفيذ التسعينية (فكّر · خطّط · نفّذ)</span> <span>OID 61026 · STA · ZKP</span></div>
+<div class="plan-controls"><div class="field"><label for="planRegion" data-ar="الإقليم الفدرالي" data-en="Federal Region">الإقليم الفدرالي</label> <select id="planRegion" data-on-change="renderPlan"><option value="Gezira / الجزيرة">Gezira / الجزيرة</option><option value="Darfur / دارفور">Darfur / دارفور</option><option value="Kordofan / كردفان">Kordofan / كردفان</option> <option value="Khartoum / الخرطوم">Khartoum / الخرطوم</option><option value="Red Sea / البحر الأحمر">Red Sea / البحر الأحمر</option><option value="Northern / الشمالية">Northern / الشمالية</option><option value="Blue Nile / النيل الأزرق">Blue Nile / النيل الأزرق</option></select></div>
+<div class="field"><label for="planProduct" data-ar="سلسلة الإنتاج" data-en="Production Chain">سلسلة الإنتاج</label> <select id="planProduct" data-on-change="renderPlan"><option value="sugar" data-ar="السكر" data-en="Sugar">السكر</option><option value="wheat" data-ar="القمح" data-en="Wheat">القمح</option><option value="oils" data-ar="الزيوت" data-en="Oils">الزيوت</option></select></div>
+<div class="field"><label for="planRole" data-ar="دورك في الحلقة" data-en="Your Role">دورك في الحلقة</label> <select id="planRole" data-on-change="renderPlan"><option value="producer" data-ar="منتج / فلاح" data-en="Producer / Farmer">منتج / فلاح</option><option value="youth" data-ar="شاب / خريج" data-en="Youth / Graduate">شاب / خريج</option> <option value="diaspora" data-ar="مغترب / مستثمر" data-en="Diaspora / Investor">مغترب / مستثمر</option><option value="teacher" data-ar="معلم / قيادة مجتمع" data-en="Teacher / Community Lead">معلم / قيادة مجتمع</option></select></div>
+<button type="button" class="btn btn-gold" data-act="renderPlan" data-ar="ولّد الخطة" data-en="Generate">ولّد الخطة</button>
+</div>
+<div class="plan-out" id="planOut"></div>
+</div>
+</div>
+</section>
+</div>
+<div id="pg-nus" class="page">
+<section class="nus-hero"><div class="nus-wrap"><h1 data-ar="المعمارية السيادية النيلية: من الإرث الحضاري إلى الإنتاج والبحث والابتكار" data-en="The Nile United States (NUS) Sovereign Architecture: Legacy to Production, Energy, Red Sea &amp; R&amp;I">المعمارية السيادية النيلية: من الإرث الحضاري إلى الإنتاج والبحث والابتكار</h1>
+<p data-ar="ترجمة فلسفية–اقتصادية لمبدأ «الوحدة في التنوع» (أرسطو 1261a): تكامل سلة الغذاء النيلية مع الطاقة النظيفة والذهب الموثّق وموانئ البحر الأحمر (بورتسودان وسواكن) عبر سبعة أقاليم فدرالية وخمس مبادرات بحث وابتكار قابلة للقياس والتتبع." data-en="Operationalizing Aristotelian Unity in Plurality (Politics 1261a): uniting Sudan&#x27;s Nile Breadbasket, Clean Energy &amp; Traceable Gold, and Red Sea Gateways (Port Sudan &amp; Suakin) across 7 cooperative federal regions through five trackable Research &amp; Innovation (R&amp;I) initiatives.">ترجمة فلسفية–اقتصادية لمبدأ «الوحدة في التنوع» (أرسطو 1261a): تكامل سلة الغذاء النيلية مع الطاقة النظيفة والذهب الموثّق وموانئ البحر الأحمر (بورتسودان وسواكن) عبر سبعة أقاليم فدرالية وخمس مبادرات بحث وابتكار قابلة للقياس والتتبع.</p>
+<div class="nus-gauges"><div class="nus-gauge"><div class="g-l" data-ar="تقدّم مبادرات البحث والابتكار الخمس" data-en="5 R&amp;I Initiatives Milestone Progress">تقدّم مبادرات البحث والابتكار الخمس</div>
+<div class="g-v" id="nusRiPct">0%</div>
+<div class="bar"><i id="nusRiBar"></i></div>
+</div>
+<div class="nus-gauge"><div class="g-l" data-ar="مؤشر جاهزية الممرات الوطنية" data-en="National Corridor Readiness Index">مؤشر جاهزية الممرات الوطنية</div>
+<div class="g-v" id="nusCorridorPct">45%</div>
+<div class="bar"><i id="nusCorridorBar"></i></div>
+</div>
+<div class="nus-gauge"><div class="g-l" data-ar="المعالم المنجزة عبر المبادرات" data-en="Completed R&amp;I Milestones">المعالم المنجزة عبر المبادرات</div>
+<div class="g-v" id="nusMsCount">0/15</div>
+<div class="bar"><i id="nusMsBar"></i></div>
+</div>
+</div>
+</div>
+</section>
+<section class="nus-section"><div class="nus-wrap"><div class="nus-sec-head"><div><h2 data-ar="الجذور الحضارية والممرات الوطنية المتكاملة (NUS)" data-en="Civilizational Legacy &amp; Integrated Domestic Corridors (NUS)">الجذور الحضارية والممرات الوطنية المتكاملة (NUS)</h2>
+<p data-ar="من كوش والنوبة المسيحية وسلطنتي الفونج والفور وثغر سواكن وكلية غردون إلى شبكة إنتاج وطاقة وموانئ سيادية تحقّق الازدهار المشترك (Eudaimonia)." data-en="From Kush, Christian Nubia, Funj &amp; Fur, Suakin, and Gordon College Khartoum to a sovereign production, clean energy, and maritime corridor delivering national Eudaimonia.">من كوش والنوبة المسيحية وسلطنتي الفونج والفور وثغر سواكن وكلية غردون إلى شبكة إنتاج وطاقة وموانئ سيادية تحقّق الازدهار المشترك (Eudaimonia).</p>
+</div>
+</div>
+<div class="nus-legacy-strip"><div class="nus-legacy-card"><h4 aria-level="3" data-ar="١. كوش: كرمة · نبتة · مروي" data-en="1. Kush: Kerma · Napata · Meroe">١. كوش: كرمة · نبتة · مروي</h4>
+<p data-ar="تاريخ النيلين والماعت والحديد والذهب والحوكمة المائية المبكرة التي أسست للعدالة البنيوية." data-en="Nilotic continuity of Ma&#x27;at, metallurgy, gold craftsmanship, and early hydraulic governance.">تاريخ النيلين والماعت والحديد والذهب والحوكمة المائية المبكرة التي أسست للعدالة البنيوية.</p>
+</div>
+<div class="nus-legacy-card"><h4 aria-level="3" data-ar="٢. النوبة المسيحية وسلطنتا الفونج والفور" data-en="2. Christian Nubia, Funj &amp; Fur">٢. النوبة المسيحية وسلطنتا الفونج والفور</h4>
+<p data-ar="معاهدة البقط والمخطوطات ونظام الحواكير والتعايش الحضاري عبر أقاليم السودان السبعة." data-en="Historic Baqt continuity, manuscripts, and Hawakeer plural land governance across Sudan&#x27;s regions.">معاهدة البقط والمخطوطات ونظام الحواكير والتعايش الحضاري عبر أقاليم السودان السبعة.</p>
+</div>
+<div class="nus-legacy-card"><h4 aria-level="3" data-ar="٣. ثغر سواكن وكلية غردون بالخرطوم" data-en="3. Suakin &amp; Gordon College Khartoum">٣. ثغر سواكن وكلية غردون بالخرطوم</h4>
+<p data-ar="ميناء البحر الأحمر التاريخي ومركز تعريب الفلسفة السياسية والدستورية في القرن العشرين." data-en="Historic Red Sea maritime gateway and Khartoum&#x27;s pioneering translation of classical political philosophy.">ميناء البحر الأحمر التاريخي ومركز تعريب الفلسفة السياسية والدستورية في القرن العشرين.</p>
+</div>
+</div>
+<div class="nus-corridor-grid" id="nusCorridorGrid"></div>
+<div class="nus-sec-head"><div><h2 data-ar="متتبّع مبادرات البحث والابتكار الخمس (⁦5 R&amp;I Initiatives⁩)" data-en="Five Research &amp; Innovation (R&amp;I) Initiative Trackers">متتبّع مبادرات البحث والابتكار الخمس (⁦5 R&amp;I Initiatives⁩)</h2>
+<p data-ar="انقر على المعالم التنفيذية داخل كل مبادرة لتحديث مؤشرات الجاهزية الإقليمية، أو صفِّ المبادرات حسب النطاق." data-en="Toggle execution milestones inside each initiative to update corridor readiness gauges, or filter initiatives by scope.">انقر على المعالم التنفيذية داخل كل مبادرة لتحديث مؤشرات الجاهزية الإقليمية، أو صفِّ المبادرات حسب النطاق.</p>
+</div>
+<button type="button" class="nus-btn" data-act="exportNusTxt" data-ar="تصدير مصفوفة NUS (.txt)" data-en="Export NUS Matrix (.txt)">تصدير مصفوفة NUS (.txt)</button>
+</div>
+<p class="sim-note" data-ar="المؤشرات أداة تخطيط: العلامات المبدئية مثال من المؤلف وليست إنجازات متحققة. تُحفظ تغييراتك في هذا المتصفح فقط." data-en="The gauges are a planning tool: the starting ticks are the author’s example, not completed work. Your changes stay in this browser.">المؤشرات أداة تخطيط: العلامات المبدئية مثال من المؤلف وليست إنجازات متحققة. تُحفظ تغييراتك في هذا المتصفح فقط.</p>
+<div class="nus-ri-controls"><div class="nus-filter-pills" id="nusFilterPills"></div><div class="actions"><button type="button" class="link-btn" id="nusReset" data-ar="ابدأ من الصفر" data-en="Clear all ticks">ابدأ من الصفر</button><button type="button" class="link-btn" id="nusRestore" data-ar="أعد مثال المؤلف" data-en="Restore the example">أعد مثال المؤلف</button></div></div>
+<div class="nus-ri-grid" id="nusRiGrid"></div>
+<div class="nus-synergy-bar"><div><h4 aria-level="3" data-ar="الجسر المباشر نحو منصة sudan369 الحية" data-en="Direct Bridge to the Live sudan369 Digital Platform">الجسر المباشر نحو منصة sudan369 الحية</h4>
+<p data-ar="تندمج هذه المبادرات الخمس مباشرة مع مصفوفة الأيام الـ٥٠٠ وحملة «سودان تُنتِج» ومختبر الهوية السيادية OID 1.3.6.1.4.1.61026 في منصة موحدة ثنائية اللغة." data-en="These five initiatives synchronize directly with the 500-Day Command Hub, Sudan Produces, and Sovereign Identity OID 1.3.6.1.4.1.61026 in one bilingual platform.">تندمج هذه المبادرات الخمس مباشرة مع مصفوفة الأيام الـ٥٠٠ وحملة «سودان تُنتِج» ومختبر الهوية السيادية OID 1.3.6.1.4.1.61026 في منصة موحدة ثنائية اللغة.</p>
+</div>
+<div><button type="button" class="nus-btn" data-go="os" data-ar="قيادة الـ٥٠٠ يوم" data-en="500-Day Command">قيادة الـ٥٠٠ يوم</button>
+<button type="button" class="nus-btn" data-go="studio" data-ar="مختبر OID 61026" data-en="OID 61026 Studio">مختبر OID 61026</button>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+<footer class="titleblock">
+<div class="wrap titleblock-grid">
+<div><span class="tb-key" data-ar="المشروع" data-en="Project">المشروع</span><b data-ar="الدولة الفاضلة: جمهورية النيل المتحدة" data-en="The Virtuous State: the Nile United States">الدولة الفاضلة: جمهورية النيل المتحدة</b></div>
+<div><span class="tb-key" data-ar="المؤلف" data-en="Author">المؤلف</span><b data-ar="د. محمد الفاضل" data-en="Dr. Mohamed El Fadil">د. محمد الفاضل</b></div>
+<div><span class="tb-key" data-ar="المعرّف" data-en="Identifier">المعرّف</span><b dir="ltr">OID 1.3.6.1.4.1.61026</b></div>
+<div class="tb-wide"><p data-ar="مشروع بحثي مستقل، وليس موقعًا حكوميًا ولا يمثل أي جهة رسمية. محاكيات الهوية و USSD والمؤشرات أدوات توضيحية. الكتب والوسائط © المؤلف، جميع الحقوق محفوظة." data-en="An independent scholarly project. It is not a government website and speaks for no official body. The identity, USSD and gauge simulators are illustrations. Books and media © the author, all rights reserved.">مشروع بحثي مستقل، وليس موقعًا حكوميًا ولا يمثل أي جهة رسمية. محاكيات الهوية و USSD والمؤشرات أدوات توضيحية. الكتب والوسائط © المؤلف، جميع الحقوق محفوظة.</p></div>
+<div class="tb-links"><a href="?view=about" data-go="about" data-ar="عن المنصة والخصوصية وإمكانية الوصول" data-en="About, privacy and accessibility">عن المنصة والخصوصية وإمكانية الوصول</a><a href="https://sites.google.com/view/sudan369/full-page-embed" target="_blank" rel="noopener" data-ar="صفحة Google Sites" data-en="Google Sites page">صفحة Google Sites</a><a href="https://github.com/Fadil369/sudan" target="_blank" rel="noopener" data-ar="الشيفرة على GitHub" data-en="Source on GitHub">الشيفرة على GitHub</a><button type="button" class="link-btn" data-act="openPublish" data-ar="انشر في Google Sites" data-en="Publish to Google Sites">انشر في Google Sites</button></div>
+</div>
+</footer>
+
+<div id="player" class="player" hidden>
+<button type="button" id="playerToggle" class="pp" data-ar-label="تشغيل أو إيقاف" data-en-label="Play or pause" aria-label="تشغيل أو إيقاف"></button>
+<div class="player-text"><b id="playerTitle"></b><span id="playerChapter"></span></div>
+<div class="player-controls" dir="ltr">
+<button type="button" id="playerBack" data-ar-label="ارجع ١٥ ثانية" data-en-label="Back 15 seconds" aria-label="ارجع ١٥ ثانية">−15</button>
+<button type="button" id="playerFwd" data-ar-label="تقدّم ٣٠ ثانية" data-en-label="Forward 30 seconds" aria-label="تقدّم ٣٠ ثانية">+30</button>
+<input type="range" id="playerSeek" min="0" max="100" value="0" data-ar-label="موضع التشغيل" data-en-label="Playback position" aria-label="موضع التشغيل">
+<span id="playerTime"></span>
+<select id="playerRate" data-ar-label="سرعة التشغيل" data-en-label="Playback speed" aria-label="سرعة التشغيل"><option value="1">1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option><option value="2">2×</option></select>
+<button type="button" id="playerClose" data-ar-label="أغلق المشغّل" data-en-label="Close player" aria-label="أغلق المشغّل">✕</button>
+</div>
+</div>
+<audio id="audio" preload="none"></audio>
+
+<dialog id="searchDialog" class="sheet-dialog search-dialog" aria-labelledby="searchHeading">
+<div class="dialog-body">
+<div class="dialog-head"><h2 id="searchHeading" data-ar="ابحث في المنصة والكتابين" data-en="Search the platform and both books">ابحث في المنصة والكتابين</h2><button type="button" class="link-btn" data-close data-ar="أغلق" data-en="Close">أغلق</button></div>
+<input type="search" id="searchInput" autocomplete="off" data-ar-ph="مثال: الطبقة الوسطى، Nomos، الخزانة" data-en-ph="Try: middle class, Nomos, treasury" placeholder="مثال: الطبقة الوسطى، Nomos، الخزانة" data-ar-label="كلمات البحث" data-en-label="Search terms" aria-label="كلمات البحث">
+<p id="searchNote" role="status"></p>
+<ol id="searchResults"></ol>
+</div>
+</dialog>
+
+<dialog id="exportDialog" class="sheet-dialog" aria-labelledby="exportTitle">
+<div class="dialog-body">
+<div class="dialog-head"><h2 id="exportTitle"></h2><button type="button" class="link-btn" data-close data-ar="أغلق" data-en="Close">أغلق</button></div>
+<textarea id="exportText" readonly rows="14" dir="auto" aria-labelledby="exportTitle"></textarea>
+<div class="actions"><button type="button" class="btn btn-primary" data-act="copyExport" data-ar="انسخ النص" data-en="Copy text">انسخ النص</button><button type="button" class="btn btn-outline" data-act="downloadExport" data-ar="نزّل ملفًا نصيًا" data-en="Download .txt">نزّل ملفًا نصيًا</button></div>
+</div>
+</dialog>
+
+<dialog id="publishDialog" class="sheet-dialog" aria-labelledby="publishHeading">
+<div class="dialog-body">
+<div class="dialog-head"><h2 id="publishHeading" data-ar="النشر في Google Sites" data-en="Publish to Google Sites">النشر في Google Sites</h2><button type="button" class="link-btn" data-close data-ar="أغلق" data-en="Close">أغلق</button></div>
+<p data-ar="في محرر Google Sites: إدراج، ثم تضمين، ثم «بواسطة عنوان URL». الصق أحد الروابط أدناه واختر تضمين الصفحة كاملة. أبقِ اسم الصفحة full-page-embed لأن الكتاب المطبوع يشير إليه." data-en="In the Google Sites editor choose Insert, Embed, By URL. Paste one of the links below and embed the whole page. Keep the page name full-page-embed, because the printed book points to it.">في محرر Google Sites: إدراج، ثم تضمين، ثم «بواسطة عنوان URL». الصق أحد الروابط أدناه واختر تضمين الصفحة كاملة. أبقِ اسم الصفحة full-page-embed لأن الكتاب المطبوع يشير إليه.</p>
+<div class="field"><label for="publishBase" data-ar="عنوان الموقع" data-en="Site address">عنوان الموقع</label><input type="url" id="publishBase" dir="ltr"></div>
+<ul id="publishList" class="publish-list"></ul>
+<div class="field"><label for="publishForm" data-ar="اختياري: رابط نموذج Google لجدار العهد" data-en="Optional: a Google Form link for the pledge wall">اختياري: رابط نموذج Google لجدار العهد</label><div class="inline"><input type="url" id="publishForm" dir="ltr" placeholder="https://docs.google.com/forms/…"><button type="button" class="btn btn-outline" data-act="applyForm" data-ar="اربط النموذج" data-en="Link form">اربط النموذج</button></div>
+<small data-ar="للربط الدائم أضف إلى رابط التضمين: &amp;gform= ثم رابط النموذج مرمّزًا." data-en="To keep it linked, add &amp;gform= followed by the encoded form link to the embed address.">للربط الدائم أضف إلى رابط التضمين: &amp;gform= ثم رابط النموذج مرمّزًا.</small></div>
+</div>
+</dialog>
+
+<button type="button" class="gs-pill" data-act="showBar" data-ar="أظهر القائمة" data-en="Show menu">أظهر القائمة</button>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<div id="printSheet" class="prose"></div>
+</body>
+</html>
