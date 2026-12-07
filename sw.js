@@ -7,6 +7,7 @@ const SHELL = [
   'index.html', 'manifest.webmanifest', 'assets/css/fonts.css', 'assets/css/app.css',
   'assets/js/app.js', 'assets/js/core.js', 'assets/js/router.js', 'assets/js/command.js', 'assets/js/production.js',
   'assets/js/studio.js', 'assets/js/nus.js', 'assets/js/library.js', 'assets/js/media.js', 'assets/js/overview.js', 'assets/js/search.js', 'assets/js/platform.js', 'assets/js/calc.js', 'assets/js/model-eval.js',
+  'assets/js/gate.js', 'assets/js/gate-unlock.js', 'assets/js/gate-crypto.js', 'assets/js/doc-render.js', 'assets/js/md-html.js',
   'assets/data/platform.js', 'assets/data/media.js', 'assets/data/services.js', 'assets/data/plan.js', 'assets/data/ministries.js', 'assets/data/ideas.js',
   'assets/img/favicon.svg', 'assets/img/icon-192.png', 'assets/img/cover-ar.webp', 'assets/img/cover-en.webp', 'media/film-poster.webp',
 ];
