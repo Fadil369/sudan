@@ -954,3 +954,36 @@ dialog::backdrop { overflow: hidden; overscroll-behavior: contain; }
 .gate-doc .table-scroll:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
 .gate-doc .prose table { min-width: 34rem; }
 @media print { .gate-form, .gate [data-gate-forget], .gate [data-gate-retry] { display: none; } }
+
+/* Sovereign Corridor Atlas & 3D Fly-Through (#pg-nus) */
+.nus-atlas { margin-block: 1.4rem 1.8rem; padding: 1.2rem; background: var(--sheet); border: 1.5px solid var(--ink); border-radius: var(--r); content-visibility: auto; contain-intrinsic-size: auto none auto 520px; }
+.nus-atlas-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 1rem; margin-bottom: .9rem; }
+.nus-atlas-head > div { max-width: 70ch; }
+.nus-atlas-head h3 { margin: 0 0 .3rem; font-family: var(--display); font-size: 1.32rem; }
+.nus-atlas-head p { margin: 0; font-size: .92rem; color: var(--ink-2); }
+.nus-atlas-downloads { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; }
+.nus-tour-bar { display: flex; flex-wrap: wrap; gap: .45rem; margin-bottom: .7rem; }
+.nus-layer-bar { display: flex; flex-wrap: wrap; gap: .45rem; margin-bottom: .9rem; }
+.nus-layer-bar .chip.active { background: var(--ink); border-color: var(--ink); color: var(--on-ink); }
+.nus-map-frame { position: relative; min-height: 440px; border: 1px solid var(--line); border-radius: var(--r); background: var(--paper); overflow: hidden; }
+.nus-map-frame.leaflet-container { font-family: var(--ui); direction: ltr; }
+.nus-atlas-fallback { padding: .9rem 1rem; display: grid; gap: .75rem; }
+.nus-atlas-fallback .fine { margin: 0; }
+.nus-atlas-svg { width: 100%; height: auto; max-height: 420px; display: block; background: color-mix(in srgb, var(--paper) 75%, var(--sheet)); border: 1px solid var(--line); border-radius: var(--r); }
+.nus-atlas-svg [tabindex] { cursor: pointer; }
+.nus-atlas-svg [tabindex]:focus-visible { outline: 2px solid var(--red); }
+.nus-svg-label { fill: var(--ink); font-size: 11px; font-weight: 600; paint-order: stroke; stroke: var(--paper); stroke-width: 3px; stroke-linejoin: round; pointer-events: none; }
+.nus-atlas-detail { padding: .85rem 1rem; background: var(--sheet); border: 1px solid var(--line); border-radius: var(--r); }
+.vs-leaflet-popup-wrap .leaflet-popup-content-wrapper { background: var(--sheet); color: var(--ink); border: 1px solid var(--line); border-radius: var(--r); box-shadow: 0 8px 24px rgb(16 36 63 / 0.18); }
+.vs-leaflet-popup-wrap .leaflet-popup-tip { background: var(--sheet); }
+.vs-leaflet-popup-wrap .leaflet-popup-content { margin: .75rem .9rem; font-family: var(--ui); font-size: .88rem; line-height: 1.45; }
+.vs-leaflet-popup { display: grid; gap: .25rem; min-width: 190px; }
+.vs-popup-badge { display: inline-block; justify-self: start; font-size: .72rem; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; padding: .1rem .5rem; border: 1px solid var(--water); border-radius: 99px; color: var(--water); margin-bottom: .15rem; }
+.vs-popup-title { font-weight: 700; font-size: .96rem; color: var(--ink); }
+.vs-popup-meta { font-size: .84rem; color: var(--ink-2); }
+.vs-popup-link { display: inline-block; margin-top: .35rem; font-size: .84rem; font-weight: 600; color: var(--blue); }
+@media (max-width: 640px) {
+  .nus-atlas { padding: .9rem; }
+  .nus-map-frame { min-height: 360px; }
+}
+

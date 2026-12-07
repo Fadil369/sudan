@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Sudan 3D Investor Fly-Through — fadil369.github.io/sudan</name>
+    <description><![CDATA[
+      <div style="font-family: Arial, sans-serif; max-width: 340px;">
+        <h3 style="margin: 0 0 6px 0; color: #0f172a;">Sudan Strategic &amp; Digital Briefing</h3>
+        <p style="margin: 0 0 8px 0; color: #334155;">Interactive 3D corridor fly-through, gateway hubs, and phased deployment thesis.</p>
+        <a href="https://fadil369.github.io/sudan/?view=nus" target="_blank" style="color: #0284c7; font-weight: bold;">Open fadil369.github.io/sudan →</a>
+      </div>
+    ]]></description>
+
+    <!-- Styles -->
+    <Style id="hubPinStyle">
+      <IconStyle>
+        <color>ff00e5ff</color>
+        <scale>1.25</scale>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/paddle/blu-circle.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <color>ffffffff</color>
+        <scale>1.05</scale>
+      </LabelStyle>
+      <BalloonStyle>
+        <bgColor>ff111827</bgColor>
+        <textColor>ffffffff</textColor>
+        <text><![CDATA[
+          <div style="font-family: Arial, sans-serif; width: 320px; line-height: 1.45;">
+            <div style="font-size: 11px; letter-spacing: 1px; color: #38bdf8; text-transform: uppercase;">$[description]</div>
+          </div>
+        ]]></text>
+      </BalloonStyle>
+    </Style>
+
+    <Style id="corridorLineStyle">
+      <LineStyle>
+        <color>ff00e5ff</color>
+        <width>4.5</width>
+      </LineStyle>
+    </Style>
+
+    <Style id="secondaryCorridorStyle">
+      <LineStyle>
+        <color>ff0bbef5</color>
+        <width>3.5</width>
+      </LineStyle>
+    </Style>
+
+    <Style id="phase1ZoneStyle">
+      <LineStyle>
+        <color>ff00e5ff</color>
+        <width>2.5</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>5500e5ff</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+
+    <!-- Slide 1: Macro Thesis & Regional Gateway -->
+    <Placemark id="slide_01_macro">
+      <name>01 | Macro Thesis &amp; Regional Corridor</name>
+      <styleUrl>#hubPinStyle</styleUrl>
+      <description><![CDATA[
+        <h3 style="margin:0 0 6px 0; color:#f8fafc;">Red Sea to Nile Connectivity</h3>
+        <p style="margin:0 0 8px 0; color:#cbd5e1;">Bridging regional logistics, digital infrastructure, and high-growth service demand across Sudan and neighboring markets.</p>
+        <table style="width:100%; border-collapse:collapse; font-size:12px; margin-bottom:8px;">
+          <tr><td style="padding:3px 0; color:#94a3b8;">Briefing Hub</td><td style="padding:3px 0; text-align:right; color:#38bdf8;">fadil369.github.io/sudan</td></tr>
+          <tr><td style="padding:3px 0; color:#94a3b8;">Core Corridors</td><td style="padding:3px 0; text-align:right; color:#f8fafc;">Port Sudan • Khartoum • GCC</td></tr>
+          <tr><td style="padding:3px 0; color:#94a3b8;">Mode</td><td style="padding:3px 0; text-align:right; color:#f8fafc;">3D Fly-Through Pitch</td></tr>
+        </table>
+        <a href="https://fadil369.github.io/sudan/?view=nus" target="_blank" style="color:#38bdf8;">View Full Brief on GitHub Pages →</a>
+      ]]></description>
+      <Camera>
+        <longitude>34.5000</longitude>
+        <latitude>16.2000</latitude>
+        <altitude>2450000</altitude>
+        <heading>12</heading>
+        <tilt>18</tilt>
+        <roll>0</roll>
+        <altitudeMode>absolute</altitudeMode>
+      </Camera>
+      <Point>
+        <altitudeMode>relativeToGround</altitudeMode>
+        <coordinates>34.5000,16.2000,0</coordinates>
+      </Point>
+    </Placemark>
+
+    <!-- Slide 2: Port Sudan Maritime Gateway -->
+    <Placemark id="slide_02_port_sudan">
+      <name>02 | Port Sudan — Maritime &amp; Trade Gateway</name>
+      <styleUrl>#hubPinStyle</styleUrl>
+      <description><![CDATA[
+        <h3 style="margin:0 0 6px 0; color:#f8fafc;">Port Sudan Red Sea Anchor</h3>
+        <p style="margin:0 0 8px 0; color:#cbd5e1;">Primary maritime entry point connecting Red Sea shipping lanes to inland distribution and regional supply chains.</p>
+        <ul style="margin:0 0 8px 0; padding-left:16px; color:#e2e8f0; font-size:12px;">
+          <li>Strategic maritime throughput &amp; staging node</li>
+          <li>Direct link to inland highway &amp; rail corridors</li>
+          <li>Cross-border access toward Gulf &amp; Red Sea trade</li>
+        </ul>
+        <a href="https://fadil369.github.io/sudan/?view=nus" target="_blank" style="color:#38bdf8;">Explore Project Details →</a>
+      ]]></description>
+      <Camera>
+        <longitude>37.2164</longitude>
+        <latitude>19.6158</latitude>
+        <altitude>28000</altitude>
+        <heading>-35</heading>
+        <tilt>52</tilt>
+        <roll>0</roll>
+        <altitudeMode>absolute</altitudeMode>
+      </Camera>
+      <Point>
+        <altitudeMode>relativeToGround</altitudeMode>
+        <coordinates>37.2164,19.6158,0</coordinates>
+      </Point>
+    </Placemark>
+
+    <!-- Slide 3: Khartoum Confluence Hub -->
+    <Placemark id="slide_03_khartoum">
+      <name>03 | Khartoum — Nile Confluence &amp; Urban Hub</name>
+      <styleUrl>#hubPinStyle</styleUrl>
+      <description><![CDATA[
+        <h3 style="margin:0 0 6px 0; color:#f8fafc;">Central Confluence &amp; Service Core</h3>
+        <p style="margin:0 0 8px 0; color:#cbd5e1;">At the meeting point of the Blue and White Nile, Khartoum anchors high-density urban demand and regional distribution.</p>
+        <ul style="margin:0 0 8px 0; padding-left:16px; color:#e2e8f0; font-size:12px;">
+          <li>High-density metropolitan service catchment</li>
+          <li>Nile river &amp; arterial road junction</li>
+          <li>Anchor hub for phased rollout &amp; operations</li>
+        </ul>
+        <a href="https://fadil369.github.io/sudan/?view=nus" target="_blank" style="color:#38bdf8;">Open Brief on fadil369.github.io/sudan →</a>
+      ]]></description>
+      <Camera>
+        <longitude>32.5599</longitude>
+        <latitude>15.5007</latitude>
+        <altitude>18500</altitude>
+        <heading>28</heading>
+        <tilt>55</tilt>
+        <roll>0</roll>
+        <altitudeMode>absolute</altitudeMode>
+      </Camera>
+      <Point>
+        <altitudeMode>relativeToGround</altitudeMode>
+        <coordinates>32.5599,15.5007,0</coordinates>
+      </Point>
+    </Placemark>
+
+    <!-- Slide 4: Wad Madani & Gezira Corridor -->
+    <Placemark id="slide_04_wad_madani">
+      <name>04 | Wad Madani — Gezira &amp; Inland Spine</name>
+      <styleUrl>#hubPinStyle</styleUrl>
+      <description><![CDATA[
+        <h3 style="margin:0 0 6px 0; color:#f8fafc;">Inland Connectivity &amp; Agricultural Belt</h3>
+        <p style="margin:0 0 8px 0; color:#cbd5e1;">Links central urban hubs with productive agricultural and regional transit routes along the Blue Nile corridor.</p>
+        <p style="margin:0; font-size:12px; color:#94a3b8;">Customize metrics, partner milestones, and site pins directly in your project.</p>
+      ]]></description>
+      <Camera>
+        <longitude>33.5199</longitude>
+        <latitude>14.4012</latitude>
+        <altitude>24000</altitude>
+        <heading>15</heading>
+        <tilt>48</tilt>
+        <roll>0</roll>
+        <altitudeMode>absolute</altitudeMode>
+      </Camera>
+      <Point>
+        <altitudeMode>relativeToGround</altitudeMode>
+        <coordinates>33.5199,14.4012,0</coordinates>
+      </Point>
+    </Placemark>
+
+    <!-- Supply Chain & Corridor Lines -->
+    <Placemark id="corridor_port_to_khartoum">
+      <name>Corridor A: Port Sudan ↔ Khartoum Spine</name>
+      <styleUrl>#corridorLineStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          37.2164,19.6158,0
+          35.8000,17.8500,0
+          34.1000,16.4500,0
+          32.5599,15.5007,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+
+    <Placemark id="corridor_khartoum_to_madani">
+      <name>Corridor B: Khartoum ↔ Wad Madani Link</name>
+      <styleUrl>#secondaryCorridorStyle</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          32.5599,15.5007,0
+          33.0500,14.9500,0
+          33.5199,14.4012,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+
+    <!-- Phase 1 Priority Zone Polygon (Khartoum Metro Area) -->
+    <Placemark id="zone_phase_1">
+      <name>Phase 1 Priority Zone — Khartoum Metro</name>
+      <styleUrl>#phase1ZoneStyle</styleUrl>
+      <description><![CDATA[
+        <h4 style="margin:0 0 4px 0; color:#f8fafc;">Phase 1 Deployment Zone</h4>
+        <p style="margin:0; font-size:12px; color:#cbd5e1;">Initial high-impact operational footprint. Adjust polygon vertices in Google Earth to match exact boundaries.</p>
+      ]]></description>
+      <Polygon>
+        <tessellate>1</tessellate>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              32.4200,15.6600,0
+              32.7200,15.6600,0
+              32.7200,15.3800,0
+              32.4200,15.3800,0
+              32.4200,15.6600,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+  </Document>
+</kml>

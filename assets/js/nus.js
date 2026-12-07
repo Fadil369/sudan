@@ -1,6 +1,7 @@
 // Nile United States: three corridors and five research and innovation initiatives.
 import { NUS_CORRIDORS, NUS_INITIATIVES } from '../data/platform.js';
-import { $, esc, openExport, pick, store, t } from './core.js';
+import { $, esc, onLang, openExport, pick, store, t } from './core.js';
+import { initCorridorAtlas, refreshCorridorAtlas } from './corridor-map.js';
 
 const key = (id, i) => `${id}:${i}`;
 const START = Object.fromEntries(NUS_INITIATIVES.flatMap((r) => r.ms.map((m, i) => [key(r.id, i), m.done])));
@@ -12,6 +13,8 @@ export function milestoneProgress() {
 }
 
 export function renderNus() {
+  initCorridorAtlas();
+
   $('#nusCorridorGrid').innerHTML = NUS_CORRIDORS.map((n) => `<article class="corridor ${n.cls}">
     <h3>${esc(pick(n, 'name'))}</h3><p class="corridor-role">${esc(pick(n, 'role'))}</p><p>${esc(pick(n, 'desc'))}</p>
     <ul class="tags">${pick(n, 'chips').map((c) => `<li>${esc(c)}</li>`).join('')}</ul>
@@ -52,6 +55,7 @@ export const nusActions = {
 };
 
 export function initNus() {
+  onLang(() => refreshCorridorAtlas());
   $('#pg-nus').addEventListener('click', (event) => {
     const pill = event.target.closest('[data-nus-filter]');
     if (pill) { filter = pill.dataset.nusFilter; renderNus(); return; }

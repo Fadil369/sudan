@@ -1,0 +1,597 @@
+{
+  "type": "FeatureCollection",
+  "name": "Sudan 3D Investor Pitch Deck — fadil369.github.io/sudan",
+  "metadata": {
+    "source_brief": "https://fadil369.github.io/sudan",
+    "coordinate_system": "WGS84 (EPSG:4326)",
+    "order_note": "GeoJSON polygon rings follow right-hand rule counter-clockwise exterior winding."
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "slide_01_macro",
+      "properties": {
+        "name": "01 | Macro Thesis & Regional Corridor",
+        "category": "primary_hub",
+        "role": "Red Sea to Nile Connectivity",
+        "brief_url": "https://fadil369.github.io/sudan/?view=nus",
+        "color": "#00E5FF",
+        "name_ar": "01 | الأطروحة الكلية والممر الإقليمي",
+        "role_ar": "الربط بين البحر الأحمر والنيل"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.5,
+          16.2
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "slide_02_port_sudan",
+      "properties": {
+        "name": "02 | Port Sudan — Maritime & Trade Gateway",
+        "category": "primary_hub",
+        "role": "Red Sea Anchor",
+        "brief_url": "https://fadil369.github.io/sudan/?view=nus",
+        "color": "#00E5FF",
+        "name_ar": "02 | بورتسودان — البوابة البحرية والتجارية",
+        "role_ar": "مرتكز البحر الأحمر"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.2164,
+          19.6158
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "slide_03_khartoum",
+      "properties": {
+        "name": "03 | Khartoum — Nile Confluence & Urban Hub",
+        "category": "primary_hub",
+        "role": "Central Confluence & Service Core",
+        "brief_url": "https://fadil369.github.io/sudan/?view=nus",
+        "color": "#00E5FF",
+        "name_ar": "03 | الخرطوم — مقرن النيلين والمركز الحضري",
+        "role_ar": "المقرن المركزي ونواة الخدمات"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.5599,
+          15.5007
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "slide_04_wad_madani",
+      "properties": {
+        "name": "04 | Wad Madani — Gezira & Inland Spine",
+        "category": "primary_hub",
+        "role": "Inland Connectivity & Agricultural Belt",
+        "brief_url": "https://fadil369.github.io/sudan/?view=nus",
+        "color": "#00E5FF",
+        "name_ar": "04 | ود مدني — الجزيرة والعمود الداخلي",
+        "role_ar": "الربط الداخلي والحزام الزراعي"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.5199,
+          14.4012
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node_port_suakin",
+      "properties": {
+        "name": "Port | Suakin Coastal & Ferry Node",
+        "category": "sector_node",
+        "sector": "ports",
+        "color": "#F59E0B",
+        "name_ar": "ميناء | ثغر سواكن الساحلي وخط العبارات",
+        "sector_ar": "الموانئ",
+        "brief_url": "https://fadil369.github.io/sudan/?view=nus"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.3328,
+          19.1059
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node_border_gallabat",
+      "properties": {
+        "name": "Border | Gallabat–Metemma Eastern Crossing",
+        "category": "sector_node",
+        "sector": "borders",
+        "color": "#F59E0B",
+        "name_ar": "معبر | القلابات–المتمة الحدودي الشرقي",
+        "sector_ar": "المعابر الحدودية",
+        "brief_url": "https://fadil369.github.io/sudan/?view=nus"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.1997,
+          12.9589
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node_border_ashkit",
+      "properties": {
+        "name": "Border | Wadi Halfa / Ashkit Northern Corridor",
+        "category": "sector_node",
+        "sector": "borders",
+        "color": "#F59E0B",
+        "name_ar": "معبر | وادي حلفا / أشكيت الممر الشمالي",
+        "sector_ar": "المعابر الحدودية",
+        "brief_url": "https://fadil369.github.io/sudan/?view=nus"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.3567,
+          21.8
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node_mining_red_sea_hills",
+      "properties": {
+        "name": "Mining | Red Sea Hills Mineral Belt",
+        "category": "sector_node",
+        "sector": "mining",
+        "color": "#F59E0B",
+        "name_ar": "تعدين | حزام المعادن في جبال البحر الأحمر",
+        "sector_ar": "التعدين",
+        "brief_url": "https://fadil369.github.io/sudan/?view=nus"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.85,
+          18.65
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node_energy_merowe",
+      "properties": {
+        "name": "Energy | Merowe Hydro & Grid Spine",
+        "category": "sector_node",
+        "sector": "energy",
+        "color": "#F59E0B",
+        "name_ar": "طاقة | مروي الكهرومائية والشبكة القومية",
+        "sector_ar": "الطاقة",
+        "brief_url": "https://fadil369.github.io/sudan/?view=nus"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.0469,
+          18.5167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node_agri_gezira",
+      "properties": {
+        "name": "Agriculture | Gezira Irrigation & Agribusiness Hub",
+        "category": "sector_node",
+        "sector": "agriculture",
+        "color": "#F59E0B",
+        "name_ar": "زراعة | مشروع الجزيرة للري والأعمال الزراعية",
+        "sector_ar": "الزراعة",
+        "brief_url": "https://fadil369.github.io/sudan/?view=nus"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.15,
+          14.85
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node_logistics_kassala",
+      "properties": {
+        "name": "Logistics | Kassala Dry Port & Eastern Staging",
+        "category": "sector_node",
+        "sector": "logistics",
+        "color": "#F59E0B",
+        "name_ar": "لوجستيات | ميناء كسلا الجاف والتمركز الشرقي",
+        "sector_ar": "اللوجستيات",
+        "brief_url": "https://fadil369.github.io/sudan/?view=nus"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.4,
+          15.451
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "corridor_port_to_khartoum",
+      "properties": {
+        "name": "Corridor A: Port Sudan ↔ Khartoum Spine",
+        "category": "corridor",
+        "corridor_code": "A",
+        "color": "#00E5FF",
+        "stroke_width": 4.5,
+        "name_ar": "الممر A: محور بورتسودان ↔ الخرطوم",
+        "brief_url": "https://fadil369.github.io/sudan/?view=nus"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            37.2164,
+            19.6158
+          ],
+          [
+            35.8,
+            17.85
+          ],
+          [
+            34.1,
+            16.45
+          ],
+          [
+            32.5599,
+            15.5007
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "corridor_khartoum_to_madani",
+      "properties": {
+        "name": "Corridor B: Khartoum ↔ Wad Madani Link",
+        "category": "corridor",
+        "corridor_code": "B",
+        "color": "#F5BE0B",
+        "stroke_width": 3.5,
+        "name_ar": "الممر B: رابط الخرطوم ↔ ود مدني",
+        "brief_url": "https://fadil369.github.io/sudan/?view=nus"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            32.5599,
+            15.5007
+          ],
+          [
+            33.05,
+            14.95
+          ],
+          [
+            33.5199,
+            14.4012
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "corridor_c_coastal_eastern",
+      "properties": {
+        "name": "Corridor C: Port Sudan ↔ Kassala ↔ Gallabat",
+        "category": "corridor",
+        "corridor_code": "C",
+        "color": "#38BDF8",
+        "stroke_width": 3.0,
+        "name_ar": "الممر C: بورتسودان ↔ كسلا ↔ القلابات",
+        "brief_url": "https://fadil369.github.io/sudan/?view=nus"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            37.2164,
+            19.6158
+          ],
+          [
+            36.85,
+            17.4
+          ],
+          [
+            36.4,
+            15.451
+          ],
+          [
+            36.1997,
+            12.9589
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "corridor_d_nile_north_south",
+      "properties": {
+        "name": "Corridor D: Khartoum ↔ Merowe ↔ Northern Gateway",
+        "category": "corridor",
+        "corridor_code": "D",
+        "color": "#38BDF8",
+        "stroke_width": 3.0,
+        "name_ar": "الممر D: الخرطوم ↔ مروي ↔ البوابة الشمالية",
+        "brief_url": "https://fadil369.github.io/sudan/?view=nus"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            32.5599,
+            15.5007
+          ],
+          [
+            32.25,
+            17.0
+          ],
+          [
+            32.0469,
+            18.5167
+          ],
+          [
+            31.65,
+            20.2
+          ],
+          [
+            31.3567,
+            21.8
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "corridor_e_westward_spur",
+      "properties": {
+        "name": "Corridor E: Wad Madani ↔ Kosti ↔ El Obeid Spur",
+        "category": "corridor",
+        "corridor_code": "E",
+        "color": "#38BDF8",
+        "stroke_width": 3.0,
+        "name_ar": "الممر E: وصلة ود مدني ↔ كوستي ↔ الأبيض",
+        "brief_url": "https://fadil369.github.io/sudan/?view=nus"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            33.5199,
+            14.4012
+          ],
+          [
+            32.66,
+            13.1629
+          ],
+          [
+            30.2167,
+            13.1833
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "zone_phase_1",
+      "properties": {
+        "name": "Phase 1 Priority Zone — Khartoum Metro",
+        "category": "deployment_zone",
+        "phase": 1,
+        "fill_color": "#00E5FF",
+        "fill_opacity": 0.33,
+        "name_ar": "نطاق المرحلة 1 ذات الأولوية — حاضرة الخرطوم",
+        "brief_url": "https://fadil369.github.io/sudan/?view=nus"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              32.42,
+              15.38
+            ],
+            [
+              32.72,
+              15.38
+            ],
+            [
+              32.72,
+              15.66
+            ],
+            [
+              32.42,
+              15.66
+            ],
+            [
+              32.42,
+              15.38
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "zone_phase_2",
+      "properties": {
+        "name": "Phase 2 Zone — Red Sea & Port Sudan Maritime Hub",
+        "category": "deployment_zone",
+        "phase": 2,
+        "fill_color": "#22C55E",
+        "fill_opacity": 0.27,
+        "name_ar": "نطاق المرحلة 2 — البحر الأحمر ومركز بورتسودان البحري",
+        "brief_url": "https://fadil369.github.io/sudan/?view=nus"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              36.85,
+              18.9
+            ],
+            [
+              37.55,
+              18.9
+            ],
+            [
+              37.55,
+              19.95
+            ],
+            [
+              36.85,
+              19.95
+            ],
+            [
+              36.85,
+              18.9
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "zone_phase_3",
+      "properties": {
+        "name": "Phase 3 Zone — Gezira & Blue Nile Agri-Industrial Belt",
+        "category": "deployment_zone",
+        "phase": 3,
+        "fill_color": "#F5BE0B",
+        "fill_opacity": 0.27,
+        "name_ar": "نطاق المرحلة 3 — الجزيرة والنيل الأزرق الزراعي الصناعي",
+        "brief_url": "https://fadil369.github.io/sudan/?view=nus"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              32.75,
+              13.9
+            ],
+            [
+              34.1,
+              13.9
+            ],
+            [
+              34.1,
+              15.3
+            ],
+            [
+              32.75,
+              15.3
+            ],
+            [
+              32.75,
+              13.9
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "zone_phase_4",
+      "properties": {
+        "name": "Phase 4 Zone — Eastern Trade & Border Corridor",
+        "category": "deployment_zone",
+        "phase": 4,
+        "fill_color": "#A855F7",
+        "fill_opacity": 0.27,
+        "name_ar": "نطاق المرحلة 4 — التجارة الشرقية والممر الحدودي",
+        "brief_url": "https://fadil369.github.io/sudan/?view=nus"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              35.7,
+              12.75
+            ],
+            [
+              36.9,
+              12.75
+            ],
+            [
+              36.9,
+              16.2
+            ],
+            [
+              35.7,
+              16.2
+            ],
+            [
+              35.7,
+              12.75
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "zone_phase_5",
+      "properties": {
+        "name": "Phase 5 Zone — Northern Energy & Westward Expansion",
+        "category": "deployment_zone",
+        "phase": 5,
+        "fill_color": "#F97316",
+        "fill_opacity": 0.27,
+        "name_ar": "نطاق المرحلة 5 — الطاقة الشمالية والتوسع الغربي",
+        "brief_url": "https://fadil369.github.io/sudan/?view=nus"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              30.0,
+              12.8
+            ],
+            [
+              32.8,
+              12.8
+            ],
+            [
+              32.8,
+              19.2
+            ],
+            [
+              30.0,
+              19.2
+            ],
+            [
+              30.0,
+              12.8
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
