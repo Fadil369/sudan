@@ -26,7 +26,7 @@ self.addEventListener('fetch', (event) => {
   const { request } = event;
   const url = new URL(request.url);
   if (request.method !== 'GET' || url.origin !== location.origin || request.headers.has('range')) return;
-  if (/\.(mp4|m4a|pdf|vtt)$/.test(url.pathname)) return;
+  if (/\.(mp4|m4a|pdf|vtt)$/.test(url.pathname) || /\/(verify-session|verify-pass|health)$/.test(url.pathname)) return;
   const page = request.mode === 'navigate';
   const key = page ? 'index.html' : request;
   event.respondWith(

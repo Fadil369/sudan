@@ -39,3 +39,12 @@ slug `full-page-embed` (the printed books and QR codes point to it).
 ## Platform layer and agents
 
 Services, journeys, workspace and about pages live in `assets/js/platform.js`; the catalogue is `assets/data/services.js`. After editing it run `node tools/build-agent-index.mjs` from the repository root. Agents (Lark bot, MCP server) are in `../agent/`.
+
+## Sudan ID (`OID 1.3.6.1.4.1.61026`) & Stripe Identity bridge
+
+`?view=library` (`#libAccess` in `assets/js/library.js`) unlocks role-based free unlimited access (`citizen`, `entrepreneur`, `researcher`, `diaspora`) to the BrainSAIT Bookstore (`https://fadil369.github.io/books/`) and Business Projects documentation on **BRAINSAIT LTD** (`acct_1NU4x3HNiG2Z9ziC`):
+
+- **Live Serverless Mode (recommended)**: deploy [`workers/stripe-identity/`](workers/stripe-identity/README.md) with your encrypted Stripe restricted credential and set `<meta name="vs-stripe-verify-url" content="https://...">` in `index.html`. Sessions are verified server-side via `GET /verify-session` and issued a 30-day HMAC-SHA256 pass.
+- **Hosted Flow Mode**: set a Stripe Dashboard Verification Flow link (`https://verify.stripe.com/v/...`) in `<meta name="vs-stripe-verify-flow" content="...">`.
+- **Offline Preview Mode**: when both meta tags are empty on a static mirror, `#libAccess` runs as a clearly-labeled local role preview simulation.
+
