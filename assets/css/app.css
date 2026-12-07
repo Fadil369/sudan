@@ -899,3 +899,23 @@ dialog::backdrop { overflow: hidden; overscroll-behavior: contain; }
   }
 }
 
+/* Unlock gate: code box and the sealed documents (gate.js) */
+.gate { margin-block: 1.6rem; }
+.gate-form { display: flex; flex-wrap: wrap; gap: .5rem .7rem; align-items: center; margin-top: .8rem; max-width: 46rem; }
+.gate-form label { flex-basis: 100%; font-weight: 700; }
+.gate-form input[name='code'] { flex: 1 1 17rem; width: auto; min-width: 0; min-height: 44px; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 1.05rem; letter-spacing: .04em; text-align: left; }
+.gate-form input[aria-invalid='true'] { border-color: var(--red); border-bottom-color: var(--red); }
+.gate-form button { flex: 0 0 auto; }
+.gate-form small { flex-basis: 100%; }
+.gate-status:empty { padding: 0; margin: 0; border: 0; background: none; }
+.gate h2[tabindex='-1']:focus { outline: none; }
+.gate h2[tabindex='-1']:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
+.gate-doc { margin-block: 1.6rem; padding-top: .8rem; border-top: 1.5px solid var(--ink); }
+.gate-doc .prose > * { margin-inline: 0; }
+.gate-doc .prose h3 { font-size: 1.45em; color: inherit; margin-top: .3em; }
+.gate-doc .prose h4 { font-size: 1.2em; padding-bottom: .25em; border-bottom: 1px solid var(--line); }
+.gate-doc .prose h5 { font-size: 1.05em; color: var(--blue); }
+.gate-doc .table-scroll { overflow-x: auto; max-width: 100%; }
+.gate-doc .table-scroll:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
+.gate-doc .prose table { min-width: 34rem; }
+@media print { .gate-form, .gate [data-gate-forget], .gate [data-gate-retry] { display: none; } }

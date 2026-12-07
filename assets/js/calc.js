@@ -12,7 +12,8 @@ const show = (v, it, sig) => (v === null ? esc(L(it.na) || t('لا ينطبق', 
 
 export const calcSection = (id) => `<section id="calc" class="calc" data-calc="${esc(id)}" aria-labelledby="calcH"><h2 id="calcH">${t('الحاسبة', 'Calculator')}</h2><p class="fine">${t('جارٍ التحميل…', 'Loading…')}</p></section>`;
 
-async function load(id) {
+// The idea's public model, fetched once per visit. gate.js renders the sealed documents against the same model.
+export async function loadModel(id) {
   if (!models.has(id)) {
     const res = await fetch(new URL(`../data/calc/${id}.json`, import.meta.url));
     if (!res.ok) throw new Error(String(res.status));
@@ -25,7 +26,7 @@ export async function mountCalc(box) {
   if (!box) return;
   const id = box.dataset.calc;
   let model;
-  try { model = await load(id); } catch {
+  try { model = await loadModel(id); } catch {
     box.innerHTML = `<h2>${t('الحاسبة', 'Calculator')}</h2><p class="notice" role="status">${t('تعذّر تحميل الحاسبة. أعد المحاولة لاحقًا.', 'The calculator could not be loaded. Try again later.')}</p>`;
     return;
   }

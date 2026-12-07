@@ -1,5 +1,6 @@
 // The unified platform layer: service catalogue, start pages, step-by-step journeys, personal workspace and about pages.
 import { calcSection, mountCalc } from './calc.js';
+import { gateSection, mountGate } from './gate.js';
 import { CABINET, GROUPS, MINISTRIES } from '../data/ministries.js';
 import { IDEAS, IDEA_CHAINS, RUNGS } from '../data/ideas.js';
 import { OS_TASKS } from '../data/platform.js';
@@ -204,9 +205,9 @@ const about = () => `${crumbs([null, t('عن المنصة', 'About')])}
   <h2>${t('ما الذي يعمل فعلاً', 'What really works')}</h2><ul><li>${t('القراءة والمشاهدة والبحث والحفظ والطباعة والنسخ الاحتياطي تعمل.', 'Reading, watching, searching, saving, printing and backups work.')}</li><li>${t('الهوية و USSD محاكاة. المؤشرات وبعض أرقام التقدم أمثلة.', 'Identity and USSD are simulations. Indicators and some progress figures are examples.')}</li><li>${t('لا توجد حسابات ولا إرسال إلى خادم، فلا تصل عهودك إلى أحد.', 'There are no accounts and nothing is submitted to a server, so nobody receives your pledges.')}</li></ul>
   ${agents()}
   <h2 id="accessibility">${t('إمكانية الوصول', 'Accessibility')}</h2><p>${t('نستهدف الاستخدام بلوحة المفاتيح، والعربية والإنجليزية، والشاشات الصغيرة، وتقليل الحركة. لم تخضع المنصة لتدقيق WCAG، وترجمات الفيلم آلية.', 'We aim to support keyboard use, Arabic and English, small screens and reduced motion. The platform has not had a WCAG audit, and the film captions are machine made.')}</p>
-  <h2 id="privacy">${t('الخصوصية', 'Privacy')}</h2><p>${t('لا تحليلات ولا حسابات. ما تحفظه يبقى في متصفحك. تستضيف GitHub الملفات وقد تسجّل الطلبات. روابط GitHub ونماذج Google خارج المنصة.', 'No analytics and no accounts. What you save stays in your browser. GitHub hosts the files and may log requests. GitHub links and Google Forms are outside this platform.')}</p></article>${pageFoot('about')}`;
+  <h2 id="privacy">${t('الخصوصية', 'Privacy')}</h2><p>${t('لا حسابات ولا تتبّع. ما تحفظه يبقى في متصفحك. الرمز يفتح الوثائق على هذا الجهاز؛ والرمز نفسه لا يُحفظ، ولا نسجّل من يستخدمه. تستضيف GitHub الملفات وقد تسجّل الطلبات، ومن ذلك أن وثيقة مشفّرة نُزِّلت. روابط GitHub ونماذج Google خارج المنصة.', 'No accounts and no tracking. What you save stays in your browser. A code opens the documents on this device; the code itself is not stored, and we do not record who uses it. GitHub hosts the files and may log requests, including that an encrypted document was downloaded. GitHub links and Google Forms are outside this platform.')}</p></article>${pageFoot('about')}`;
 
-/* Venture ideas: proposals built on the book. Public summaries only; the full documents are not published yet. */
+/* Venture ideas: proposals built on the book. Public summaries here; the full documents are sealed and open with an invitation code (gate.js). */
 const ideaPage = (i) => ({ view: 'ideas', item: i.id });
 const rungLabel = (rung) => t(...RUNGS[rung]);
 const proposalNote = () => t('هذه مقترحات مبنية على الكتاب وليست من نصه، وليست نصيحة قانونية أو مالية أو استثمارية.', 'These are proposals built on the book, not its text, and they are not legal, financial or investment advice.');
@@ -233,7 +234,7 @@ function idea(i, item) {
   ${i.figures.length ? `<h2>${t('أرقام من الكتاب', 'Figures from the book')}</h2><ul class="sourced">${i.figures.map((f) => `<li>${esc(t(f.ar, f.en))} ${bookLink(f.src)}</li>`).join('')}</ul>` : ''}
   <h2>${t('أبرز المخاطر', 'Main risks')}</h2><ul>${i.risks.map(([ar, en]) => `<li>${esc(t(ar, en))}</li>`).join('')}</ul>
   ${calcSection(i.id)}
-  <h2>${t('وثيقة المنتج والتقرير التجاري الكاملان', 'Full product requirements and business report')}</h2><p>${t('قيد الإعداد. ستُتاح بدعوة من جهة موثوقة، وستُوسَم كل أرقامها بمصدرها أو بكونها افتراضًا قابلًا للتعديل.', 'Being prepared. They will be shared by invitation from a trusted person, and every figure in them will be marked with its source or as an assumption you can change.')}</p>
+  ${gateSection(i.id)}
   ${booksLine()}<p>${link({ view: 'ideas' }, t('كل الأفكار', 'All ideas'))}</p></article>
   ${pageFoot('idea-' + i.id)}`;
 }
@@ -262,6 +263,7 @@ function draw(r = route, navigated = false) {
   const box = $(`#pg-${r.view} .wrap`);
   box.innerHTML = PAGES[r.view](r);
   mountCalc($('[data-calc]', box));
+  mountGate($('[data-gate]', box));
   const key = `${r.view}/${r.item || ''}`;
   if (key !== shown) { shown = key; pending = null; confirming = false; if (!r.anchor) scrollTo(0, 0); }
   const heading = $('h1', box);
